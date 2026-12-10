@@ -80,7 +80,7 @@ const UNIT = {
     { type: 'page', sec: ['', '유형 PRACTICE'],
       blocks: [
         { qno: 1, q: 'Portland Museum of Science에 관한 다음 안내문의 내용과 일치하는 것은?' },
-        { pas: [{ en: '<b>Portland Museum of Science</b><br>Come experience the wonders of science!' },
+        { beside: 1, pas: [{ en: '<b>Portland Museum of Science</b><br>Come experience the wonders of science!' },
                 { en: '<b>Open:</b><br>• Tuesday - Thursday, 10 a.m. - 6 p.m.<br>• Friday, 10 a.m. - 10 p.m.<br>• Saturday - Sunday, 10 a.m. - 8 p.m.<br>• Closed on Mondays', p: true },
                 { en: '<b>Parking:</b><br>• Parking costs $2/hour (free with entry ticket).<br>• Extra parking is available two blocks south at Lincoln Park.', p: true },
                 { en: '<b>Tickets:</b><br>• $12 adults<br>• $7 students with current ID<br>• {mark:Free for children under 8 and seniors over 65}', p: true }], plain: true },
@@ -100,7 +100,7 @@ const UNIT = {
     { type: 'page', sec: ['', '유형 PRACTICE'],
       blocks: [
         { qno: 2, q: 'Weekly Movie Camp for Teens에 관한 다음 안내문의 내용과 일치하지 않는 것은?' },
-        { pas: [{ en: '<b>Weekly Movie Camp for Teens</b><br>With experienced teachers from the nation’s top film schools, students will eat, drink, and breathe movie making! Each student will complete their own short film during the workshop.' },
+        { cols: 1, pas: [{ en: '<b>Weekly Movie Camp for Teens</b><br>With experienced teachers from the nation’s top film schools, students will eat, drink, and breathe movie making! Each student will complete their own short film during the workshop.' },
                 { en: '<b>Time &amp; Place</b><br>Classes will be held Monday through Saturday, 9 a.m. - 10 p.m., beginning June 12th in the Kessler Auditorium.', p: true },
                 { en: '<b>Equipment &amp; Facilities</b><br>Students enrolled in the camp {mark:will use} HD digital video cameras and digital editing software.', p: true },
                 { en: '<b>Format</b><br>Each student will write, produce, direct, and edit his or her own film and help classmates with their projects.', p: true },

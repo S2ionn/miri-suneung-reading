@@ -342,6 +342,18 @@ html:fullscreen body, html:-webkit-full-screen body { background: #fff; }
 .lime .pg-tag { background: var(--lime2); border-radius: 20px; }
 .lime .pg-sec:not(:has(.pg-n)) { padding-left: 12px; }
 
+.pg-duo { display: grid; grid-template-columns: 40% 1fr; gap: 0 26px; align-items: center; }
+.pg-duo.beside { grid-template-columns: 55% 1fr; align-items: start; }
+.pg-duo.beside .pg-opts { flex-direction: column; margin: 0; }
+.pg-pas.cols { columns: 2; column-gap: 36px; }
+.pg-pas.cols p { break-inside: avoid; }
+.pg-fig img { width: 100% !important; margin: 0 !important; }
+
+.pg-body > .pg-main { align-self: start; }
+.slide > .qlist { margin-block: auto !important; }
+/* a short book page sits in the middle of the slide, not stuck to the top */
+.slide.pg .pg-body { margin-block: auto; }
+
 /* cover: the book's chapter page, same words as the book; the current UNIT or 유형 is marked in the list */
 .slide.cover { background:
     radial-gradient(circle at 104% -8%, #ffd96b 0 250px, transparent 251px),
@@ -483,6 +495,8 @@ const TYPES = {
       sl.box ? `<div class="bk-box">${en(sl.box.en, 'lines')}</div>` : ''}<div class="bk-pas">${pas}</div>${sl.fn ? `<p class="bk-fn">${sl.fn}</p>` : ''}${opts}</div></div>${voc}</div>${trans}${REVEAL}</section>`;
   },
 
+  /* a chart block followed by its passage: chart on the left, passage on the right */
+  /* (duo is defined below the renderers) */
   /* page: a textbook page chunk. blocks run down the main column in book order, side boxes sit in the margin
      (해석 & 어휘 shows its Korean only with 해석 보기, like covering the margin) */
   page: sl => {
@@ -490,7 +504,7 @@ const TYPES = {
     const pas = b => {
       const ps = [];
       b.pas.forEach((p, i) => { if (!i || p.p) ps.push([]); ps[ps.length - 1].push(en(p.en, 'lines')); });
-      return `<div class="pg-pas${b.plain ? ' plain' : ''}">${ps.map((x, i) => `<p${/^(\([A-Z]\)|\d+\.)/.test(x[0]) ? ' class="hang"' : ''}>${x.join(' ')}${
+      return `<div class="pg-pas${b.plain ? ' plain' : ''}${b.cols ? ' cols' : ''}">${ps.map((x, i) => `<p${/^(\([A-Z]\)|\d+\.)/.test(x[0]) ? ' class="hang"' : ''}>${x.join(' ')}${
         i === ps.length - 1 && b.src ? `<span class="src">${b.src}</span>` : ''}</p>`).join('')}${b.fn ? `<span class="pg-fn">${b.fn}</span>` : ''}</div>`;
     };
     const opts = b => `<div class="opts pg-opts${b.col ? ' col' : ''}">${b.opts.map((o, i) => `<span${i === b.answer ? ' class="right"' : ''}>${NUMS[i]} ${o}</span>`).join('')}</div>`;
@@ -510,7 +524,7 @@ const TYPES = {
     const trans = sl.trans ? `<div class="trans sm${sl.transKo ? ' ko' : ''}">${sl.transKo ? '' : LBL}<ol>${sl.trans.map(p => `<li><span>${p.lb || ''}</span><div>${sl.transKo ? '' : `<i>${en(p.en, 'trans')}</i>`}<i>${p.ko}</i></div></li>`).join('')}</ol></div>` : '';
     const rev = sl.blocks.some(b => b.opts || b.ans || (b.talk && b.talk.some(l => l[2]))) ? REVEAL : '';
     const sec = sl.sec ? `<div class="pg-sec">${sl.sec[0] ? `<span class="pg-n">${sl.sec[0]}</span>` : ''}<b>${sl.sec[1].includes('　') ? `<span class="pg-tag">${sl.sec[1].split('　')[0]}</span>${sl.sec[1].split('　').slice(1).join(' ')}` : sl.sec[1]}</b></div>` : '';
-    return `<section class="slide pg${sl.side ? '' : ' noside'}${sl.sec ? '' : ' nosec'}">${sec}<div class="pg-body"><div class="pg-main">${sl.blocks.map(block).join('')}</div>${side}</div>${trans}${rev}</section>`;
+    return `<section class="slide pg${sl.side ? '' : ' noside'}${sl.sec ? '' : ' nosec'}">${sec}<div class="pg-body"><div class="pg-main">${duo(sl.blocks, block)}</div>${side}</div>${trans}${rev}</section>`;
   },
 
   analysis: (sl, k) => {
@@ -622,7 +636,17 @@ function fitTrans(s) {
 }
 /* look v2: raise the font of a slide's main block step by step while every in-flow block still fits the slide
    and no passage line has to shrink; fitLines then handles whatever is left */
-const GROW = [['.ann', 38], ['.talk', 36], ['.sheet', 42], ['.qlist', 31], ['.bk-body', 33], ['.pg-body', 31]];
+function duo(blocks, block) {
+  const out = [];
+  for (let i = 0; i < blocks.length; i++) {
+    const b = blocks[i], n = blocks[i + 1];
+    if (b.pas && b.pas.length === 1 && /^<img/.test(b.pas[0].en) && n && n.pas) { out.push(`<div class="pg-duo"><div class="pg-fig">${b.pas[0].en}</div>${block(n)}</div>`); i++; }
+    else if (b.beside && n) { out.push(`<div class="pg-duo beside">${block(b)}${block(n)}</div>`); i++; }
+    else out.push(block(b));
+  }
+  return out.join('');
+}
+const GROW = [['.ann', 38], ['.talk', 36], ['.sheet', 42], ['.qlist', 36], ['.bk-body', 33], ['.pg-body', 31]];
 function roomy(s) {
   const cs = getComputedStyle(s);
   const room = s.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom) - 6;
@@ -647,8 +671,14 @@ function grow(s) {
     /* a textbook page has to fit on one slide: shrink it instead when it is too long */
     if (!fits(el) && el.matches('.bk-body, .pg-body')) { while (!fits(el) && f > 20) { f -= 1; el.style.fontSize = f + 'px'; }
       const sd = el.querySelector('.pg-side'); let sf = sd ? parseFloat(getComputedStyle(sd).fontSize) : 0;
-      while (sd && !fits(el) && sf > 12) { sf -= .5; sd.style.fontSize = sf + 'px'; }
-      while (!fits(el) && f > 16) { f -= 1; el.style.fontSize = f + 'px'; }
+      while (sd && !fits(el) && sf > 14) { sf -= .5; sd.style.fontSize = sf + 'px'; }
+      /* a long word list must not squeeze the passage: it scrolls beside it instead */
+      const mn = el.querySelector('.pg-main');
+      if (sd && mn && !fits(el)) { sd.style.overflowY = 'auto'; sd.style.maxHeight = mn.offsetHeight + 'px'; }
+      /* a chart or picture gives way before the words do */
+      const imgs = mn ? [...mn.querySelectorAll('img')].map(i => [i, i.offsetWidth]) : [];
+      for (let k = .95; imgs.length && !fits(el) && k >= .7; k -= .05) { imgs.forEach(([i, w0]) => i.style.width = Math.round(w0 * k) + 'px'); if (sd && sd.style.maxHeight) sd.style.maxHeight = mn.offsetHeight + 'px'; }
+      while (!fits(el) && f > 16) { f -= 1; el.style.fontSize = f + 'px'; if (sd && sd.style.maxHeight) sd.style.maxHeight = mn.offsetHeight + 'px'; }
       return; }
     if (!fits(el)) return;
     while (f < max) { el.style.fontSize = (f + 1) + 'px'; if (!fits(el)) { el.style.fontSize = f + 'px'; break; } f++; }
