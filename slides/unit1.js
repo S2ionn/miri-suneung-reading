@@ -12,27 +12,12 @@ const UNIT = {
       words: [['anchor', '닻'], ['entire', '전체의'], ['wisdom', '지혜'], ['improve', '나아지다'], ['transport', '교통수단'], ['species', '(생물의) 종'],
               ['survive', '살아남다'], ['surface', '수면'], ['function', '기능'], ['development', '발달, 성장'], ['tribe', '부족'], ['container', '그릇, 용기']] },
 
-    { type: 'html', run: ['UNIT 01', '오늘 배울 것'], title: '{u:글을 읽을 때 찾아야 할 것}', html: `
-      <div class="flow">
-        <svg viewBox="0 0 1140 430" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M215 92 C 300 86, 360 98, 438 90 M424 78 L440 90 L423 101" stroke="#2b2720" stroke-width="3"/>
-          <path d="M640 96 C 700 120, 760 150, 820 168 M802 160 L823 170 L806 182" stroke="#2b2720" stroke-width="3"/>
-          <path d="M640 110 C 690 190, 730 260, 800 300 M781 296 L803 303 L795 283" stroke="#2b2720" stroke-width="3"/>
-        </svg>
-        <span class="w" style="left:20px;top:56px">{m:소재}</span>
-        <span class="d" style="left:20px;top:140px">글이 <b>무엇</b>에 대해<br>말하고 있나?</span>
-        <span class="w" style="left:470px;top:56px">주제</span>
-        <span class="d" style="left:470px;top:140px">모든 문장이<br><b>공통으로</b> 하는 말</span>
-        <span class="w red" style="left:840px;top:136px">주제문</span>
-        <span class="d" style="left:840px;top:206px">주제를 담은 <b>넓은</b> 문장</span>
-        <span class="w blue" style="left:840px;top:286px">보충설명문</span>
-        <span class="d" style="left:840px;top:356px">주제문을 <b>자세히</b> 설명</span>
-      </div>` },
-
-    { type: 'concept', run: ['개념 ①', 'p.14'], title: '{m:소재} = 글에서 가장 핵심적으로 다루는 대상',
-      sheet: { width: 880, text: '{c:코알라}에게는 몇 가지 흥미로운 특징이 있다. {c:코알라}는 하루에 약 1kg의 유칼립투스잎을 먹는데, 영양소가 더 많은 잎을 현명하게 골라 먹는다. {c:코알라}는 하루에 평균 18~22시간 잠을 자는데, 이는 에너지를 절약하기 위한 전략이다. {c:코알라}는 성대주름이 다른 동물보다 많아 깊고 우렁찬 소리를 낸다.' },
-      note: { text: '계속 <b>반복되는 말</b>이<br>소재일 때가 많아!<br>{r:→ 코알라}', style: 'right:64px;top:230px;transform:rotate(3deg)' } },
-
+    { type: 'page', sec: ['1', '글의 소재'],
+      blocks: [
+        { talk: [['t', '주제문을 알기에 앞서, ‘글의 소재’가 무엇인지 아는 것이 필요해.<br>주제문은 글의 소재를 중심으로 이루어지거든.<br>글의 소재란 ‘글이 무엇에 관해 서술하고 있는가’를 말해.<br>아래의 글에서 소재를 찾아볼까?']] },
+        { boxlist: ['코알라에게는 몇 가지 흥미로운 특징이 있다. 코알라는 하루에 약 1kg의 유칼립투스잎을 먹는데, 영양소가 더 많은 잎을 현명하게 골라 먹는다. 코알라는 하루에 평균적으로 18시간에서 22시간까지 잠을 자는데, 이는 에너지를 절약하기 위한 전략이다. 코알라는 성대주름이 다른 동물보다 많아 깊고 우렁찬 소리를 낸다.'] },
+        { talk: [['g', '이 글의 소재는 ‘코알라’ 같아요.<br>글에서 ‘코알라’가 여러 번 반복해서 나오고 있는 걸 보면 말이에요.', 1], ['t', '맞아! 윗글은 ‘코알라’에 대해 서술하고 있어.<br>글의 주제를 알기 위해서는 이렇게 소재를 먼저 파악해야 해.', 1]] }],
+      side: [{ h: '개념 정리', title: '글의 소재', t: '글에서 가장 핵심적으로 다루는 대상' }] },
     { type: 'question', run: ['CHECK UP ①', 'p.14'], q: '다음 글을 읽고, 중심 소재로 가장 적절한 것을 고르시오.', src: '모의 응용',
       passage: [
         { en: 'The dish / ((you [v:start] with)) / [v:serves] as an anchor / for your entire meal.', ko: '처음 먹는 음식은 식사 전체의 닻(기준) 역할을 한다.' },
@@ -51,11 +36,10 @@ const UNIT = {
       verdict: '→ 전부 먹는 순서, 즉 음식 이야기! 정답 ② food',
       say: ['{g:anchor(닻)는 비유로 한 번, wisdom(지혜)도 한 번 스쳐 가는 말이에요.}'] },
 
-    { type: 'tree', run: ['개념 ②', 'p.15'], title: '{u:주제} = 모든 문장이 공통으로 말하는 내용',
-      top: '{m:코알라}의 {o:흥미로운 특징}',
-      leaves: [['먹는 것', '영양 많은 잎을 골라 먹음'], ['잠', '하루 18~22시간 잠'], ['소리', '깊고 우렁찬 소리']],
-      say: ['주제 = {m:소재} + 그중 {o:무엇에 초점}을 맞추는지'], sayBig: true },
-
+    { type: 'page', sec: ['2', '주제'],
+      blocks: [
+        { talk: [['t', '이제는 ‘주제’가 무엇인지 알기 위해 아까 읽은 코알라와 관련된 글을 다시 살펴보자.<br>이 글의 초점은 바로 ‘코알라의 흥미로운 특징’이라는 걸 알 수 있을 거야.<br>코알라에 관한 다양한 이야기가 나올 수 있지만, 이 글은 특히 ‘특징’에 초점을 맞추고 있어.'], ['b', '그러니까, 글이 중점적으로 다루고 있는 것을 간단하게 표현한 걸 ‘주제’라고 하는 거군요?'], ['t', '맞아! 그러면서 글 전체의 내용을 모두 포함해야 하지.<br>위의 글을 보면 코알라가 하루에 1kg의 유칼립투스잎을 현명하게 골라 먹는다는 것, 하루 대부분을 잔다는 것, 아주 깊고 우렁찬 소리를 낸다는 것 모두 ‘코알라의 흥미로운 특징’이라는 주제에 포함되는 걸 알 수 있어.']] }],
+      side: [{ h: '개념 정리', title: '주제', t: '글을 구성하는 모든 문장들이 공통적으로 이야기하는 내용을 간단하게 표현한 것' }] },
     { type: 'question', run: ['CHECK UP ②', 'p.15'], q: '다음 글을 읽고, 주제로 가장 적절한 것을 고르시오.', src: '모의 응용',
       passage: [
         { en: 'As the social and economic situation ((of countries)) [v:got] better, / wage levels and [ger:working] conditions [v:improved].', ko: '나라들의 사회적·경제적 상황이 좋아지면서, 임금 수준과 근무 환경이 나아졌다.' },
@@ -74,30 +58,28 @@ const UNIT = {
       verdict: '→ 정답 ③ 사회·경제 발전으로 인한 변화',
       say: ['{g:① 교통, ② 근무 환경은 글의 한 부분만 말해요. 주제는 모든 문장을 다 품어야 해요.}'] },
 
-    { type: 'html', run: ['개념 PLUS', 'p.16'], title: '‘포괄적(general)’이라는 게 뭐예요?', html: `
-      <div class="fruit">
-        <svg viewBox="0 0 1140 360" aria-hidden="true" fill="none" stroke="#d2432c" stroke-width="3" stroke-linecap="round">
-          <ellipse cx="570" cy="52" rx="150" ry="58" transform="rotate(-3 570 52)"/>
-          <path d="M470 100 C 380 150, 260 190, 170 222"/><path d="M520 110 C 470 160, 420 190, 370 222"/>
-          <path d="M570 112 C 572 150, 568 190, 570 222"/><path d="M620 110 C 670 160, 720 190, 770 222"/>
-          <path d="M670 100 C 760 150, 880 190, 970 222"/>
-        </svg>
-        <span class="big">fruit</span>
-        <span class="sm" style="left:170px;top:240px">apple</span><span class="sm" style="left:370px;top:240px">strawberry</span>
-        <span class="sm" style="left:570px;top:240px">pear</span><span class="sm" style="left:770px;top:240px">grape</span>
-        <span class="sm" style="left:970px;top:240px">orange</span>
-      </div>
-      <p class="say" style="font-size:32px">fruit 하나가 나머지를 모두 {r:포함}해요. 이렇게 넓은 말이 {r:포괄적}인 말!</p>` },
+    { type: 'page', sec: ['3', '주제문·보충설명문'],
+      blocks: [
+        { talk: [['t', '그럼 이제 ‘주제문’에 대해서 알아볼까?<br>‘주제’를 담고 있는 문장을 ‘주제문’이라고 해. 아래의 글을 다시 한번 읽어보면서 주제문을 찾아봐.']] },
+        { boxlist: ['코알라에게는 몇 가지 흥미로운 특징이 있다. 코알라는 하루에 약 1kg의 유칼립투스잎을 먹는데, 영양소가 더 많은 잎을 현명하게 골라 먹는다. 코알라는 하루에 평균적으로 18시간에서 22시간까지 잠을 자는데, 이는 에너지를 절약하기 위한 전략이다. 코알라는 성대주름이 다른 동물보다 많아 깊고 우렁찬 소리를 낸다.'] },
+        { talk: [['b', '주제를 담고 있는 문장이라면 ‘코알라에게는 몇 가지 흥미로운 특징이 있다’겠네요!', 1], ['t', '그렇지! 그럼 주제문의 특징을 더 자세히 알아보자.<br>먼저 다음 문장을 읽어봐.', 1]] }],
+      side: [{ h: '개념 정리', title: '주제문', t: '글에 나타난 주제를 담고 있는 문장' }] },
 
-    { type: 'concept', run: ['개념 ③', 'p.16'], title: '{r:주제문} = 글의 주제를 담고 있는 문장',
-      sheet: { one: true, size: 34, mt: 26, text: '{t:인도 사람들의 가장 큰 소원 중 하나는 갠지스 강에서 목욕하는 것이다.}' },
-      say: ['주제는 보이지만… <b>왜</b> 목욕하고 싶은지는 말해 주지 않아요.', '주제문은 보통 이렇게 {r:넓고 일반적}이에요.'],
-      note: { color: 'pink', text: '그럼 이유를 설명해 줄<br>문장이 더 필요하겠지?', style: 'right:80px;bottom:70px;transform:rotate(-3deg)' } },
+    { type: 'page', sec: ['3', '주제문·보충설명문'],
+      blocks: [
+        { boxlist: ['인도 사람들의 가장 큰 소원 중 하나는 갠지스 강에서 목욕하는 것이다.'] },
+        { talk: [['g', '왜 그렇죠? 갠지스 강에서 보는 풍경이 아름다워서 그런 건가요?'], ['t', '‘인도 사람들의 가장 큰 소원’이라는 주제를 말하고 있다는 건 알겠지만, 도대체 왜 인도 사람들이 갠지스 강에서 목욕하고 싶어 하는 건지는 말해주지 않고 있어. 이렇게 주제문은 보통 주제만 드러낼 뿐, 자세하게 설명해주지는 않아. 이런 걸 일반적, 혹은 포괄적이라고 하지.<br>그렇다면 이유를 설명해주는 문장이 필요하겠지? 그럼 계속 읽어보자고.']] }],
+      side: [{ h: '개념 PLUS', title: 'Q 잠깐! 포괄적(general)이라는 게 어떤 뜻일까요?', t: 'A apple, strawberry, pear, grape, orange는 모두 fruit(과일)에 포함되죠? 이럴 때 fruit이 나머지를 ‘포괄한다’라고 합니다. 즉, 나머지 다른 것들을 포함하는 일반적이고 넓은 개념을 포괄적이라고 하는 것이죠.' }] },
 
-    { type: 'concept', run: ['개념 ④', 'p.17'], title: '{b:보충설명문} = 주제문을 구체적으로 설명하는 문장',
-      sheet: { mt: 20, text: '{t:인도 사람들의 가장 큰 소원 중 하나는 갠지스 강에서 목욕하는 것이다.} {s:인도 사람들은 갠지스 강의 물에 특별한 힘이 있다고 믿는다.} {s:그 물이 삶의 나쁜 것들을 깨끗이 해 주고, 그 물에서 씻으면 죽은 후에 더 나은 삶을 살 수 있다고 믿는다.}' },
-      say: ['보충설명문이 하는 일 → {b:이유} · {b:근거} · {b:부연설명} · {b:예시} · {b:강조}', '{g:빨간 물결 = 주제문, 파란 밑줄 = 보충설명문으로 표시해요.}'] },
+    { type: 'page', sec: ['3', '주제문·보충설명문'],
+      blocks: [
+        { boxlist: ['인도 사람들의 가장 큰 소원 중 하나는 갠지스 강에서 목욕하는 것이다. 인도 사람들은 갠지스 강의 물에 특별한 힘이 있다고 믿는다. 그 물이 삶의 나쁜 것들을 정화해주며, 그 물에서 씻고 나면 죽은 후에 더 나은 삶을 살 수 있다고 믿는다.'] },
+        { talk: [['g', '위의 글을 읽으니까 왜 인도 사람들이 갠지스 강에서 목욕하고 싶어 하는지 알겠어요! 주제문만으로는 글의 내용을 완전히 이해할 수 없는 거군요.'], ['t', '맞아. 주제문을 더 자세히 보충해주고 설명해주는 문장이 있어야 글의 내용이 분명해지지.<br>이런 문장을 보충설명문이라고 하는데, 보충설명문은 주제문과 달리 구체적이고 세부적이라는 특징이 있어.']] }],
+      side: [{ h: '개념 정리', title: '보충설명문', t: '보충설명문은 주제문의 내용을 구체적으로 설명하여 내용을 보충하는 역할을 한다.' }] },
 
+    { type: 'page', sec: ['3', '주제문·보충설명문'],
+      blocks: [
+        { talk: [['g', '그럼 보충설명문은 주로 주제문에 대한 이유를 설명해주는 거예요?'], ['t', '항상 그렇지는 않아. 윗글처럼 이유를 설명해주기도 하지만, 그 외에도 근거, 부연설명, 예시, 강조 등 다양한 역할을 하지.<br>자세한 건 뒤에서 더 살펴보자.']] }] },
     { type: 'question', run: ['CHECK UP ③', 'p.17'], q: '다음 글을 읽고, 주제문과 보충설명문을 찾아 번호를 쓰시오.', src: '모의 응용', circled: true,
       passage: [
         { en: 'Several animal species / [v:help] other [pt:hurt] animals / [ti:survive].', ko: '몇몇 동물 종은 다친 다른 동물들이 살아남도록 돕는다.' },
@@ -164,16 +146,6 @@ const UNIT = {
         { text: '항아리는 무겁고 잘 깨져서 동물 가죽으로 그릇을 만들었다.', role: 's', note: '③의 예', nc: 'b' }],
       verdict: '→ 4번 ③　5번 ①　6번 ④' },
 
-    { type: 'summary', run: ['UNIT 01', '오늘의 정리'], title: '{u:주제 찾는 순서}',
-      items: ['반복되는 말에 {m:형광펜} → <b>소재</b>', '모든 문장이 공통으로 하는 말 생각하기 → <b>주제</b>',
-              '그 말을 담은 가장 넓은 문장에 {t:빨간 물결} → <b class="red">주제문</b>',
-              '나머지 문장에 {s:파란 밑줄} → <b class="blue">보충설명문</b> (이유·근거·예시)', '주제와 상관없는 문장은 {x:줄 긋기}'] },
-
-    { type: 'exam', run: ['시험에서는', '미리 보기'], title: '오늘 배운 것, 시험에선 이렇게 나와요',
-      rows: [['다음 글의 <b>주제</b>로 가장 적절한 것은?', '유형 02 주제 (p.68)'], ['다음 글의 <b>요지</b>로 가장 적절한 것은?', '유형 01 주장·요지 (p.64)'],
-             ['다음 글에서 <b>전체 흐름과 관계 없는</b> 문장은?', '유형 05 흐름 무관 (p.82)']],
-      say: ['세 유형 모두 출발은 같아요. {t:주제문}부터 찾기!'] },
-
     { type: 'question', run: ['마지막 확인', '선생님이 만든 문제'], circled: true, qsize: 29,
       passage: [
         { en: '[ger:Reading] books / [v:has] many good points / for children.', ko: '책 읽기는 아이들에게 좋은 점이 많다.' },
@@ -188,7 +160,6 @@ const UNIT = {
 
     { type: 'words', run: ['다음 시간 단어 체크', 'UNIT 01'], title: '지문에 나온 중요 단어',
       words: [['entire', '전체의'], ['improve', '나아지다'], ['species', '(생물의) 종'], ['survive', '살아남다'], ['function', '기능'], ['development', '발달, 성장'],
-              ['physical', '신체의'], ['acquire', '얻다, 습득하다'], ['tribe', '부족'], ['depend upon', '~에 달려 있다'], ['lifestyle', '생활 방식'], ['container', '그릇, 용기']],
-      note: { color: 'pink', text: '숙제<br>오늘 지문 MP3<br>따라 읽기 2번!', style: 'right:80px;bottom:56px;transform:rotate(2deg)' } }
+              ['physical', '신체의'], ['acquire', '얻다, 습득하다'], ['tribe', '부족'], ['depend upon', '~에 달려 있다'], ['lifestyle', '생활 방식'], ['container', '그릇, 용기']] }
   ]
 };

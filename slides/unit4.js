@@ -14,58 +14,21 @@ const UNIT = {
       words: [['hydroelectric', '수력 발전의'], ['flood', '물에 잠기게 하다'], ['release', '방출하다'], ['ecosystem', '생태계'], ['physically', '육체적으로'], ['worth', '~의 가치가 있는'],
               ['customer', '고객, 손님'], ['athlete', '(운동)선수'], ['improve', '개선하다'], ['animal shelter', '동물 보호소'], ['nurse', '돌보다'], ['rescue', '구조, 구제']] },
 
-    { type: 'tree', run: ['UNIT 04', '오늘 배울 것'], title: '{u:주제문은 없어도 핵심 내용은 반드시 있다}',
-      top: '{t:주제문}이 없는 글',
-      leaves: [['1 설명문', '각 문장의 공통되는<br>내용을 종합'], ['2 이야기 글, 일화', '내용을 간단하게 줄여<br>시사점 찾기']] },
+    { type: 'page', sec: ['1', '공통되는 내용 종합'],
+      blocks: [
+        { talk: [['t', '앞에서 주제문이 없는 글도 있다고 했던 것 기억하지?<br>글에 주제문은 없어도 핵심 내용은 반드시 있다고 했었지.<br>아래 글의 핵심 내용이 뭔지 찾아볼까?']] },
+        { pas: [{ en: 'To build a hydroelectric dam, a large area must be flooded behind the dam. Whole communities sometimes have to be moved to another place. The water released from the dam can be colder than usual, and this can affect the ecosystems in the rivers downstream. It can also wash away riverbanks and destroy life on the river bottoms.' }], src: '모의 응용' }],
+      side: [{ h: '해석 & 어휘', ko: '수력 발전 댐을 건설하려면 댐 뒤의 넓은 지역이 반드시 물에 잠기게 된다. 때로는 생물 군집 전체가 다른 장소로 이동해야 한다. 댐에서 방류된 물은 평소보다 더 차서 이것이 하류 강의 생태계에 영향을 미칠 수 있다. 그것은 또한 강둑을 유실되게 하고 강바닥의 생물을 파괴할 수도 있다.', words: [['hydroelectric', '수력 발전의'], ['flood', '물에 잠기게 하다, 침수시키다'], ['community', '(생물의) 군집; 지역 사회'], ['release', '방출하다'], ['than usual', '평소보다'], ['affect', '영향을 미치다'], ['ecosystem', '생태계'], ['downstream', '(강) 하류의'], ['wash away', '~을 유실되게 하다[쓸어 가다]'], ['riverbank', '강둑, 강기슭'], ['destroy', '파괴하다']] }] },
 
-    { type: 'question', run: ['공통되는 내용 종합', 'p.32'], q: '다음 글의 핵심 내용은 무엇일까?', src: '모의 응용', circled: true,
-      passage: [
-        { en: '[ti:To build] a hydroelectric dam, / a large area [v:must be flooded] / behind the dam.', ko: '수력 발전 댐을 건설하려면 댐 뒤의 넓은 지역이 반드시 물에 잠기게 된다.' },
-        { en: 'Whole communities sometimes [v:have to be moved] / to another place.', ko: '때로는 생물 군집 전체가 다른 장소로 이동해야 한다.' },
-        { en: 'The water (([pt:released] from the dam)) [v:can be] colder than usual, / and this [v:can affect] the ecosystems ((in the rivers downstream)).', ko: '댐에서 방류된 물은 평소보다 더 차서 이것이 하류 강의 생태계에 영향을 미칠 수 있다.' },
-        { en: 'It [v:can] also [v:wash away] riverbanks / and [v:destroy] life ((on the river bottoms)).', ko: '그것은 또한 강둑을 유실되게 하고 강바닥의 생물을 파괴할 수도 있다.' }],
-      blanks: [['핵심 내용', '수력 발전 댐의 단점', 'r']],
-      vocab: [['community', '(생물의) 군집'], ['than usual', '평소보다'], ['affect', '영향을 미치다'], ['downstream', '(강) 하류의'], ['wash away', '~을 유실되게 하다'], ['riverbank', '강둑']] },
+    { type: 'page', sec: ['1', '공통되는 내용 종합'],
+      blocks: [
+        { talk: [['g', '위의 내용을 종합해보면,<br>1. 수력 발전 댐을 건설하려면 댐 뒤의 넓은 지역이 물에 잠긴다.<br>2. 생물 군집 전체가 이동해야 한다.<br>3. 댐에서 방류된 물은 더 차가워서 하류 강의 생태계에 영향을 미칠 수 있다.<br>4. 댐에서 방류된 물이 강둑을 유실되게 하고 강바닥의 생물을 파괴할 수 있다.<br>이렇게 정리할 수 있으니까 핵심 내용은 ‘수력 발전 댐의 단점’ 아닐까요?', 1], ['t', '아주 훌륭해! 이렇게 각 문장에서 공통적으로 다루는 내용을 종합하면 그 핵심 내용을 찾을 수 있어. 그게 바로 주제가 되는 거지.<br>이런 설명문 외에 이야기 글이나 일화도 수능에 종종 출제되곤 하는데, 그런 경우도 한번 볼까?', 1]] }] },
 
-    { type: 'analysis', run: ['공통되는 내용 종합', '같이 읽어 보기'], title: '네 문장이 모두 같은 것을 말한다', circled: true,
-      rows: [
-        { text: '수력 발전 댐을 건설하려면 댐 뒤의 넓은 지역이 물에 잠긴다.', role: 's', note: '단점 1', nc: 'b' },
-        { text: '생물 군집 전체가 이동해야 한다.', role: 's', note: '단점 2', nc: 'b' },
-        { text: '방류된 물은 더 차가워서 하류 강의 생태계에 영향을 미친다.', role: 's', note: '단점 3', nc: 'b' },
-        { text: '강둑을 유실되게 하고 강바닥의 생물을 파괴한다.', role: 's', note: '단점 4', nc: 'b' }],
-      verdict: '공통되는 내용을 종합하면 수력 발전 댐의 {r:단점}',
-      say: ['{g:주제를 직접 말하는 문장은 없지만, 네 문장이 모두 댐의 나쁜 점을 말해요.}'] },
-
-    { type: 'concept', run: ['개념 정리 ①', 'p.32'], title: '주제문이 없으면 각 문장의 {r:공통되는 내용}을 종합한다',
-      sheet: { mt: 16, size: 32, text: '각 문장에서 공통적으로 다루는 내용을 종합한다<br>종합한 핵심 내용이 바로 {r:주제}' },
-      say: ['글에 주제문은 없어도 {t:핵심 내용}은 반드시 있어요.'] },
-
-    { type: 'question', run: ['이야기 글의 시사점 도출', 'p.33'], q: '다음 이야기 글의 핵심 내용은 무엇일까?', src: '모의 응용', circled: true, small: true,
-      passage: [
-        { en: 'My wife and I [v:were running] an ice cream shop.', ko: '아내와 나는 아이스크림 가게를 운영하고 있었다.' },
-        { en: '[ger:Closing] at 1:00 a.m. / and then [ger:coming back] / [ti:to open] the store again at 11:00 a.m. / [v:was] physically painful.', ko: '오전 1시에 문을 닫고 오전 11시에 다시 문을 열려고 가게로 오는 것은 육체적으로 고통스러웠다.' },
-        { en: 'Those extra few dollars (([pt:earned] at midnight)) / just [v:weren’t] worth it.', ko: '한밤중에 추가로 버는 몇 달러는 그만한 가치가 없었다.' },
-        { en: 'So / we [v:closed] our doors / at 9:00 p.m.', ko: '그래서 우리는 가게를 오후 9시에 닫았다.' },
-        { en: 'We [v:spent] more time with our kids / and [v:got] a good rest.', ko: '아이들과 더 많은 시간을 보내고 휴식을 충분히 취했다.' },
-        { en: 'We [v:were] also better prepared / [ti:to go] to work the next day.', ko: '우리는 또한 다음 날 일하러 갈 준비를 더 잘하게 되었다.' }],
-      blanks: [['핵심 내용', '영업시간 단축의 이유와 장점', 'r']],
-      vocab: [['run', '(사업체 등을) 운영하다'], ['physically', '육체적으로'], ['painful', '고통스러운'], ['extra', '추가의'], ['earn', '(돈을) 벌다'], ['worth', '~의 가치가 있는']] },
-
-    { type: 'analysis', run: ['이야기 글의 시사점 도출', '같이 읽어 보기'], title: '이야기의 흐름을 간단하게 줄이기', circled: true,
-      rows: [
-        { text: '아내와 나는 아이스크림 가게를 운영하고 있었다.', role: 's', note: '상황', nc: 'b' },
-        { text: '새벽 1시에 닫고 오전 11시에 다시 여는 것은 육체적으로 고통스러웠다.', role: 's', note: '이유 1', nc: 'b' },
-        { text: '한밤중에 버는 몇 달러는 그만한 가치가 없었다.', role: 's', note: '이유 2', nc: 'b' },
-        { text: '그래서 가게를 오후 9시에 닫았다.', role: 's', note: '영업시간 단축', nc: 'r' },
-        { text: '아이들과 더 많은 시간을 보내고 휴식을 충분히 취했다.', role: 's', note: '장점 1', nc: 'b' },
-        { text: '다음 날 일하러 갈 준비를 더 잘하게 되었다.', role: 's', note: '장점 2', nc: 'b' }],
-      verdict: '간단하게 줄이면 영업시간 단축의 {r:이유}와 {r:장점}',
-      say: ['{g:주제문이 없더라도 주제를 찾는 게 그리 어렵지 않아요.}'] },
-
-    { type: 'concept', run: ['개념 정리 ②', 'p.33'], title: '이야기 글은 내용을 간단하게 줄여 {r:시사점}을 찾는다',
-      sheet: { mt: 16, size: 32, text: '{r:이야기 글, 일화}도 수능에 종종 출제된다<br>이야기의 내용을 간단하게 줄이면 그것이 {r:주제}' },
-      say: ['무슨 일이 있었고, 그래서 어떻게 됐는지 따라가며 읽어요.'] },
-
+    { type: 'page', sec: ['2', '이야기 글의 시사점 도출'],
+      blocks: [
+        { pas: [{ en: 'My wife and I were running an ice cream shop. Closing at 1:00 a.m. and then coming back to open the store again at 11:00 a.m. was physically painful. Those extra few dollars earned at midnight just weren’t worth it. So we closed our doors at 9:00 p.m. We spent more time with our kids and got a good rest. We were also better prepared to go to work the next day.' }], src: '모의 응용' },
+        { talk: [['g', '새벽 1시까지 아이스크림 가게에서 장사를 하는 게 육체적으로 힘들었는데, 밤 9시에 문을 닫으면서 아이들과 시간도 더 많이 보내고 휴식도 충분히 취하게 됐다는 내용이네요.', 1], ['t', '응, 그걸 간단하게 줄이면 ‘영업시간 단축의 이유와 장점’이 되겠지.<br>어때? 주제문이 없더라도 주제를 찾는 게 그리 어렵지는 않지?', 1]] }],
+      side: [{ h: '해석 & 어휘', ko: '아내와 나는 아이스크림 가게를 운영하고 있었다. 오전 1시에 문을 닫고 오전 11시에 다시 문을 열려고 가게로 오는 것은 육체적으로 고통스러웠다. 한밤중에 추가로 버는 몇 달러는 그만한 가치가 없었다. 그래서 우리는 가게를 오후 9시에 닫았다. 아이들과 더 많은 시간을 보내고 휴식을 충분히 취했다. 우리는 또한 다음 날 일하러 갈 준비를 더 잘하게 되었다.', words: [['run', '(사업체 등을) 운영하다'], ['physically', '육체적으로'], ['painful', '고통스러운, 아픈'], ['extra', '추가의'], ['earn', '(돈을) 벌다'], ['worth', '~의 가치가 있는']] }] },
     { type: 'question', run: ['CHECK UP', 'p.33'], q: '다음 글의 내용을 한 문장으로 요약할 때, 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.', src: '모의 응용', circled: true, small: true, qsize: 24,
       passage: [
         { en: 'Do you ever [v:have] trouble / [ger:deciding] what [ti:to order] at a restaurant?', ko: '식당에서 무엇을 주문할지 정하는 데 어려움을 겪은 적이 있는가?' },
@@ -148,17 +111,6 @@ const UNIT = {
         { text: '⑦~⑧ 강아지가 두 배로 자란 지금도 고양이는 그를 돌본다.', role: 's', note: '지금도', nc: 'r' }],
       verdict: '고양이가 강아지를 {r:엄마처럼 키웠다}.　3번 ①　4번 ②　5번 ①',
       say: ['{g:Adopt는 ‘입양하다’예요. 고양이가 강아지를 자기 가족으로 받아들였다는 뜻이에요.}'] },
-
-    { type: 'summary', run: ['UNIT 04', '오늘의 정리'], title: '{u:주제문이 없는 경우}',
-      items: ['주제문이 없는 글에도 {r:핵심 내용}은 반드시 있다',
-              '{r:설명문} 각 문장에서 공통으로 다루는 내용을 종합한다',
-              '{r:이야기 글, 일화} 내용을 간단하게 줄여 시사점을 찾는다',
-              '종합하거나 줄인 핵심 내용이 바로 {t:주제}'] },
-
-    { type: 'exam', run: ['시험에서는', '미리 보기'], title: '오늘 푼 문제, 시험에선 이렇게 나와요',
-      rows: [['다음 글의 <b>주제</b>로 가장 적절한 것은?', '유형 02 주제 (p.68)'], ['다음 글의 <b>제목</b>으로 가장 적절한 것은?', '유형 03 제목 (p.72)'],
-             ['다음 글의 내용을 <b>한 문장으로 요약</b>하고자 한다.', '유형 10 요약문 (p.104)']],
-      say: ['주제문이 안 보이면 문장마다 공통되는 말을 짧게 메모해요.'] },
 
     { type: 'words', run: ['다음 시간 단어 체크', 'UNIT 04'], title: '지문에 나온 중요 단어',
       words: [['flood', '물에 잠기게 하다'], ['release', '방출하다'], ['affect', '영향을 미치다'], ['destroy', '파괴하다'], ['earn', '(돈을) 벌다'], ['painful', '고통스러운'],

@@ -13,92 +13,39 @@ const UNIT = {
       words: [['opportunity', '기회'], ['reject', '거부하다'], ['attitude', '태도'], ['identical twins', '일란성 쌍둥이'], ['individual', '개인'], ['laboratory', '실험실'],
               ['conduct', '(어떤 활동을) 하다'], ['advertise', '광고하다'], ['repeatedly', '반복해서'], ['accessibility', '접근성'], ['anxiety', '불안(감)'], ['confidence', '자신감']] },
 
-    { type: 'tree', run: ['UNIT 02', '오늘 배울 것'], title: '{u:주제문에 대한 질문 세 가지}',
-      top: '{t:주제문}',
-      leaves: [['위치', '글의 어디에<br>올 수 있을까?'], ['개수', '꼭 한 문장<br>뿐일까?'], ['없을 때', '주제문이 없으면<br>주제도 없을까?']] },
+    { type: 'page', sec: ['1', '주제문의 위치'],
+      blocks: [
+        { talk: [['t', '앞에서 배운 ‘주제문’에 대해서 두 가지 질문을 해볼게. 한번 생각해 봐!<br>첫 번째 질문, 주제문은 어디에 올 수 있을까? 글의 앞? 중간? 뒤?'], ['g', '위에서 살펴본 것처럼 맨 처음에 나오지 않을까요? 주제문이 맨 먼저 나오고, 뒤이어 보충설명문이 나올 거라고 생각해요.<br>어? 그런데 다음 글은 조금 다른 것 같네요? 주제문을 찾아보니까….']] }] },
 
-    { type: 'question', run: ['주제문의 위치 ①', 'p.20'], q: '다음 글을 읽고, 주제문을 찾아 번호를 쓰시오.', src: '모의 응용', circled: true,
-      passage: [
-        { en: 'Some people [v:want] / [ti:to stay] / in a limited comfort zone.', ko: '어떤 사람은 제한된 안전지대에 머물고 싶어 한다.' },
-        { en: 'They [v:avoid] the opportunity / [ti:to make] a public presentation / because it [v:makes] them nervous.', ko: '그들은 사람들 앞에서 발표할 기회를 피하는데, 그것이 그들을 긴장되게 하기 때문이다.' },
-        { en: 'Or they [v:reject] a chance / [ti:to study] abroad / because they [v:don’t consider] themselves adventurous.', ko: '또는 외국에서 공부할 기회를 거부하는데, 스스로 모험심이 강하다고 생각하지 않기 때문이다.' },
-        { en: 'However, / this attitude ((toward life)) [v:is] a huge mistake.', ko: '하지만, 삶에 대한 이러한 태도는 큰 실수이다.' },
-        { en: '[v:Welcome] new challenges / at every turn.', ko: '언제나 새로운 도전을 받아들여라.' }],
-      blanks: [['주제문', '⑤', 'r']],
-      vocab: [['comfort zone', '안전지대'], ['opportunity', '기회'], ['make a presentation', '발표하다'], ['reject', '거부하다'], ['adventurous', '모험심이 강한'], ['at every turn', '언제나']] },
+    { type: 'page', sec: ['1', '주제문의 위치'],
+      blocks: [
+        { pas: [{ en: 'Some people want to stay in a limited comfort zone. They avoid the opportunity to make a public presentation because it makes them nervous. Or they reject a chance to study abroad because they don’t consider themselves adventurous. However, this attitude toward life is a huge mistake. Welcome new challenges at every turn.' }], src: '모의 응용' },
+        { talk: [['t', '위의 글을 보니까 주제문이 늘 맨 앞에 오는 건 아니라는 걸 알 수 있지?<br>마지막 문장, “Welcome new challenges at every turn.(언제나 새로운 도전을 받아들여라.)”에 글쓴이의 주장이 가장 잘 나타나 있어.<br>이처럼 주제문은 꼭 첫 번째 문장일 필요가 없이, 이렇게 맨 마지막에 오기도 해. 그럼 또 다른 글을 살펴볼까?', 1]] }],
+      side: [{ h: '해석 & 어휘', ko: '어떤 사람은 제한된 안전지대에 머물고 싶어 한다. 그들은 사람들 앞에서 발표할 기회를 피하는데, 그것이 그들을 긴장되게 하기 때문이다. 또는 외국에서 공부할 기회를 거부하는데, 스스로 모험심이 강하다고 생각하지 않기 때문이다. 하지만, 삶에 대한 이러한 태도는 큰 실수이다. 언제나 새로운 도전을 받아들여라.', words: [['comfort', '안락; 위안'], ['zone', '지대, 지역'], ['opportunity', '기회'], ['make a presentation', '발표하다'], ['reject', '거부하다, 거절하다'], ['study abroad', '외국에서 공부하다, 유학하다'], ['adventurous', '모험심이 강한'], ['attitude', '태도'], ['at every turn', '언제나']] }] },
 
-    { type: 'analysis', run: ['주제문의 위치 ①', '같이 읽어 보기'], title: '글쓴이가 하고 싶은 말은 어디에?', circled: true,
-      rows: [
-        { text: '어떤 사람은 제한된 안전지대에 머물고 싶어 한다.', role: 's', note: '어떤 사람들', nc: 'b' },
-        { text: '긴장된다는 이유로 사람들 앞에서 발표할 기회를 피한다.', role: 's', note: '예시 1: 발표', nc: 'b' },
-        { text: '모험심이 없다며 외국에서 공부할 기회를 거부한다.', role: 's', note: '예시 2: 유학', nc: 'b' },
-        { text: '하지만, 삶에 대한 이러한 태도는 큰 실수이다.', role: 's', note: 'However 반전', nc: 'b' },
-        { text: '언제나 새로운 도전을 받아들여라.', role: 't', note: '주제문', nc: 'r' }],
-      verdict: '→ 글쓴이의 주장은 맨 마지막 문장! 주제문 ⑤',
-      say: ['주제문이 늘 맨 앞에 오는 건 {r:아니에요}.'] },
+    { type: 'page', sec: ['1', '주제문의 위치'],
+      blocks: [
+        { pas: [{ en: 'People think identical twins are exactly alike in every way. Parents of identical twins, however, know differently. In fact, identical twins are unique individuals. For example, my own children don’t act alike. One likes to dance and the other likes to play basketball.' }], src: '모의 응용' },
+        { talk: [['b', '여기서는 또 다르네요. 중간의 “In fact, identical twins are unique individuals.(사실, 일란성 쌍둥이는 고유한 개인이다.)”라는 문장이 주제문 같아요.', 1], ['t', '맞아! 첫 번째 질문에 대한 답을 이제 알겠지?<br>주제문은 글의 앞, 중간, 뒤 상관없이 ‘어디에든’ 올 수 있어!', 1]] }],
+      side: [{ h: '해석 & 어휘', ko: '사람들은 일란성 쌍둥이가 모든 면에서 꼭 닮았다고 생각한다. 하지만 일란성 쌍둥이 부모는 다르게 생각한다. 사실, 일란성 쌍둥이는 고유한 개인이다. 예를 들어, 내 아이들은 똑같이 행동하지 않는다. 한 아이는 춤추는 것을 좋아하고, 다른 아이는 농구하는 것을 좋아한다.', words: [['identical twins', '일란성 쌍둥이'], ['alike', '꼭 닮은, 비슷한; 똑같이'], ['individual', '개인, 사람']] }] },
 
-    { type: 'question', run: ['주제문의 위치 ②', 'p.20'], q: '다음 글을 읽고, 주제문을 찾아 번호를 쓰시오.', src: '모의 응용', circled: true,
-      passage: [
-        { en: 'People [v:think] / identical twins [v:are] exactly alike / in every way.', ko: '사람들은 일란성 쌍둥이가 모든 면에서 꼭 닮았다고 생각한다.' },
-        { en: 'Parents ((of identical twins)), / however, / [v:know] differently.', ko: '하지만 일란성 쌍둥이 부모는 다르게 생각한다.' },
-        { en: 'In fact, / identical twins [v:are] unique individuals.', ko: '사실, 일란성 쌍둥이는 고유한 개인이다.' },
-        { en: 'For example, / my own children [v:don’t act] alike.', ko: '예를 들어, 내 아이들은 똑같이 행동하지 않는다.' },
-        { en: 'One [v:likes] [ti:to dance] / and the other [v:likes] [ti:to play] basketball.', ko: '한 아이는 춤추는 것을 좋아하고, 다른 아이는 농구하는 것을 좋아한다.' }],
-      blanks: [['주제문', '③', 'r']],
-      vocab: [['identical twins', '일란성 쌍둥이'], ['alike', '꼭 닮은; 똑같이'], ['individual', '개인, 사람']] },
+    { type: 'page', sec: ['2', '주제문의 개수'],
+      blocks: [
+        { talk: [['t', '자, 그럼 두 번째 질문이야. 주제문은 딱 ‘한 문장’일까?<br>아래의 글에서 주제문을 찾아봐.']] },
+        { pas: [{ en: 'When you’re in the school laboratory, you must follow safety rules. Think of a person taking a trip in a car. To be safe, drivers and passengers should always fasten their safety belts. Likewise, you should always wear and use safety gear in the laboratory. The most important part of any experiment is to conduct it safely.' }], src: '모의 응용' },
+        { talk: [['g', '보니까 ‘실험실에서는 안전이 가장 중요하다’는 게 이 글의 주제 같아요.<br>그런데 첫 문장과 마지막 문장의 내용이 거의 똑같은데요?<br>아, 정답을 알겠어요. 주제문은 글에서 꼭 하나일 필요는 없이, 여러 개일 수 있는 거죠?!', 1]] }],
+      side: [{ h: '해석 & 어휘', ko: '학교 실험실에 있을 때는 안전 규칙을 따라야 한다. 차를 타고 여행하는 사람을 생각해보라. 안전을 위해, 운전자와 탑승자는 항상 안전 벨트를 매야 한다. 마찬가지로, 실험실에서는 항상 안전 장비를 착용하고 사용해야 한다. 어떤 실험이든 가장 중요한 부분은 실험을 안전하게 하는 것이다.', words: [['laboratory', '실험실'], ['safety', '안전; 안전성'], ['take a trip', '여행하다'], ['passenger', '탑승객; 승객'], ['fasten', '매다, 채우다'], ['gear', '장비; 기어'], ['conduct', '(어떤 활동을) 하다']] }] },
 
-    { type: 'analysis', run: ['주제문의 위치 ②', '같이 읽어 보기'], title: '이번엔 주제문이 어디에?', circled: true,
-      rows: [
-        { text: '사람들은 일란성 쌍둥이가 모든 면에서 꼭 닮았다고 생각한다.', role: 's', note: '사람들의 생각', nc: 'b' },
-        { text: '하지만 일란성 쌍둥이 부모는 다르게 생각한다.', role: 's', note: 'however 반전', nc: 'b' },
-        { text: '사실, 일란성 쌍둥이는 고유한 개인이다.', role: 't', note: '주제문', nc: 'r' },
-        { text: '예를 들어, 내 아이들은 똑같이 행동하지 않는다.', role: 's', note: '예시', nc: 'b' },
-        { text: '한 아이는 춤을, 다른 아이는 농구를 좋아한다.', role: 's', note: '예시', nc: 'b' }],
-      verdict: '→ 주제문이 글의 중간에! 주제문 ③' },
+    { type: 'page', sec: ['2', '주제문의 개수'],
+      blocks: [
+        { talk: [['t', '그렇지! 그럼 다음 글은 어때? 주제문을 찾을 수 있겠니?']] },
+        { pas: [{ en: 'You may not like some people at first, but after a while you grow to like them, and sometimes you even become their friend. Companies sometimes advertise a picture of a product, or its name repeatedly. Then you see the advertisement over and over again. One day, you find yourself coming out of a shop with the product in your hand.' }], src: '모의 응용' },
+        { talk: [['g', '음… 모르겠어요. 아무리 봐도 주제문이 안 보여요.', 1]] }],
+      side: [{ h: '해석 & 어휘', ko: '당신은 누군가를 처음엔 좋아하지 않을 수 있다. 하지만 얼마 후에는 그들을 좋아하게 되고, 때로는 그들의 친구가 되기도 한다. 기업은 때때로 어떤 제품의 사진 혹은 이름을 반복해서 광고한다. 그러면 당신은 그 광고를 몇 번이고 본다. 어느 날, 당신은 그 물건을 손에 들고 상점에서 나오는 자신을 발견한다.', words: [['after a while', '얼마 후에'], ['grow to-v', '(차츰) v하게 되다'], ['advertise', '광고하다'], ['product', '제품, 생산물'], ['repeatedly', '반복해서, 몇 번이고']] }] },
 
-    { type: 'tree', run: ['정리 ①', '주제문의 위치'], title: '주제문은 글의 {r:어디에든} 올 수 있다',
-      top: '{t:주제문}의 위치',
-      leaves: [['맨 앞', 'UNIT 01 지문들'], ['중간', '일란성 쌍둥이 지문 ③'], ['맨 끝', '안전지대 지문 ⑤']],
-      say: ['앞, 중간, 뒤 상관없이 주제문은 {r:어디에든} 올 수 있어요.'], sayBig: true },
-
-    { type: 'question', run: ['주제문의 개수', 'p.21'], q: '다음 글을 읽고, 주제문을 찾아 번호를 쓰시오.', src: '모의 응용', circled: true,
-      passage: [
-        { en: 'When you[v:’re] in the school laboratory, / you [v:must follow] safety rules.', ko: '학교 실험실에 있을 때는 안전 규칙을 따라야 한다.' },
-        { en: '[v:Think] of a person / [pt:taking] a trip / in a car.', ko: '차를 타고 여행하는 사람을 생각해보라.' },
-        { en: '[ti:To be] safe, / drivers and passengers [v:should] always [v:fasten] / their safety belts.', ko: '안전을 위해, 운전자와 탑승자는 항상 안전벨트를 매야 한다.' },
-        { en: 'Likewise, / you [v:should] always [v:wear] and [v:use] safety gear / in the laboratory.', ko: '마찬가지로, 실험실에서는 항상 안전 장비를 착용하고 사용해야 한다.' },
-        { en: 'The most important part ((of any experiment)) [v:is] / [ti:to conduct] it safely.', ko: '어떤 실험이든 가장 중요한 부분은 실험을 안전하게 하는 것이다.' }],
-      blanks: [['주제문', '①, ⑤', 'r']],
-      vocab: [['laboratory', '실험실'], ['take a trip', '여행하다'], ['passenger', '탑승객'], ['fasten', '매다'], ['gear', '장비'], ['conduct', '(어떤 활동을) 하다']] },
-
-    { type: 'analysis', run: ['주제문의 개수', '같이 읽어 보기'], title: '첫 문장과 마지막 문장을 비교해 보면?', circled: true,
-      rows: [
-        { text: '학교 실험실에 있을 때는 안전 규칙을 따라야 한다.', role: 't', note: '주제문', nc: 'r' },
-        { text: '차를 타고 여행하는 사람을 생각해보라.', role: 's', note: '자동차 이야기', nc: 'b' },
-        { text: '안전을 위해, 운전자와 탑승자는 항상 안전벨트를 매야 한다.', role: 's', note: '자동차의 안전', nc: 'b' },
-        { text: '마찬가지로, 실험실에서는 항상 안전 장비를 착용하고 사용해야 한다.', role: 's', note: '실험실의 안전', nc: 'b' },
-        { text: '어떤 실험이든 가장 중요한 부분은 실험을 안전하게 하는 것이다.', role: 't', note: '주제문', nc: 'r' }],
-      verdict: '→ ①과 ⑤가 거의 같은 말! 주제문이 두 개',
-      say: ['주제문은 꼭 {r:하나}일 필요는 없어요.'] },
-
-    { type: 'question', run: ['주제문이 없다면?', 'p.22'], q: '다음 글에서 주제문을 찾을 수 있나요?', src: '모의 응용', circled: true,
-      passage: [
-        { en: 'You [v:may not like] some people / at first, / but after a while / you [v:grow] [ti:to like] them, / and sometimes you even [v:become] their friend.', ko: '당신은 누군가를 처음엔 좋아하지 않을 수 있다. 하지만 얼마 후에는 그들을 좋아하게 되고, 때로는 그들의 친구가 되기도 한다.' },
-        { en: 'Companies sometimes [v:advertise] / a picture ((of a product)), / or its name / repeatedly.', ko: '기업은 때때로 어떤 제품의 사진 혹은 이름을 반복해서 광고한다.' },
-        { en: 'Then you [v:see] the advertisement / over and over again.', ko: '그러면 당신은 그 광고를 몇 번이고 본다.' },
-        { en: 'One day, / you [v:find] yourself / [pt:coming] out of a shop / with the product in your hand.', ko: '어느 날, 당신은 그 물건을 손에 들고 상점에서 나오는 자신을 발견한다.' }],
-      blanks: [['주제문', '없음', 'r']],
-      vocab: [['after a while', '얼마 후에'], ['grow to-v', '(차츰) v하게 되다'], ['advertise', '광고하다'], ['product', '제품'], ['repeatedly', '반복해서']] },
-
-    { type: 'analysis', run: ['주제문이 없다면?', '같이 읽어 보기'], title: '두 이야기가 공통으로 하는 말은?', circled: true,
-      rows: [
-        { text: '처음엔 싫던 사람도 얼마 후에는 좋아하게 되고, 친구가 되기도 한다.', note: '사람', nc: 'b' },
-        { text: '기업은 제품의 사진이나 이름을 반복해서 광고한다.', note: '물건', nc: 'b' },
-        { text: '그러면 그 광고를 몇 번이고 본다.', note: '반복해서 봄', nc: 'b' },
-        { text: '어느 날, 그 물건을 손에 들고 상점에서 나온다.', note: '좋아하게 됨', nc: 'b' }],
-      verdict: '→ 주제: 사람이나 물건을 반복해서 보다 보면 {m:좋아하게 된다}',
-      say: ['어느 문장도 일반적이고 포괄적이지 않아요. 그래서 {r:주제문은 없어요}.', '{g:주제문이 없어도 주제는 있어요. 내용을 종합해서 찾는 법은 UNIT 04에서!}'] },
-
+    { type: 'page', sec: ['2', '주제문의 개수'],
+      blocks: [
+        { talk: [['t', '사실 윗글에는 주제문이 없어. 위의 글은 ‘사람이나 물건을 반복해서 보다 보면 좋아하게 된다’는 내용인데, 어느 문장도 일반적이고 포괄적이지 않아.<br>하지만 주제문이 없다고 해서 ‘주제’가 없는 것은 아니야. 모든 글에는 말하고자 하는 핵심, 즉 주제가 있지만, 위의 글처럼 그 주제가 명확한 문장으로 드러나지 않을 수 있지. 이런 경우에는 글의 내용을 종합해서 주제를 찾아내면 돼. 그 방법은 뒤에서 더 알아보도록 하자.']] }] },
     { type: 'question', run: ['CHECK UP', 'p.22'], q: '다음 글을 읽고, 주제로 가장 적절한 것을 고르시오.', src: '모의 응용',
       passage: [
         { en: 'By [ger:improving] accessibility / for workers ((that [v:are] typically at a disadvantage)), / AI [v:can improve] inclusiveness / in the workplace.', ko: '일반적으로 불리한 상황에 처한 근로자들의 접근성을 높임으로써, AI는 직장 내 포용성을 높일 수 있다.' },
@@ -170,17 +117,6 @@ const UNIT = {
         { text: '그러면 불안과 스트레스가 줄어 자신감이 생기고 발표가 쉬워진다.', role: 's', note: '결과', nc: 'b' }],
       verdict: '→ 4번 ①　5번 ③　6번 ⑤',
       say: ['{g:take them for what they are(있는 그대로 받아들이다)를 6번 ⑤가 그대로 옮겼어요.}'] },
-
-    { type: 'summary', run: ['UNIT 02', '오늘의 정리'], title: '{u:주제문의 특징}',
-      items: ['주제문은 글의 <b>앞, 중간, 뒤</b> 어디에든 올 수 있다 → 끝까지 읽고 찾기',
-              '주제문은 <b>여러 개</b>일 수 있다 → 처음과 끝에서 같은 말을 되풀이하는 글',
-              '주제문이 <b>없는</b> 글도 있다 → 그래도 주제는 있으니 내용을 {m:종합}해서 찾기',
-              '주제문에는 {t:빨간 물결}, 나머지 문장에는 {s:파란 밑줄}'] },
-
-    { type: 'exam', run: ['시험에서는', '미리 보기'], title: '오늘 푼 문제, 시험에선 이렇게 나와요',
-      rows: [['다음 글의 <b>요지</b>로 가장 적절한 것은?', '유형 01 주장·요지 (p.64)'], ['다음 글에서 <b>필자가 주장하는 바</b>로 가장 적절한 것은?', '유형 01 주장·요지 (p.64)'],
-             ['다음 글의 <b>주제</b>로 가장 적절한 것은?', '유형 02 주제 (p.68)']],
-      say: ['주제문이 어디에 있든, 몇 개든 {t:주제문}부터 찾기!'] },
 
     { type: 'words', run: ['다음 시간 단어 체크', 'UNIT 02'], title: '지문에 나온 중요 단어',
       words: [['adventurous', '모험심이 강한'], ['alike', '꼭 닮은; 똑같이'], ['passenger', '탑승객'], ['fasten', '매다'], ['gear', '장비'], ['product', '제품'],

@@ -304,6 +304,67 @@ html:fullscreen body.bookpage { background: #fff; }
 .v2 .slide:not(.cover) > .sheet:not(.lines) { align-self: stretch; }
 .v2 .concept-s .sheet { line-height: 1.75; }
 .v2 .say { font-size: 31px; }
+
+/* book look (2026-12-10): same feel as the printed book. white page, yellow title band with a navy label,
+   pink passage boxes, grey rounded speech bubbles, yellow chapter cover; 유형 and 모의고사 use the book's lime band */
+:root { --blue: #2f62ad; --navy: #2f4fa0; --band: #fff0b3; --band2: #ffe27a; --lime: #e6f3c6; --lime2: #7cb342; --sun: #ffc83d; --pinkbox: #fbe9ef; --sheet: #ffffff; --board: #ffffff; }
+body { background: #eceef2; }
+#stage { background: #fff; }
+html:fullscreen body, html:-webkit-full-screen body { background: #fff; }
+.slide { padding-top: 30px; }
+.head { flex-direction: row; align-items: center; gap: 18px; align-self: stretch; background: var(--band); border-radius: 40px; padding: 9px 30px 9px 10px; border-bottom: 0 !important; }
+.run { flex: none; background: var(--navy); color: #fff; border-radius: 30px; padding: 4px 20px 5px; font-size: 22px !important; }
+.run b { color: #fff; }
+.head h2 { color: var(--navy); font-size: 40px; }
+.lime .head { background: var(--lime); }
+.lime .run { background: var(--lime2); }
+.lime .head h2 { color: #3d6b16; }
+.sheet, .sheet.tilt, .sheet.tilt2 { background: var(--pinkbox); box-shadow: none; transform: none; }
+.sheet::before, .sheet::after { display: none; }
+.note, .note.pink { background: #fff; border: 2px solid #d4d4d4; border-radius: 16px; box-shadow: none; transform: none !important; }
+.note.pink { border-color: #f3b8c9; }
+.who, .who.mint, .who.pink { transform: none; box-shadow: none; border-radius: 30px; }
+.who.mint { background: var(--band); } .who.pink { background: var(--pinkbox); }
+.bub { background: #fff; border: 2px solid #d4d4d4 !important; border-radius: 16px; }
+.lined { box-shadow: none; border: 1.5px solid #e3e3e3; }
+.trans { transform: none; box-shadow: 0 0 0 2px #e3e3e3; border-radius: 12px; }
+.q .no { color: var(--blue); }
+
+.head:not(:has(h2)) { background: none; padding-left: 0; }
+.reveal-btn, .tr-btn { top: 36px; }
+.slide:has(.tr-btn) .head:has(h2) { margin-right: 300px; }
+.slide:has(.reveal-btn):not(:has(.tr-btn)) .head:has(h2) { margin-right: 150px; }
+
+.pg-tag { background: var(--navy); color: #fff; padding: 2px 14px 3px; margin-right: 14px; font-size: .8em; }
+.lime .pg-sec { align-self: stretch; background: var(--lime); border-radius: 40px; padding: 8px 26px 8px 10px; color: #3d6b16; }
+.lime .pg-n { width: auto; height: auto; white-space: nowrap; border-radius: 30px; background: var(--lime2); padding: 3px 18px 4px; font-size: 26px; }
+.lime .pg-n::before { content: "유형 "; font-size: .8em; }
+.lime .pg-tag { background: var(--lime2); border-radius: 20px; }
+.lime .pg-sec:not(:has(.pg-n)) { padding-left: 12px; }
+
+/* cover: the book's chapter page, same words as the book; the current UNIT or 유형 is marked in the list */
+.slide.cover { background:
+    radial-gradient(circle at 104% -8%, #ffd96b 0 250px, transparent 251px),
+    radial-gradient(circle at 62% 118%, #ffd25a 0 190px, transparent 191px),
+    var(--sun);
+  padding: 0; word-break: keep-all; }
+.slide.cover.active { display: block; }
+.slide.cover::before, .slide.cover::after { content: none; }
+.cv-card { position: absolute; left: 56px; top: 40px; bottom: 40px; width: 740px; background: #fff; border-radius: 26px; display: flex; flex-direction: column; justify-content: center; padding: 30px 0 34px; }
+.cv-ch { text-align: center; color: #f5a31a; font-size: 58px; font-weight: 700; line-height: 1.1; }
+.cv-t { text-align: center; color: var(--navy); font-size: 52px; font-weight: 700; line-height: 1.2; margin: 6px 0 24px; }
+.cv-desc { background: #fff1c2; text-align: center; font-size: 22px; line-height: 1.55; padding: 18px 40px; color: #3b3424; }
+.cv-list { list-style: none; margin: 26px 0 0; padding: 0 0 0 96px; display: flex; flex-direction: column; gap: 8px; font-size: 28px; color: var(--navy); }
+.cv-list li { display: flex; gap: 22px; align-items: baseline; }
+.cv-list b { flex: none; width: 112px; font-weight: 700; }
+.cv-list li.on span { background: linear-gradient(transparent 58%, #ffd96b 58%, #ffd96b 92%, transparent 92%); font-weight: 700; }
+.cv-tag { position: absolute; right: 64px; top: 64px; background: #fff; color: var(--navy); font-size: 30px; font-weight: 700; padding: 10px 26px; border-radius: 30px; }
+.cv-star { position: absolute; left: 880px; top: 300px; color: #fff; font-size: 92px; font-style: normal; line-height: 1; }
+.cv-dots { position: absolute; left: 850px; top: 470px; width: 196px; height: 150px; background: radial-gradient(circle, #fff 0 7px, transparent 8px) 0 0 / 50px 50px; }
+.cv-ring { position: absolute; right: 120px; bottom: 50px; width: 170px; height: 170px; border-radius: 50%; background: repeating-linear-gradient(0deg, #f39a1e 0 7px, #ffe39a 7px 14px); }
+.cv-tri { position: absolute; right: 36px; bottom: 120px; width: 210px; height: 200px; background: #2f5bb5; clip-path: polygon(8% 0, 100% 52%, 18% 100%); }
+#overview { background: rgba(255, 255, 255, .97); }
+#overview button { background: #fff8db; }
 </style>
 
 <div id="viewport"><div id="stage"></div></div>
@@ -341,6 +402,22 @@ const LBL = '<p class="lbl">문장별 해석 · <span style="color:var(--ink)">�
 const REVEAL = '<button class="reveal-btn" type="button">정답 확인</button>';
 
 /* ---------- slide types ---------- */
+/* chapter pages of the book, word for word (교재 p.13, 39, 63, 81, 95, 115) */
+const CHAP = {
+  1: { ch: 'Chapter 1', t: '글의 주제 찾기', d: ['모든 글에는 글쓴이가 전달하고자 하는', '하나의 주제가 담겨 있습니다.', '독해 문제를 풀 때 주제를 찾는 것은', '가장 기본이 되면서도 중요하답니다.', '주제란 무엇인지, 어떤 특징이 있는지, 어떻게 하면 쉽게 찾을 수 있는지를', '이번 장에서 알아보도록 해요.'],
+       items: [['UNIT 01', '주제문과 보충설명문'], ['UNIT 02', '주제문의 특징'], ['UNIT 03', '주제문을 찾는 단서'], ['UNIT 04', '주제문이 없는 경우']] },
+  2: { ch: 'Chapter 2', t: '글의 흐름 파악하기', d: ['이번 장에서는 글의 흐름을 파악하는 방법을 알아봅시다.', '글은 다양한 형식으로 전개되는데요.', '자주 등장하는 전개 방식을 알아두면', '글에서 중요한 부분이 어디인지 쉽게 알 수 있고,', '문장들 사이의 관계도 파악할 수 있어요.'],
+       items: [['UNIT 01', '연결어를 통해 글의 흐름 파악하기 (1)'], ['UNIT 02', '연결어를 통해 글의 흐름 파악하기 (2)'], ['UNIT 03', '연결어 없이 글의 흐름 파악하기']] },
+  3: { ch: 'Chapter 3', t: '큰 그림 파악하기', d: ['이 챕터에서는 글의 큰 그림,', '즉 글의 전반적이고 핵심적인 내용 파악이 중요한', '문제 유형들에 관해서 알아봅니다.'],
+       items: [['유형 01', '주장·요지'], ['유형 02', '주제'], ['유형 03', '제목'], ['유형 04', '목적']] },
+  4: { ch: 'Chapter 4', t: '흐름 파악하기', d: ['이번 챕터에서는', '글의 흐름을 파악해서 답을 찾는 유형들에 대해', '알아볼 거예요.', 'Part 1에서 배운 내용을 떠올리면서', '유형에 하나씩 익숙해져 보도록 합시다.'],
+       items: [['유형 05', '흐름 무관 문장'], ['유형 06', '글의 순서 배열'], ['유형 07', '문장 삽입']] },
+  5: { ch: 'Chapter 5', t: '추론하기', d: ['이번 챕터에서는', '지문의 빈칸이나 요약문의 빈칸에 들어갈 말,', '어구의 함축적 의미, 글에 등장하는 인물의 심경을', '추론하는 방법을 알아볼 거예요.', '지문 안에 힌트가 있어서 방법만 익힌다면', '어렵지 않게 풀 수 있답니다.'],
+       items: [['유형 08', '빈칸 추론'], ['유형 09', '함의 추론'], ['유형 10', '요약문'], ['유형 11', '심경']] },
+  6: { ch: 'Chapter 6', t: '세부 내용 이해 및 기타', d: ['이번 챕터에서는', '글이나 도표의 세부 내용을 제대로 파악했는지 묻는 유형,', '장문 독해, 그리고 어법과 어휘 유형을 살펴볼 거예요.', '글을 꼼꼼히 읽고 필요한 정보만 찾아낼 수 있다면', '어려움 없이 해결할 수 있으니', '천천히 익혀보도록 해요.'],
+       items: [['유형 12', '내용 일치'], ['유형 13', '실용문·도표'], ['유형 14', '장문'], ['유형 15', '어법'], ['유형 16', '어휘']] },
+  mock: { ch: 'PART 3', t: '미니 모의고사', items: [['1회', '미니 모의고사 1회'], ['2회', '미니 모의고사 2회']] }
+};
 const run = r => r ? `<span class="run"><b>${r[0]}</b>${r[1] ? ' · ' + r[1] : ''}</span>` : '';
 const head = sl => (sl.run || sl.title) ? `<div class="head">${run(sl.run)}${sl.title ? `<h2>${fmt(sl.title)}</h2>` : ''}</div>` : '';
 const note = n => n ? `<div class="note${n.color === 'pink' ? ' pink' : ''}" style="${n.style || ''}">${fmt(n.text)}</div>` : '';
@@ -352,7 +429,13 @@ const TYPES = {
       sl.lines.map(([w, t, later]) => `<div class="bub ${w === 't' ? 't' : 's ' + w}${later ? ' later' : ''}"><span class="who2">${w === 't' ? '선생님' : '학생'}</span><p>${fmt(t)}</p></div>`).join('')
     }</div>${sl.lines.some(l => l[2]) ? REVEAL : ''}</section>`,
 
-  cover: sl => `<section class="slide cover"><div class="ch">${sl.chapter}</div><h1>${sl.title.map(fmt).join('<br>')}</h1><div class="book">${sl.book}</div>${note(sl.note)}</section>`,
+  cover: sl => {
+    const n = (sl.chapter.match(/Chapter (\d)/) || [])[1], c = CHAP[n] || CHAP.mock;
+    const plain = t => t.replace(/\{\w+:([^}]*)\}/g, '$1');
+    const cur = sl.title.map(plain), isOn = it => cur[0] === it[0] || (c === CHAP.mock && cur[1] === it[0]);
+    const on = c.items.some(isOn);
+    return `<section class="slide cover"><div class="cv-card"><div class="cv-ch">${c.ch}</div><div class="cv-t">${c.t}</div>${c.d ? `<div class="cv-desc">${c.d.join('<br>')}</div>` : ''}<ul class="cv-list">${c.items.map(it => `<li class="${isOn(it) ? 'on' : ''}"><b>${it[0]}</b><span>${it[1]}</span></li>`).join('')}</ul></div>${on ? '' : `<div class="cv-tag">${cur[0]}</div>`}<i class="cv-star">✱</i><i class="cv-dots"></i><i class="cv-ring"></i><i class="cv-tri"></i></section>`;
+  },
 
   words: sl => `<section class="slide">${head(sl)}<div class="lined vocab-list" style="margin-top:16px">${
       sl.words.map(([w, m]) => `<div><b>${w}</b> ${sl.hide ? `<span class="ans">${m}</span>` : m}</div>`).join('')
@@ -426,7 +509,7 @@ const TYPES = {
       x.t ? `<p>${fmt(x.t)}</p>` : ''}${x.ko ? `<p class="pg-ko">${x.ko}</p>` : ''}${x.words ? `<div class="pg-words">${x.words.map(([w, m]) => `<div><b>${w}</b> ${m}</div>`).join('')}</div>` : ''}</div>`).join('')}</aside>` : '';
     const trans = sl.trans ? `<div class="trans sm${sl.transKo ? ' ko' : ''}">${sl.transKo ? '' : LBL}<ol>${sl.trans.map(p => `<li><span>${p.lb || ''}</span><div>${sl.transKo ? '' : `<i>${en(p.en, 'trans')}</i>`}<i>${p.ko}</i></div></li>`).join('')}</ol></div>` : '';
     const rev = sl.blocks.some(b => b.opts || b.ans || (b.talk && b.talk.some(l => l[2]))) ? REVEAL : '';
-    const sec = sl.sec ? `<div class="pg-sec">${sl.sec[0] ? `<span class="pg-n">${sl.sec[0]}</span>` : ''}<b>${sl.sec[1]}</b></div>` : '';
+    const sec = sl.sec ? `<div class="pg-sec">${sl.sec[0] ? `<span class="pg-n">${sl.sec[0]}</span>` : ''}<b>${sl.sec[1].includes('　') ? `<span class="pg-tag">${sl.sec[1].split('　')[0]}</span>${sl.sec[1].split('　').slice(1).join(' ')}` : sl.sec[1]}</b></div>` : '';
     return `<section class="slide pg${sl.side ? '' : ' noside'}${sl.sec ? '' : ' nosec'}">${sec}<div class="pg-body"><div class="pg-main">${sl.blocks.map(block).join('')}</div>${side}</div>${trans}${rev}</section>`;
   },
 
@@ -483,6 +566,7 @@ UNIT.slides = UNIT.slides.flatMap(sl => {
 });
 
 if (UNIT.look) document.body.classList.add(...UNIT.look.split(' '));
+if (/^(type|mock)/.test(UNIT.id)) document.body.classList.add('lime');
 const stage = document.getElementById('stage');
 stage.insertAdjacentHTML('afterbegin', UNIT.slides.map((sl, k) => TYPES[sl.type](sl, k)).join(''));
 const slides = [...document.querySelectorAll('.slide')];
@@ -561,7 +645,11 @@ function grow(s) {
     el.querySelectorAll('.ln, .ann > span').forEach(l => { l.style.fontSize = ''; l.style.whiteSpace = ''; });
     let f = parseFloat(getComputedStyle(el).fontSize);
     /* a textbook page has to fit on one slide: shrink it instead when it is too long */
-    if (!fits(el) && el.matches('.bk-body, .pg-body')) { while (!fits(el) && f > 20) { f -= 1; el.style.fontSize = f + 'px'; } return; }
+    if (!fits(el) && el.matches('.bk-body, .pg-body')) { while (!fits(el) && f > 20) { f -= 1; el.style.fontSize = f + 'px'; }
+      const sd = el.querySelector('.pg-side'); let sf = sd ? parseFloat(getComputedStyle(sd).fontSize) : 0;
+      while (sd && !fits(el) && sf > 12) { sf -= .5; sd.style.fontSize = sf + 'px'; }
+      while (!fits(el) && f > 16) { f -= 1; el.style.fontSize = f + 'px'; }
+      return; }
     if (!fits(el)) return;
     while (f < max) { el.style.fontSize = (f + 1) + 'px'; if (!fits(el)) { el.style.fontSize = f + 'px'; break; } f++; }
     return;

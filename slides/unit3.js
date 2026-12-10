@@ -14,21 +14,20 @@ const UNIT = {
       words: [['essential', '필수적인'], ['attempt', '시도'], ['get rid of', '~을 없애다'], ['accomplish', '완수하다'], ['vital', '필수적인'], ['well-being', '행복, 안녕'],
               ['familiar', '익숙한'], ['actual', '실제의'], ['judge', '판단하다'], ['donate', '기부하다'], ['special effect', '특수 효과'], ['pretend', '~인 척하다']] },
 
-    { type: 'tree', run: ['UNIT 03', '오늘 배울 것'], title: '{u:주제문을 찾는 단서 네 가지}',
-      top: '{t:주제문}의 단서',
-      leaves: [['1 주장', '~해야 한다, 중요하다<br>명령문'], ['2 반박', 'However, But<br>뒤의 내용'], ['3 요약, 결론', '앞 내용을 정리하는<br>Therefore, So'], ['4 질문의 답', '질문 바로 뒤에<br>나오는 답']] },
+    { type: 'page', sec: ['1', '주장을 나타내는 표현'],
+      blocks: [
+        { talk: [['t', '앞에 나온 문제들을 풀어보니까 어때?<br>주제문이 왜 중요한지 알겠어?'], ['g', '네! 주제문을 찾으면 문제의 답도 금방 찾을 수 있더라고요.'], ['t', '그걸 벌써 알아내다니 제법인걸!<br>그럼, 주제문을 더 쉽고 빠르게 찾을 수 있는 방법이 있다는 걸 아니?<br>먼저, 주제문은 보통 글쓴이의 견해를 강하게 드러내기 때문에 주장을 나타내는 표현이 포함되거나 명령문인 경우가 많아.']] }],
+      side: [{ h: '개념 정리', t: '주제문에는 글쓴이의 주장이나 생각이 강하게 드러나는 경우가 많다.<br>• ~해야 한다: have to, must, should, need to 등<br>• 중요하다: important, critical(대단히 중요한), necessary, essential, vital(필수적인) 등<br>• 생각이나 권유를 드러내는 표현: I feel that ~, I agree[disagree], Why don’t you ~ 등' }] },
 
-    { type: 'question', run: ['단서 ① 주장을 나타내는 표현', 'p.25'], q: '다음 문장에서 글쓴이의 주장이 드러나는 표현을 찾으시오.', src: '모의 응용', numbered: true,
-      passage: [
-        { en: 'We {mark:[v:have to] find} a way / [ti:to help] poor countries / stand on their own two feet.', ko: '우리는 가난한 나라들이 자립할 수 있도록 도울 방법을 찾아야 한다.' },
-        { en: 'It [v:is] {mark:essential} / [ti:to control] the amount ((of food ((we [v:eat])))) / for our health.', ko: '건강을 위해서 우리가 먹는 음식의 양을 조절하는 것이 필수적이다.' },
-        { en: '{mark:I [v:disagree]} with recent attempts / [ti:to get rid of] the national 55 mph speed limit.', ko: '나는 전국적인 55mph 속도 제한을 없애려는 최근의 시도들에 대해 동의하지 않는다.' }],
-      vocab: [['stand on one’s own two feet', '자립하다'], ['essential', '필수적인'], ['attempt', '시도'], ['get rid of', '~을 없애다'], ['national', '전국적인']] },
+    { type: 'page', sec: ['1', '주장을 나타내는 표현'],
+      blocks: [
+        { talk: [['g', '명령문은 어떤 건지 알겠는데, 주장을 나타내는 표현은 어떤 거예요?'], ['t', '‘~해야 한다, 중요하다, 필요하다’라는 의미를 갖는 표현들이야.<br>‘~라고 생각한다’라는 표현이나 권유를 나타내는 표현도 있어.<br>아래 문장들을 한번 볼까?']] },
+        { pas: [{ en: '1. We have to find a way to help poor countries stand on their own two feet. <span class="src">모의 응용</span>' }, { p: 1, en: '2. It is essential to control the amount of food we eat for our health. <span class="src">모의 응용</span>' }, { p: 1, en: '3. I disagree with recent attempts to get rid of the national 55 mph speed limit.' }], src: '모의' }],
+      side: [{ h: '해석 & 어휘', ko: '1. 우리는 가난한 나라들이 자립할 수 있도록 도울 방법을 찾아야 한다.<br>2. 건강을 위해서 우리가 먹는 음식의 양을 조절하는 것이 필수적이다.<br>3. 나는 전국적인 55mph 속도 제한을 없애려는 최근의 시도들에 대해 동의하지 않는다.', words: [['stand on one’s own two feet', '자립하다'], ['essential', '필수적인'], ['recent', '최근의'], ['attempt', '시도; 시도하다'], ['get rid of', '~을 없애다'], ['national', '전국적인; 국립의']] }] },
 
-    { type: 'concept', run: ['개념 정리 ①', 'p.25'], title: '주제문에는 글쓴이의 {r:주장}이나 {r:생각}이 강하게 드러난다',
-      sheet: { mt: 16, size: 30, text: '{r:~해야 한다}　have to, must, should, need to<br>{r:중요하다}　important, critical(대단히 중요한), necessary, essential, vital(필수적인)<br>{r:생각이나 권유}　I feel that ~, I agree[disagree], Why don’t you ~<br>{r:명령문}　동사원형으로 시작하는 문장' },
-      say: ['이런 표현이 들어간 문장은 {t:주제문}일 가능성이 높아요. 항상 그런 건 아니에요.'] },
-
+    { type: 'page', sec: ['1', '주장을 나타내는 표현'],
+      blocks: [
+        { talk: [['b', '아, 그러니까 필자의 주장이나 생각이 드러나는 표현이 들어간 문장을 찾으면 그게 주제문이라는 거군요?'], ['t', '항상 그런 건 아니지만 주제문일 가능성이 높지.<br>그럼 아래 문제를 풀어보면서 더 확인해보자.']] }] },
     { type: 'question', run: ['CHECK UP ①', 'p.26'], q: '다음 각 문장에서 주제문임을 알 수 있게 해주는 단서를 찾아 동그라미 치시오.', src: '모의 응용', numbered: true,
       passage: [
         { en: '{mark:[v:Focus]} on one task / at a time, / and you[v:’ll accomplish] each task better.', ko: '한 번에 한 가지 과제에 집중하라, 그러면 각 과제를 더 잘 해낼 것이다.' },
@@ -37,25 +36,16 @@ const UNIT = {
       blanks: [['1', 'Focus (명령문)', 'r'], ['2', 'vital', 'r'], ['3', 'Why don’t you', 'r']],
       vocab: [['task', '과제, 일'], ['accomplish', '완수하다'], ['vital', '필수적인'], ['smooth', '순조로운'], ['function', '기능'], ['the homeless', '노숙자']] },
 
-    { type: 'question', run: ['단서 ② 앞의 내용을 반박하는 내용', 'p.26'], q: '두 문장에서 글쓴이가 강조하는 부분은 어디일까?', src: '모의 응용', numbered: true,
-      passage: [
-        { en: 'The foods ((we [v:eat])) [v:lead] to our well-being. / {mark:However}, / if we [v:eat] too much, / the extra calories [v:turn] into fat / and [v:are stored] in our bodies.', ko: '우리가 먹는 음식은 우리의 행복으로 이어진다. 그러나 너무 많이 먹으면 남는 열량은 지방으로 바뀌어 체내에 저장된다.' },
-        { en: '{mark:Even though} Hippocrates [v:lived] / nearly 2,500 years ago, / many ((of his ideas)) [v:sound] very familiar today.', ko: '히포크라테스는 약 2,500년 전에 살았음에도 불구하고, 그의 생각 중 다수는 오늘날에도 아주 익숙하다.' }],
-      vocab: [['lead to A', 'A로 이어지다'], ['well-being', '행복, 안녕'], ['extra', '여분의'], ['store', '저장하다'], ['nearly', '약, 거의'], ['familiar', '익숙한']] },
+    { type: 'page', sec: ['2', '앞의 내용을 반박하는 내용'],
+      blocks: [
+        { talk: [['t', '앞에서 살펴본 표현 말고도 주제문을 찾을 수 있는 단서가 더 있는데,<br>아래 문장들을 보면서 한번 찾아봐.']] },
+        { pas: [{ en: '1. The foods we eat lead to our well-being. However, if we eat too much, the extra calories turn into fat and are stored in our bodies. <span class="src">모의 응용</span>' }, { p: 1, en: '2. Even though Hippocrates lived nearly 2,500 years ago, many of his ideas sound very familiar today.' }], src: '모의' }],
+      side: [{ h: '해석 & 어휘', ko: '1. 우리가 먹는 음식은 우리의 행복으로 이어진다. 그러나 너무 많이 먹으면 남는 열량은 지방으로 바뀌어 체내에 저장된다.<br>2. 히포크라테스는 약 2,500년 전에 살았음에도 불구하고, 그의 생각 중 다수는 오늘날에도 아주 익숙하다.', words: [['lead to A', 'A로 이어지다'], ['well-being', '행복, 안녕, 복지'], ['extra', '여분의, 추가의'], ['store', '저장하다, 보관하다'], ['nearly', '약, 거의'], ['familiar', '익숙한, 친숙한']] }] },
 
-    { type: 'analysis', run: ['단서 ②', '같이 읽어 보기'], title: '반박하는 말 뒤에 핵심이 있다', nonum: true,
-      rows: [
-        { text: '1. 우리가 먹는 음식은 우리의 행복으로 이어진다.', note: '앞의 내용', nc: 'g' },
-        { text: '{r:그러나} 너무 많이 먹으면 남는 열량은 지방으로 바뀐다.', role: 't', note: '강조', nc: 'r' },
-        { text: '2. 히포크라테스는 약 2,500년 전에 살았음{r:에도 불구하고},', note: '앞의 내용', nc: 'g' },
-        { text: '그의 생각 중 다수는 오늘날에도 아주 익숙하다.', role: 't', note: '강조', nc: 'r' }],
-      verdict: '→ 앞의 내용을 반박하면서 하고 싶은 말을 강조해요',
-      say: ['{g:2번에서 강조하는 것은 ‘오늘날까지도 익숙한 히포크라테스의 생각’이에요.}'] },
-
-    { type: 'concept', run: ['개념 정리 ②', 'p.27'], title: '바로 앞의 내용을 {r:반박}하는 내용에 핵심이 담겨 있다',
-      sheet: { mt: 16, size: 32, text: '{r:반박하는 문장에서 볼 수 있는 접속사}<br>but, however, on the other hand, nevertheless,<br>while, although, even though' },
-      say: ['이 말들이 보이면 그 {t:뒤}를 주의 깊게 읽어요.'] },
-
+    { type: 'page', sec: ['2', '앞의 내용을 반박하는 내용'],
+      blocks: [
+        { talk: [['g', '음 … 앞에 나온 내용을 반박하는 내용이 나온다는 게 공통점이네요!', 1], ['t', '와, 제법인데?<br>1번은 우리가 먹는 음식이 우리의 행복으로 이어진다고 하지만 However 다음에 ‘음식을 너무 많이 먹으면 지방으로 바뀐다’라는 내용이 나오지. 바로 이 부분이 주제에 해당한다고 볼 수 있어.', 1], ['g', '그렇다면 2번에서 글쓴이가 강조하려고 하는 건 ‘오늘날까지도 우리에게 익숙한 히포크라테스의 생각’인가요?', 1], ['t', '맞아. 이렇게 앞에 나온 내용을 반박함으로써 글쓴이는 말하고자 하는 내용을 강조하는 거야.', 1]] }],
+      side: [{ h: '개념 정리', t: '바로 앞에 나온 내용을 반박하는 내용에 글쓴이가 말하고자 하는 핵심이 담겨 있다.<br>• 반박하는 문장에서 볼 수 있는 접속사: but, however, on the other hand, nevertheless, while, although, even though 등' }] },
     { type: 'question', run: ['CHECK UP ②', 'p.27'], q: '다음 각 문장에서 주제문임을 알 수 있게 해주는 단서를 찾아 동그라미 치시오.', src: '모의 응용', numbered: true,
       passage: [
         { en: 'Fear ((of sharks)) [v:has kept] many pool swimmers / from [ger:testing] the ocean water. / {mark:However}, / the actual chance ((of [ger:being attacked] by a shark)) [v:is] very small.', ko: '상어에 대한 두려움 때문에 많은 수영장 이용자들이 바닷물에 들어가 보지 못했다. 그러나 실제로 상어에게 공격받을 가능성은 아주 작다.' },
@@ -63,17 +53,17 @@ const UNIT = {
       blanks: [['1', 'However', 'r'], ['2', 'Although', 'r']],
       vocab: [['fear', '두려움'], ['keep A from v-ing', 'A가 v하는 것을 막다'], ['actual', '실제의']] },
 
-    { type: 'question', run: ['단서 ③ 요약과 결론', 'p.28'], q: '두 문장은 글의 어느 부분에 나올까?', src: '모의 응용', numbered: true,
-      passage: [
-        { en: '{mark:Therefore}, / [ger:judging] ((whether something [v:is] right or wrong)) / [v:is based] on individual societies’ beliefs.', ko: '그러므로 어떤 것이 옳고 그른지 판단하는 것은 개별 사회의 신념에 근거한다.' },
-        { en: '{mark:From these facts}, / we [v:can see] / that sound [v:can be carried] to the ear / by various materials.', ko: '이러한 사실로부터, 우리는 소리가 다양한 물질을 통해 귀로 전달될 수 있다는 것을 알 수 있다.' }],
-      blanks: [['위치', '글의 마지막, 결론', 'r']],
-      vocab: [['judge', '판단하다'], ['whether', '~인지'], ['be based on', '~에 근거하다'], ['individual', '개별의'], ['carry', '전달하다'], ['material', '물질']] },
+    { type: 'page', sec: ['3', '요약과 결론'],
+      blocks: [
+        { talk: [['t', '이젠 주제문을 찾을 수 있는 세 번째 단서를 알아볼 차례야.<br>아래 문장들을 읽어보자.']] },
+        { pas: [{ en: '1. Therefore, judging whether something is right or wrong is based on individual societies’ beliefs. <span class="src">모의</span>' }, { p: 1, en: '2. From these facts, we can see that sound can be carried to the ear by various materials.' }], src: '모의 응용' },
+        { talk: [['b', '두 문장 모두 글의 결론 부분에 해당하는 것 같아요.<br>앞의 내용을 토대로 결론을 내리고 있는 거죠?', 1]] }],
+      side: [{ h: '해석 & 어휘', ko: '1. 그러므로 어떤 것이 옳고 그른지 판단하는 것은 개별 사회의 신념에 근거한다.<br>2. 이러한 사실로부터, 우리는 소리가 다양한 물질을 통해 귀로 전달될 수 있다는 것을 알 수 있다.', words: [['judge', '판단하다; 추정하다'], ['whether', '~인지'], ['be based on', '~에 근거하다'], ['individual', '개별의; 개인의'], ['fact', '사실'], ['carry', '전달하다; 나르다'], ['various', '다양한'], ['material', '물질; 원료; 재료']] }] },
 
-    { type: 'concept', run: ['개념 정리 ③', 'p.28'], title: '결론을 내리거나 {r:요약}하는 문장은 주제문일 가능성이 높다',
-      sheet: { mt: 16, size: 32, text: '{r:결론을 내릴 때 쓰는 접속사}<br>therefore, so, as a result, consequently(그 결과),<br>thus(따라서), hence(이런 이유로), ultimately(결국)' },
-      say: ['글의 {r:마지막}에서 앞의 내용을 정리하는 문장을 찾아요.'] },
-
+    { type: 'page', sec: ['3', '요약과 결론'],
+      blocks: [
+        { talk: [['t', '맞았어! 이렇게 글의 마지막 부분에 와서 지문의 내용에 대해 결론을 내리거나 내용 전체를 요약하는 문장은 주제문일 가능성이 아주 높아.']] }],
+      side: [{ h: '개념 정리', t: '앞의 내용을 요약하는 문장이 주제문일 가능성이 높다.<br>• 결론을 내릴 때 쓰는 접속사: therefore, so, as a result, consequently(그 결과), thus(따라서), hence(이런 이유로), ultimately(결국) 등' }] },
     { type: 'question', run: ['CHECK UP ③', 'p.28'], q: '다음 글을 읽고 주제문을 찾아 번호를 쓰시오.', src: '모의 응용', circled: true, small: true,
       passage: [
         { en: 'Some people [v:need] money / more than we [v:do].', ko: '어떤 사람들은 우리보다 돈이 더 필요하다.' },
@@ -94,28 +84,19 @@ const UNIT = {
       verdict: '→ 결론(So)과 주장(should)이 함께! 주제문 ⑤',
       say: ['{g:④도 However 뒤에 오지만, 글쓴이가 바라는 행동은 ⑤에서 결론으로 나와요.}'] },
 
-    { type: 'question', run: ['단서 ④ 질문에 대한 답변', 'p.29'], q: '주제문을 찾고, 뒤에 이어질 내용을 예상해 보시오.', src: '모의', circled: true,
-      passage: [
-        { en: '{mark:Have you ever [v:wondered]} / how movies ((set in the winter)) [v:can be filmed] / in the summer?', ko: '겨울이 배경인 영화들이 어떻게 여름에 촬영될 수 있는지 궁금해 한 적이 있는가?' },
-        { en: 'The answer ((to this question)) [v:is] special effects.', ko: '이 질문에 대한 대답은 특수 효과이다.' },
-        { en: 'Special effects [v:help] / make the movies seem more realistic.', ko: '특수 효과는 영화를 더 현실적으로 보이게 하는 데 도움을 준다.' }],
-      blanks: [['주제문', '②', 'r'], ['이어질 내용', '특수 효과를 사용한 영화의 예', 'b']],
-      vocab: [['set', '(영화의) 배경을 설정하다'], ['special effect', '특수 효과'], ['realistic', '현실적인']] },
+    { type: 'page', sec: ['4', '질문에 대한 답변'],
+      blocks: [
+        { talk: [['t', '마지막 네 번째 단서를 알아볼까?<br>글을 읽다 보면 무언가에 대한 질문을 하는 걸 볼 수 있는데, 지문 내에서 그 질문에 대한 답이 주어진다면 그게 바로 주제문에 해당할 가능성이 높아.<br>아래 예를 살펴보자.']] },
+        { pas: [{ en: 'Have you ever wondered how movies set in the winter can be filmed in the summer? The answer to this question is special effects. Special effects help make the movies seem more realistic.' }], src: '모의' },
+        { talk: [['t', '혹시 이 뒤에 이어질 내용이 뭔지 예상할 수 있겠니?']] }],
+      side: [{ h: '해석 & 어휘', ko: '겨울이 배경인 영화들이 어떻게 여름에 촬영될 수 있는지 궁금해 한 적이 있는가? 이 질문에 대한 대답은 특수 효과이다. 특수 효과는 영화를 더 현실적으로 보이게 하는 데 도움을 준다.', words: [['set', '(영화·연극의) 배경[무대]을 설정하다'], ['special effect', '특수 효과'], ['realistic', '현실적인']] }] },
 
-    { type: 'question', run: ['단서 ④ 질문에 대한 답변', 'p.29 이어지는 내용'], src: '모의 응용', circled: true,
-      passage: [
-        { en: 'As an example, / snow [v:is made] by machines / in Hollywood.', ko: '한 예로, 할리우드에서 눈은 기계로 만들어진다.' },
-        { en: 'The 1946 film, It’s a Wonderful Life, / [v:shows] snow ((produced with special effects)).', ko: '1946년 영화 <멋진 인생>은 특수 효과로 만들어진 눈을 보여준다.' },
-        { en: 'The movie [v:was] actually [v:filmed] / in the summer.', ko: '그 영화는 실제로는 여름에 촬영되었다.' },
-        { en: 'Another example [v:is] rain.', ko: '또 다른 예는 비이다.' },
-        { en: 'Rather than [ger:waiting] around / for the rain [ti:to fall], / Hollywood [v:creates] its own.', ko: '할리우드는 비가 내릴 때까지 그냥 기다리기보다는, 스스로 비를 만들어낸다.' }],
-      blanks: [['예시 1', '눈', 'b'], ['예시 2', '비', 'b']],
-      vocab: [['wait around', '(하는 일 없이) 그냥 기다리다'], ['rather than', '~보다는']] },
-
-    { type: 'concept', run: ['개념 정리 ④', 'p.29'], title: '글 속 {r:질문}에 대한 {r:답}이 주제문일 가능성이 높다',
-      sheet: { mt: 16, size: 32, text: '{c:질문} 겨울 영화를 어떻게 여름에 찍을까?<br>{t:답 = 주제문} 그 답은 특수 효과이다.<br>{s:보충설명} 예시 1 눈, 예시 2 비' },
-      say: ['주제문만 보고도 글 전체의 내용을 예상할 수 있어요.'] },
-
+    { type: 'page', sec: ['4', '질문에 대한 답변'],
+      blocks: [
+        { talk: [['g', '음, 주제문은 두 번째 문장이고, 주제문을 구체적으로 설명하는 내용이 이어져야 하니 ‘특수 효과를 사용한 영화의 예’가 나올 것 같아요.']] },
+        { pas: [{ en: 'As an example, snow is made by machines in Hollywood. The 1946 film, <i>It’s a Wonderful Life</i>, shows snow produced with special effects. The movie was actually filmed in the summer. Another example is rain. Rather than waiting around for the rain to fall, Hollywood creates its own.' }], src: '모의 응용' },
+        { talk: [['t', '네 말이 맞았어! 주제문만 보고도 글 전체의 내용을 예상할 수 있다니,<br>왜 주제문을 찾는 게 중요한지 확실히 알 수 있겠지?']] }],
+      side: [{ h: '해석 & 어휘', ko: '한 예로, 할리우드에서 눈은 기계로 만들어진다. 1946년 영화 &lt;멋진 인생&gt;은 특수 효과로 만들어진 눈을 보여준다. 그 영화는 실제로는 여름에 촬영되었다. 또 다른 예는 비이다. 할리우드는 비가 내릴 때까지 그냥 기다리기보다는, 스스로 비를 만들어낸다.', words: [['wait around', '(특별히 하는 일 없이) 그냥 기다리다']] }] },
     { type: 'question', run: ['기출 지문으로 [1-3]', 'p.30'], src: '모의 응용', circled: true, small: true, split: true, qsize: 27,
       passage: [
         { en: 'Many people [v:like] / [ti:to have] a full calendar.', ko: '많은 사람들이 일정표가 꽉 차 있는 것을 좋아한다.' },
@@ -173,18 +154,6 @@ const UNIT = {
         { text: '그리고 당신의 마음속이 따뜻해진다.', role: 's', note: '이유 3', nc: 'b' }],
       verdict: '→ 4번 ②　5번 ③　6번 ③',
       say: ['{g:Why don’t you ~?는 권유하는 표현, 단서 ①이에요.}'] },
-
-    { type: 'summary', run: ['UNIT 03', '오늘의 정리'], title: '{u:주제문을 찾는 단서}',
-      items: ['{r:주장} have to, must, should, important, essential, vital, Why don’t you ~, 명령문',
-              '{r:반박} but, however, although, even though 뒤의 내용',
-              '{r:요약, 결론} therefore, so, as a result, thus 로 시작하는 문장',
-              '{r:질문의 답} 글 속 질문 바로 뒤에 나오는 답',
-              '단서를 찾으면 {c:동그라미}, 주제문에는 {t:빨간 물결}'] },
-
-    { type: 'exam', run: ['시험에서는', '미리 보기'], title: '오늘 푼 문제, 시험에선 이렇게 나와요',
-      rows: [['다음 글에서 <b>필자가 주장하는 바</b>로 가장 적절한 것은?', '유형 01 주장·요지 (p.64)'], ['다음 글의 <b>요지</b>로 가장 적절한 것은?', '유형 01 주장·요지 (p.64)'],
-             ['다음 글의 <b>주제</b>로 가장 적절한 것은?', '유형 02 주제 (p.68)']],
-      say: ['단서에 동그라미부터 치면 {t:주제문}이 빨리 보여요.'] },
 
     { type: 'words', run: ['다음 시간 단어 체크', 'UNIT 03'], title: '지문에 나온 중요 단어',
       words: [['attempt', '시도'], ['accomplish', '완수하다'], ['function', '기능'], ['extra', '여분의'], ['actual', '실제의'], ['individual', '개별의'],
