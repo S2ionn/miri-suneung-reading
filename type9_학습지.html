@@ -32,6 +32,9 @@ h2 small { font-weight: 400; color: var(--pencil); margin-left: 6px; }
 .words span { flex: 1; border-bottom: 1px solid var(--rule); }
 .print { position: fixed; right: 16px; bottom: 16px; font: inherit; font-size: 14px; padding: 8px 16px; border: 0; border-radius: 4px; background: var(--ink); color: #fff; cursor: pointer; }
 @media print { body { background: #fff; } .page { margin: 0; padding: 0; max-width: none; } .print { display: none; } }
+/* 밑줄 끊김 방지 */
+body{text-decoration-skip-ink:none}
+u{text-underline-offset:.25em}
 </style>
 </head>
 <body>
