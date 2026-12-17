@@ -11,8 +11,8 @@ const UNIT = {
       book: '미리 수능 영어 기초 독해 · p.25~31' },
 
     { type: 'words', run: ['시작', '오늘 지문 단어 미리 보기'], title: '아는 단어는 뜻 말하기, 모르는 단어는 {r:✓} 표시', hide: true,
-      words: [['essential', '필수적인'], ['attempt', '시도'], ['get rid of', '~을 없애다'], ['accomplish', '완수하다'], ['vital', '필수적인'], ['well-being', '행복, 안녕'],
-              ['familiar', '익숙한'], ['actual', '실제의'], ['judge', '판단하다'], ['donate', '기부하다'], ['special effect', '특수 효과'], ['pretend', '~인 척하다']] },
+      words: [['essential', '필수적인'], ['attempt', '시도; 시도하다'], ['get rid of', '~을 없애다'], ['accomplish', '완수하다, 해내다'], ['vital', '필수적인'], ['well-being', '행복, 안녕, 복지'],
+              ['familiar', '익숙한, 친숙한'], ['actual', '실제의, 사실상의'], ['judge', '판단하다; 추정하다'], ['donate', '기부하다'], ['special effect', '특수 효과'], ['pretend', '~인 척하다']] },
 
     { type: 'page', sec: ['1', '주장을 나타내는 표현'],
       blocks: [
@@ -30,11 +30,11 @@ const UNIT = {
         { talk: [['b', '아, 그러니까 필자의 주장이나 생각이 드러나는 표현이 들어간 문장을 찾으면 그게 주제문이라는 거군요?'], ['t', '항상 그런 건 아니지만 주제문일 가능성이 높지.<br>그럼 아래 문제를 풀어보면서 더 확인해보자.']] }] },
     { type: 'question', run: ['CHECK UP ①', 'p.26'], q: '다음 각 문장에서 주제문임을 알 수 있게 해주는 단서를 찾아 동그라미 치시오.', src: '모의 응용', numbered: true,
       passage: [
-        { en: '{mark:[v:Focus]} on one task / at a time, / and you[v:’ll accomplish] each task better.', ko: '한 번에 한 가지 과제에 집중하라, 그러면 각 과제를 더 잘 해낼 것이다.' },
-        { en: 'Water [v:is] {mark:vital} / for the smooth function ((of our brain)).', ko: '물은 뇌가 순조롭게 기능하는 데 필수적이다.' },
-        { en: '{mark:Why [v:don’t] you} [v:give] your old shoes or jacket / to the homeless?', ko: '낡은 신발이나 재킷을 노숙자에게 주는 게 어때?' }],
+        { en: '{mark:[v:Focus]} on one task / at a time, / and you[v:’ll accomplish] each task better.', ko: '한 번에 하나의 과제에 집중하라. 그러면 각 과제를 더 잘 완수할 것이다.' },
+        { en: 'Water [v:is] {mark:vital} / for the smooth function ((of our brain)).', ko: '물은 우리 뇌의 순조로운 기능을 위해 필수적이다.' },
+        { en: '{mark:Why [v:don’t] you} [v:give] your old shoes or jacket / to the homeless?', ko: '낡은 신발과 재킷을 노숙자들에게 주는 게 어떤가요?' }],
       blanks: [['1', 'Focus (명령문)', 'r'], ['2', 'vital', 'r'], ['3', 'Why don’t you', 'r']],
-      vocab: [['task', '과제, 일'], ['accomplish', '완수하다'], ['vital', '필수적인'], ['smooth', '순조로운'], ['function', '기능'], ['the homeless', '노숙자']] },
+      vocab: [['task', '과제, 일'], ['accomplish', '완수하다, 해내다'], ['vital', '필수적인'], ['smooth', '순조로운'], ['function', '기능'], ['the homeless', '노숙자']] },
 
     { type: 'page', sec: ['2', '앞의 내용을 반박하는 내용'],
       blocks: [
@@ -48,10 +48,10 @@ const UNIT = {
       side: [{ h: '개념 정리', t: '바로 앞에 나온 내용을 반박하는 내용에 글쓴이가 말하고자 하는 핵심이 담겨 있다.<br>• 반박하는 문장에서 볼 수 있는 접속사: but, however, on the other hand, nevertheless, while, although, even though 등' }] },
     { type: 'question', run: ['CHECK UP ②', 'p.27'], q: '다음 각 문장에서 주제문임을 알 수 있게 해주는 단서를 찾아 동그라미 치시오.', src: '모의 응용', numbered: true,
       passage: [
-        { en: 'Fear ((of sharks)) [v:has kept] many pool swimmers / from [ger:testing] the ocean water. / {mark:However}, / the actual chance ((of [ger:being attacked] by a shark)) [v:is] very small.', ko: '상어에 대한 두려움 때문에 많은 수영장 이용자들이 바닷물에 들어가 보지 못했다. 그러나 실제로 상어에게 공격받을 가능성은 아주 작다.' },
-        { en: '{mark:Although} televisions, the internet, and computers [v:are] all over the world, / different countries [v:have] different names / for them.', ko: '텔레비전, 인터넷, 컴퓨터는 전 세계에 있지만, 나라마다 그것들을 부르는 이름이 다르다.' }],
+        { en: 'Fear ((of sharks)) [v:has kept] many pool swimmers / from [ger:testing] the ocean water. / {mark:However}, / the actual chance ((of [ger:being attacked] by a shark)) [v:is] very small.', ko: '상어에 대한 두려움은 수영장에서 수영하는 사람들 다수가 바닷물을 시험해보는 것을 막아왔다. (바다에서 수영해보지 못하게 했다.) 하지만, 상어에게 공격당할 실제 가능성은 아주 적다.' },
+        { en: '{mark:Although} televisions, the internet, and computers [v:are] all over the world, / different countries [v:have] different names / for them.', ko: '텔레비전, 인터넷, 컴퓨터가 세계 도처에 있지만, 나라마다 그것들에 각기 다른 이름을 쓴다.' }],
       blanks: [['1', 'However', 'r'], ['2', 'Although', 'r']],
-      vocab: [['fear', '두려움'], ['keep A from v-ing', 'A가 v하는 것을 막다'], ['actual', '실제의']] },
+      vocab: [['fear', '두려움'], ['keep A from v-ing', 'A가 v하는 것을 막다'], ['actual', '실제의, 사실상의']] },
 
     { type: 'page', sec: ['3', '요약과 결론'],
       blocks: [
@@ -66,13 +66,13 @@ const UNIT = {
       side: [{ h: '개념 정리', t: '앞의 내용을 요약하는 문장이 주제문일 가능성이 높다.<br>• 결론을 내릴 때 쓰는 접속사: therefore, so, as a result, consequently(그 결과), thus(따라서), hence(이런 이유로), ultimately(결국) 등' }] },
     { type: 'question', run: ['CHECK UP ③', 'p.28'], q: '다음 글을 읽고 주제문을 찾아 번호를 쓰시오.', src: '모의 응용', circled: true, small: true,
       passage: [
-        { en: 'Some people [v:need] money / more than we [v:do].', ko: '어떤 사람들은 우리보다 돈이 더 필요하다.' },
-        { en: 'For example, / some people [v:have lost] their homes / due to natural disasters or war.', ko: '예를 들어, 어떤 사람들은 자연재해나 전쟁 때문에 집을 잃었다.' },
-        { en: 'Now, / I [v:know] / that some kids [v:might not want] / [ti:to give up] their birthday presents, / and I [v:understand].', ko: '이제, 나는 어떤 아이들은 생일 선물을 포기하고 싶지 않을 수도 있다는 것을 알고, 이해한다.' },
-        { en: 'However, / [v:remember] / that we [v:can live] / without new toys or games, / but everyone [v:needs] [ti:to eat].', ko: '하지만, 우리는 새 장난감이나 게임 없이 살 수 있어도 모든 사람은 먹어야 한다는 것을 기억하라.' },
-        { en: '{mark:So}, / we {mark:[v:should tell]} our friends and family / [ti:to donate] money to a charity / instead of [ger:buying] us presents.', ko: '그러니, 우리는 친구와 가족에게 우리에게 선물을 사 주는 대신 자선단체에 돈을 기부하라고 말해야 한다.' }],
+        { en: 'Some people [v:need] money / more than we [v:do].', ko: '어떤 사람들은 우리가 필요로 하는 것보다 돈을 더 많이 필요로 한다.' },
+        { en: 'For example, / some people [v:have lost] their homes / due to natural disasters or war.', ko: '예를 들어, 어떤 이들은 자연재해나 전쟁 때문에 집을 잃었다.' },
+        { en: 'Now, / I [v:know] / that some kids [v:might not want] / [ti:to give up] their birthday presents, / and I [v:understand].', ko: '자, 나는 몇몇 아이들이 자신의 생일 선물을 포기하길 원하지 않을 수도 있다는 것을 알고, 이해한다.' },
+        { en: 'However, / [v:remember] / that we [v:can live] / without new toys or games, / but everyone [v:needs] [ti:to eat].', ko: '하지만, 우리는 새로운 장난감이나 게임 없이도 살 수 있지만 모두가 먹어야 한다는 것을 기억하라.' },
+        { en: '{mark:So}, / we {mark:[v:should tell]} our friends and family / [ti:to donate] money to a charity / instead of [ger:buying] us presents.', ko: '따라서, 우리는 친구들과 가족들에게 우리의 선물을 사주는 대신 돈을 자선단체에 기부하라고 말해야 한다.' }],
       blanks: [['주제문', '⑤', 'r']],
-      vocab: [['due to A', 'A 때문에'], ['natural disaster', '자연재해'], ['give up', '포기하다'], ['donate', '기부하다'], ['charity', '자선단체']] },
+      vocab: [['due to A', 'A 때문에'], ['natural disaster', '자연재해'], ['give up', '포기하다, 단념하다'], ['present', '선물'], ['donate', '기부하다'], ['charity', '자선단체']] },
 
     { type: 'analysis', run: ['CHECK UP ③', '같이 읽어 보기'], title: '마지막에 So로 결론을 내리는 글', circled: true,
       rows: [
@@ -99,17 +99,17 @@ const UNIT = {
       side: [{ h: '해석 & 어휘', ko: '한 예로, 할리우드에서 눈은 기계로 만들어진다. 1946년 영화 &lt;멋진 인생&gt;은 특수 효과로 만들어진 눈을 보여준다. 그 영화는 실제로는 여름에 촬영되었다. 또 다른 예는 비이다. 할리우드는 비가 내릴 때까지 그냥 기다리기보다는, 스스로 비를 만들어낸다.', words: [['wait around', '(특별히 하는 일 없이) 그냥 기다리다']] }] },
     { type: 'question', run: ['기출 지문으로 [1-3]', 'p.30'], src: '모의 응용', circled: true, small: true, split: true, qsize: 27,
       passage: [
-        { en: 'Many people [v:like] / [ti:to have] a full calendar.', ko: '많은 사람들이 일정표가 꽉 차 있는 것을 좋아한다.' },
+        { en: 'Many people [v:like] / [ti:to have] a full calendar.', ko: '많은 사람들은 꽉 찬 일정표를 갖고 싶어 한다.' },
         { en: 'How about you?', ko: '당신은 어떤가?' },
-        { en: 'When you [v:find] / there [v:is] blank space on your calendar, / [v:are] you uneasy about it?', ko: '일정표에 빈칸이 있는 것을 발견하면, 그것 때문에 불안한가?' },
-        { en: '[v:Get] comfortable / about [ger:having] unscheduled time / because important activities often [v:take] more time / than you [v:expected].', ko: '중요한 활동은 종종 예상보다 시간이 더 걸리기 때문에, 계획되지 않은 시간을 갖는 것을 편하게 여겨라.' },
-        { en: 'Unscheduled time [v:leaves] room / for important events and other surprises.', ko: '계획되지 않은 시간은 중요한 일과 다른 뜻밖의 일을 위한 여지를 남긴다.' },
-        { en: 'Unscheduled time [v:protects] you / when a project [v:takes] longer / than you [v:expected].', ko: '계획되지 않은 시간은 프로젝트가 예상보다 오래 걸릴 때 당신을 지켜 준다.' }],
+        { en: 'When you [v:find] / there [v:is] blank space on your calendar, / [v:are] you uneasy about it?', ko: '일정표에 공백이 있는 걸 발견했을 때, 그것에 대해 불안해하는가?' },
+        { en: '[v:Get] comfortable / about [ger:having] unscheduled time / because important activities often [v:take] more time / than you [v:expected].', ko: '중요한 활동은 종종 예상했던 것보다 더 많은 시간이 걸리므로 미리 계획되지 않은 시간을 갖는 것에 대해 편하게 생각하라.' },
+        { en: 'Unscheduled time [v:leaves] room / for important events and other surprises.', ko: '미리 계획되지 않은 시간은 중요한 일이나 다른 놀라운 상황을 위한 여지를 남겨둔다.' },
+        { en: 'Unscheduled time [v:protects] you / when a project [v:takes] longer / than you [v:expected].', ko: '계획되지 않은 시간은 프로젝트가 예상했던 것보다 더 오래 걸릴 때 당신을 보호해준다.' }],
       qlist: [
         ['1', '소재: ① a full calendar　② unscheduled time　③ important activities', '②'],
         ['2', '①~⑥ 중 글쓴이의 주장이 가장 강하게 드러나는 문장은?', '④'],
         ['3', '주제: ① the efficiency of a tight schedule　② the necessity of having unscheduled time　③ the importance of finishing work in time　④ difficulties in time management　⑤ efforts to reduce unscheduled time', '②']],
-      vocab: [['uneasy', '불안한'], ['unscheduled', '미리 계획되지 않은'], ['leave room for', '~의 여지를 남기다'], ['efficiency', '효율성'], ['tight', '빠듯한'], ['necessity', '필요성']] },
+      vocab: [['calendar', '일정표; 달력'], ['uneasy', '불안한'], ['unscheduled', '미리 계획되지 않은'], ['expect', '예상하다, 기대하다'], ['leave room for', '~의 여지를 남기다'], ['[선택지]', ''], ['efficiency', '효율성, 능률'], ['tight', '빠듯한; 꽉 조이는'], ['necessity', '필요성'], ['management', '관리']] },
 
     { type: 'pair', run: ['짝 활동', '기출 [1-3]'], title: '둘이 나눠서 읽어 보기', a: '① · ③ · ⑤ 문장', b: '② · ④ · ⑥ 문장',
       steps: ['내 문장의 <b class="v">동사</b>에 동그라미, 끊어 읽는 곳에 {r:/} 표시', '내 문장을 해석해서 짝에게 설명하기',
@@ -128,17 +128,17 @@ const UNIT = {
 
     { type: 'question', run: ['기출 지문으로 [4-6]', 'p.31'], src: '모의 응용', circled: true, small: true, split: true, qsize: 27,
       passage: [
-        { en: 'When you [v:cross] paths / with a stranger, / how [v:do] you [v:react]?', ko: '낯선 사람과 마주칠 때, 당신은 어떻게 반응하는가?' },
-        { en: 'You probably [v:look away] / or [v:pretend] / you [v:are looking] at something else.', ko: '당신은 아마 눈길을 돌리거나 다른 것을 보고 있는 척할 것이다.' },
-        { en: 'Well, / why [v:don’t] you [v:give] them a big smile / instead?', ko: '자, 대신 그들에게 활짝 웃어 주는 게 어떤가?' },
-        { en: 'It [v:does not cost] you anything, / and it[v:’s] a lot more fun / than [ger:pretending] you[v:’re] not there.', ko: '그것은 아무 비용도 들지 않고, 그 자리에 없는 척하는 것보다 훨씬 더 재미있다.' },
-        { en: 'When you [v:smile] at people ((who [v:are not expecting] it)), / some people [v:blush], / and others [v:are] surprised and [v:smile] back.', ko: '그것을 예상하지 못한 사람들에게 미소를 지으면, 어떤 사람들은 얼굴을 붉히고, 다른 사람들은 놀라서 미소로 답한다.' },
-        { en: 'And it [v:makes] you / feel all warm inside.', ko: '그리고 그것은 당신의 마음속을 따뜻하게 만든다.' }],
+        { en: 'When you [v:cross] paths / with a stranger, / how [v:do] you [v:react]?', ko: '낯선 사람과 우연히 마주칠 때 당신은 어떻게 반응하는가?' },
+        { en: 'You probably [v:look away] / or [v:pretend] / you [v:are looking] at something else.', ko: '아마도 눈길을 돌리거나 다른 무언가를 보고 있는 척할 것이다.' },
+        { en: 'Well, / why [v:don’t] you [v:give] them a big smile / instead?', ko: '자, 그 대신 그들에게 크게 미소를 보내는 것은 어떤가?' },
+        { en: 'It [v:does not cost] you anything, / and it[v:’s] a lot more fun / than [ger:pretending] you[v:’re] not there.', ko: '그것은 비용이 전혀 들지 않고, 거기 없는 척하는 것보다 훨씬 더 재미있다.' },
+        { en: 'When you [v:smile] at people ((who [v:are not expecting] it)), / some people [v:blush], / and others [v:are] surprised and [v:smile] back.', ko: '예상하지 못하고 있는 사람에게 미소를 지을 때, 어떤 이들은 얼굴이 붉어지고 다른 이들은 놀라며 미소를 지어준다.' },
+        { en: 'And it [v:makes] you / feel all warm inside.', ko: '그리고 그것은 당신의 마음속을 온통 따뜻하게 느끼게 해준다.' }],
       qlist: [
         ['4', '소재: ① crossing paths　② smiling at strangers　③ feeling warm inside', '②'],
         ['5', '①~⑥ 중 글쓴이의 주장이 가장 강하게 드러나는 문장은?', '③'],
         ['6', '주장: ① 어려움에 처한 사람을 외면하지 마라　② 작은 선물에도 감사하는 마음을 가져라　③ 낯선 사람과 마주치면 먼저 미소를 지어라　④ 대화를 할 때는 상대방과 시선을 맞추어라　⑤ 억지웃음으로 상대방을 불편하게 하지 마라', '③']],
-      vocab: [['cross paths', '(우연히) 마주치다'], ['react', '반응하다'], ['look away', '눈길을 돌리다'], ['pretend', '~인 척하다'], ['cost', '비용이 들다'], ['blush', '얼굴을 붉히다']] },
+      vocab: [['cross paths', '(우연히) 마주치다'], ['react', '반응하다'], ['look away', '눈길을 돌리다'], ['pretend', '~인 척하다'], ['cost', '비용이 들다; 값, 비용'], ['blush', '얼굴을 붉히다']] },
 
     { type: 'pair', run: ['짝 활동', '기출 [4-6]'], title: '둘이 나눠서 읽어 보기', a: '① · ③ · ⑤ 문장', b: '② · ④ · ⑥ 문장',
       steps: ['내 문장의 <b class="v">동사</b>에 동그라미, 끊어 읽는 곳에 {r:/} 표시', '내 문장을 해석해서 짝에게 설명하기',
@@ -156,7 +156,7 @@ const UNIT = {
       say: ['{g:Why don’t you ~?는 권유하는 표현, 단서 ①이에요.}'] },
 
     { type: 'words', run: ['다음 시간 단어 체크', 'UNIT 03'], title: '지문에 나온 중요 단어',
-      words: [['attempt', '시도'], ['accomplish', '완수하다'], ['function', '기능'], ['extra', '여분의'], ['actual', '실제의'], ['individual', '개별의'],
+      words: [['attempt', '시도; 시도하다'], ['accomplish', '완수하다, 해내다'], ['function', '기능'], ['extra', '여분의, 추가의'], ['actual', '실제의, 사실상의'], ['individual', '개별의; 개인의'],
               ['various', '다양한'], ['charity', '자선단체'], ['realistic', '현실적인'], ['uneasy', '불안한'], ['react', '반응하다'], ['blush', '얼굴을 붉히다']] }
   ]
 };

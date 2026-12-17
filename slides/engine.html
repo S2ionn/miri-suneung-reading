@@ -95,8 +95,9 @@ h2 { font-size: 44px; display: inline; }
 .opts .right { position: relative; }
 .opts .right::after { content: ""; position: absolute; inset: -6px -14px; border: 3px solid var(--red); border-radius: 52% 46% 55% 44% / 58% 50% 48% 44%; transform: rotate(-3deg); opacity: 0; }
 .slide.show .opts .right::after { opacity: 1; }
-.foot { margin-top: auto; border-top: 1.5px solid var(--pencil); padding-top: 10px; white-space: nowrap; font-size: 24px; color: var(--pencil); line-height: 1.6; }
+.foot { margin-top: auto; border-top: 1.5px solid var(--pencil); padding-top: 10px; white-space: normal; font-size: 24px; color: var(--pencil); line-height: 1.6; }
 .foot b { color: var(--ink); }
+.foot .fv { display: inline-block; white-space: nowrap; margin-right: 1em; }
 .ans { visibility: hidden; color: var(--red); font-weight: 700; }
 .slide.show .ans { visibility: visible; }
 .slide.show .mark { background: linear-gradient(100deg, transparent 2%, var(--green-hl) 4%, var(--green-hl) 96%, transparent 98%); }
@@ -167,7 +168,8 @@ h2 { font-size: 44px; display: inline; }
 .lined.exam { font-size: 33px; line-height: 64px; background-image: repeating-linear-gradient(transparent 0 62px, var(--rule) 62px 64px); }
 .vocab-list { columns: 2; column-gap: 60px; }
 .vocab-list div { break-inside: avoid; }
-.vocab-list b { display: inline-block; min-width: 190px; }
+.vocab-list div { display: flex; gap: .3em; }
+.vocab-list b { flex: none; min-width: 190px; }
 
 /* pair activity */
 .duo { display: flex; gap: 40px; margin-top: 10px; }
@@ -234,6 +236,9 @@ button:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 .slide.bk { padding-top: 40px; }
 .bk-voc { font-size: 19px; line-height: 1.5; color: var(--pencil); border-left: 1.5px solid var(--rule); padding-left: 18px; align-self: start; }
 .bk-voc b { color: var(--ink); font-weight: 400; }
+.bk-body:has(.bk-voc.two) { grid-template-columns: 1fr 440px; }
+.bk-voc.two { columns: 2; column-gap: 22px; }
+.bk-voc.two div { break-inside: avoid; }
 .trans li.wide { grid-template-columns: 1fr; }
 .trans li.wide > span { font-size: .8em; }
 
@@ -453,7 +458,7 @@ const TYPES = {
   },
 
   words: sl => `<section class="slide">${head(sl)}<div class="lined vocab-list" style="margin-top:16px">${
-      sl.words.map(([w, m]) => `<div><b>${w}</b> ${sl.hide ? `<span class="ans">${m}</span>` : m}</div>`).join('')
+      sl.words.map(([w, m]) => `<div><b>${w}</b> ${sl.hide ? `<span class="ans">${m}</span>` : `<span>${m}</span>`}</div>`).join('')
     }</div>${note(sl.note)}${sl.hide ? REVEAL : ''}</section>`,
 
   concept: (sl, k) => {
@@ -476,7 +481,7 @@ const TYPES = {
     if (sl.qlist) answers = `<div class="say qlist" style="font-size:${sl.qsize || 27}px;line-height:1.55">${
       sl.qlist.map(([n, t, a]) => `<p><span class="red pen">${n}</span>　${fmt(t)}　<span class="ans">→ ${a}</span></p>`).join('')
     }</div>`;
-    const foot = sl.vocab ? `<div class="foot">${sl.vocab.map(([w, m]) => `<b>${w}</b> ${m}`).join('　')}</div>` : '';
+    const foot = sl.vocab ? `<div class="foot">${sl.vocab.map(([w, m]) => `<span class="fv"><b>${w}</b> ${m}</span>`).join(' ')}</div>` : '';
     return `<section class="slide">${head(sl)}${sl.q ? `<p class="q"><span class="no">Q.</span>${fmt(sl.q)}</p>` : ''}<div class="sheet ${sl.para ? 'para' : 'lines'} ${k % 2 ? 'tilt2' : 'tilt'}${sl.small ? ' sm' : ''}">${plain}</div>${trans}${answers}${foot}${REVEAL}</section>`;
   },
 
@@ -493,7 +498,7 @@ const TYPES = {
       items.map(p => `<li class="${p.lb && p.lb.length > 3 ? 'wide' : ''}"><span>${p.lb || ''}</span><div><i>${en(p.en, 'trans')}</i><i>${p.ko}</i></div></li>`).join('')
     }</ol></div>`;
     const opts = sl.opts ? `<div class="opts${sl.optsCol ? ' col' : ''}">${sl.opts.map((o, i) => `<span${i === sl.answer ? ' class="right"' : ''}>${NUMS[i]} ${o}</span>`).join('')}</div>` : '';
-    const voc = sl.vocab ? `<aside class="bk-voc">${sl.vocab.map(([w, m]) => `<div><b>${w}</b> ${m}</div>`).join('')}</aside>` : '';
+    const voc = sl.vocab ? `<aside class="bk-voc${sl.vocab.length > 14 ? ' two' : ''}">${sl.vocab.map(([w, m]) => `<div><b>${w}</b> ${m}</div>`).join('')}</aside>` : '';
     return `<section class="slide bk">${head(sl)}${sl.group ? `<p class="bk-group">${fmt(sl.group)}</p>` : ''}<div class="bk-body"><div class="bk-main"><span class="bk-no">${sl.no}</span><div>${sl.q ? `<p class="bk-q">${fmt(sl.q)}</p>` : ''}${
       sl.box ? `<div class="bk-box">${en(sl.box.en, 'lines')}</div>` : ''}<div class="bk-pas">${pas}</div>${sl.fn ? `<p class="bk-fn">${sl.fn}</p>` : ''}${opts}</div></div>${voc}</div>${trans}${REVEAL}</section>`;
   },
@@ -705,6 +710,8 @@ function go(i) {
     slides[cur].querySelectorAll('.sheet.lines').forEach(sh => { sh.style.width = ''; });
     fitLines(slides[cur], '.sheet.lines .ln', 22);
   }
+  /* a long word list under the passage wraps; if the slide then overflows, the list gets smaller */
+  slides[cur].querySelectorAll('.foot, .bk-voc').forEach(ft => { let f = parseFloat(getComputedStyle(ft).fontSize); while (slides[cur].scrollHeight > slides[cur].clientHeight + 1 && f > (ft.classList.contains('bk-voc') ? 14 : 17)) { f -= 0.5; ft.style.fontSize = f + 'px'; } });
   if (slides[cur].classList.contains('tr')) fitTrans(slides[cur]);
 }
 /* board.js hooks: tg toggles a body class, SS names each slide so ink stays with it */

@@ -63,17 +63,14 @@ const UNIT = {
       side: [{ words: WORDS.taste }],
       transKo: true,
       trans: [
-        { ko: '〈주요 수출 국가의 쌀 수출량〉 위의 도표는 2012년과 2013년 네 개 주요 수출국의 쌀 수출량을 보여 준다. ① 2012년에는 어느 나라도 인도보다 더 많은 쌀을 수출하지 않았다. ② 두 해 모두 파키스탄이 네 나라 중 가장 적은 양의 쌀을 수출했다.' },
-        { ko: '③ 2012년 인도가 수출한 쌀의 양은 파키스탄이 수출한 양보다 약 세 배 많았다. ④ 2013년 태국이 수출한 쌀의 양은 전년도에 비해 감소했다.' },
+        { ko: '<b>주요 수출 국가의 쌀 수출량</b><br>위 도표는 2012년과 2013년 네 개 주요 수출국의 쌀 수출량을 보여준다. ① 2012년에는 그 어느 나라도 인도보다 더 많은 쌀을 수출하지 않았다. ② 두 해 모두 파키스탄이 4개국 중에서 가장 적은 양의 쌀을 수출했다.' },
+        { ko: '③ 2012년에 인도가 수출한 쌀의 양은 파키스탄이 수출한 양의 약 3배였다. ④ 2013년에 태국이 수출한 쌀의 양은 전년에 비해 감소했다.' },
         { ko: '⑤ 2013년에 태국은 베트남과 거의 같은 양의 쌀을 수출했다.' }] },
 
     { type: 'page', sec: ['', '기출 맛보기 풀이'],
       blocks: [
         { expl: [{ ans: '④', t: [
-          '<b>1</b>　도표의 제목이 Rice Exports by Major Exporters(주요 수출 국가의 쌀 수출량)이므로 쌀 수출에 관한 내용임을 예측할 수 있다. 첫 문장을 읽어보니 네 개 주요 수출국의 2012년과 2013년 쌀 수출량을 보여주는 도표라고 한다.',
-          '<b>2</b>　①부터 ⑤까지 순서대로 읽으면서 도표와 일치하는지 확인한다. ①은 2012년에 인도보다 더 많은 쌀을 수출한 나라는 없다(= 인도의 쌀 수출량이 가장 많았다)고 했으므로 도표와 일치한다.',
-          '<b>3</b>　②는 2년 동안 파키스탄의 쌀 수출량이 가장 적었다고 했으므로 도표와 일치하며, ③은 2012년에 인도의 쌀 수출량이 파키스탄 수출량의 약 3배였다고 했으므로 도표와 일치한다.',
-          '<b>4</b>　④는 2013년 태국의 쌀 수출량이 전년도에 비해 적어졌다고 했지만, 도표를 보면 2013년에 증가했으므로 일치하지 않는다. ⑤는 2013년에 태국의 쌀 수출량이 베트남과 거의 같다고 했으므로 도표와 일치한다.'] }] }],
+          '태국의 쌀 수출량은 2012년에 비해 2013년에 증가했으므로 도표의 내용과 일치하지 않는 것은 ④이다.'] }] }],
       side: [{ h: '글의 구조', t: '<b>1</b> 도표 제목과 첫 문장을 보고 무엇에 관한 글인지 파악한다.<br><b>2</b> 선택지를 순서대로 읽으면서 도표와 내용이 일치하는지 확인한다.' }] },
 
     /* p.122 유형 PRACTICE */
@@ -87,15 +84,18 @@ const UNIT = {
         { opts: ['화요일부터 목요일은 오후에만 운영된다.', '휴관일은 월요일과 금요일이다.', '입장권이 있으면 주차 요금은 시간당 2달러이다.', '근처 공원에 주차할 경우 무료이다.', '65세 이상 노인의 입장료는 무료이다.'], answer: 4, col: true }],
       side: [{ words: WORDS.p1 }],
       trans: [
-        { en: 'Portland Museum of Science / [v:Come] experience the wonders of science!', ko: '포틀랜드 과학 박물관 — 과학의 경이로움을 경험하러 오세요!' },
-        { en: 'Open: Tuesday - Thursday, 10 a.m. - 6 p.m. / Friday, 10 a.m. - 10 p.m. / Saturday - Sunday, 10 a.m. - 8 p.m. / Closed on Mondays', ko: '운영 시간: 화요일~목요일 오전 10시~오후 6시, 금요일 오전 10시~오후 10시, 토요일~일요일 오전 10시~오후 8시, 월요일 휴관' },
-        { en: 'Parking: Parking [v:costs] $2/hour (free with entry ticket). / Extra parking [v:is] available two blocks south at Lincoln Park.', ko: '주차: 주차 요금은 시간당 2달러입니다(입장권이 있으면 무료). 두 블록 남쪽 링컨 공원에 추가 주차가 가능합니다.' },
-        { en: 'Tickets: $12 adults / $7 students with current ID / Free for children under 8 and seniors over 65', ko: '입장권: 성인 12달러, 유효한 학생증이 있는 학생 7달러, 8세 미만 어린이와 65세 이상 노인은 무료' }] },
+        { en: 'Portland Museum of Science / [v:Come] experience the wonders of science!', ko: '포틀랜드 과학박물관<br>과학의 경이로움을 경험하러 오세요!' },
+        { en: 'Open: Tuesday - Thursday, 10 a.m. - 6 p.m. / Friday, 10 a.m. - 10 p.m. / Saturday - Sunday, 10 a.m. - 8 p.m. / Closed on Mondays', ko: '개방 시간:<br>• 화요일 ~ 목요일: 오전 10시 ~ 오후 6시<br>• 금요일: 오전 10시 ~ 오후 10시<br>• 토요일 ~ 일요일: 오전 10시 ~ 오후 8시<br>• 월요일은 휴관' },
+        { en: 'Parking: Parking [v:costs] $2/hour (free with entry ticket). / Extra parking [v:is] available two blocks south at Lincoln Park.', ko: '주차:<br>• 주차비 시간당 2달러 (입장권 제출 시 무료)<br>• 남쪽으로 두 블록 가면 있는 링컨 공원에 추가 주차 가능' },
+        { en: 'Tickets: $12 adults / $7 students with current ID / Free for children under 8 and seniors over 65', ko: '표:<br>• 어른 12달러<br>• 현재 (사용 중인) 학생증이 있는 학생은 7달러<br>• 8세 미만 어린이와 65세 이상 노인은 무료' }] },
 
     { type: 'page', sec: ['', '1번 해설'],
       blocks: [{ expl: [{ no: 1, ans: '⑤', t: [
-        `Tickets(입장권)의 ${E('Free for children under 8 and seniors over 65')}에서 65세 이상 노인은 무료라고 했으므로 ⑤가 일치한다.`,
-        '① 화요일부터 목요일은 오전 10시부터 오후 6시까지 운영한다. ② 휴관일은 월요일뿐이다. ③ 입장권이 있으면 주차는 무료이다. ④ 링컨 공원에 추가 주차가 가능하다고만 했고 무료라는 말은 없다.'] }] }] },
+        '8세 미만 어린이와 65세 이상 노인은 무료라고 했으므로 안내문의 내용과 일치하는 것은 ⑤이다.',
+        '①, ② 화요일부터 일요일까지 개방 시간은 오전 10시부터이고 월요일만 휴관이므로 둘 다 일치하지 않는 내용이다.',
+        '③ 입장권 제출 시 주차비는 무료라고 했으므로 일치하지 않는 내용이다.',
+        '④ 링컨 공원에 추가로 주차할 수 있다고는 했으나 비용에 대해서는 언급하지 않았다.',
+        '이렇게 글 내용으로 알 수 없는 내용도 오답이다.'] }] }] },
 
     { type: 'page', sec: ['', '유형 PRACTICE'],
       blocks: [
@@ -108,18 +108,17 @@ const UNIT = {
         { opts: ['참가자별 단편 영화 제작이 목표이다.', '수업은 월요일부터 토요일까지 진행된다.', '촬영 장비와 편집 프로그램은 선택 가능하다.', '다른 참가자의 프로젝트도 도와야 한다.', '근처 숙박시설에 할인가로 묵을 수 있다.'], answer: 2, col: true }],
       side: [{ words: WORDS.p2 }],
       trans: [
-        { en: 'With experienced teachers from the nation’s top film schools, / students [v:will eat], [v:drink], and [v:breathe] movie making!', ko: '전국 최고의 영화 학교 출신 경력 강사들과 함께, 학생들은 영화 만들기에 푹 빠지게 될 것입니다!' },
-        { en: 'Each student [v:will complete] their own short film during the workshop.', ko: '각 학생은 워크숍 동안 자신만의 단편 영화를 완성할 것입니다.' },
-        { en: 'Time & Place: Classes [v:will be held] Monday through Saturday, 9 a.m. - 10 p.m., / [pt:beginning] June 12th in the Kessler Auditorium.', ko: '시간과 장소: 수업은 6월 12일부터 케슬러 강당에서 월요일부터 토요일까지 오전 9시~오후 10시에 열립니다.' },
-        { en: 'Equipment & Facilities: Students (([pt:enrolled] in the camp)) [v:will use] HD digital video cameras and digital editing software.', ko: '장비와 시설: 캠프에 등록한 학생들은 고화질 디지털 비디오카메라와 디지털 편집 소프트웨어를 사용할 것입니다.' },
-        { en: 'Format: Each student [v:will write], [v:produce], [v:direct], and [v:edit] his or her own film / and [v:help] classmates with their projects.', ko: '구성 방식: 각 학생은 자신의 영화를 쓰고, 제작하고, 감독하고, 편집하며, 반 친구들의 프로젝트를 도울 것입니다.' },
-        { en: 'Accommodation: Housing [v:is not provided], / but you [v:can get] discounts / when [pt:staying] at nearby hotels or guest houses.', ko: '숙소: 숙박은 제공되지 않지만, 근처 호텔이나 게스트하우스에 묵으면 할인을 받을 수 있습니다.' },
-        { en: '[v:Visit] our website: www.teensandmovies.com, for more information.', ko: '자세한 정보는 저희 웹사이트 www.teensandmovies.com을 방문하세요.' }] },
+        { en: 'With experienced teachers from the nation’s top film schools, / students [v:will eat], [v:drink], and [v:breathe] movie making!', ko: '전국 최고의 영화학교에서 오신 경력 있는 선생님들과 함께 학생들은 먹고, 마시고 숨 쉬며 영화 제작에 관한 모든 것을 경험할 것입니다!' },
+        { en: 'Each student [v:will complete] their own short film during the workshop.', ko: '모든 학생은 워크숍 동안 자신만의 단편 영화를 제작할 것입니다.' },
+        { en: 'Time & Place: Classes [v:will be held] Monday through Saturday, 9 a.m. - 10 p.m., / [pt:beginning] June 12th in the Kessler Auditorium.', ko: '시간과 장소<br>수업은 케슬러 강당에서 6월 12일부터 시작해 월요일에서 토요일까지 오전 9시부터 오후 10시까지 있을 예정입니다.' },
+        { en: 'Equipment & Facilities: Students (([pt:enrolled] in the camp)) [v:will use] HD digital video cameras and digital editing software.', ko: '장비와 설비<br>캠프에 등록한 학생들은 고화질 디지털 비디오카메라와 디지털 편집 소프트웨어를 사용할 것입니다.' },
+        { en: 'Format: Each student [v:will write], [v:produce], [v:direct], and [v:edit] his or her own film / and [v:help] classmates with their projects.', ko: '구성 방식<br>각 학생은 자신만의 영화를 집필, 제작, 감독, 그리고 편집할 것이며, 반 친구들의 프로젝트도 도울 것입니다.' },
+        { en: 'Accommodation: Housing [v:is not provided], / but you [v:can get] discounts / when [pt:staying] at nearby hotels or guest houses.', ko: '숙소<br>숙박은 제공되지 않지만, 근처의 호텔이나 게스트하우스에 지내면 할인을 받을 수 있습니다.' },
+        { en: '[v:Visit] our website: www.teensandmovies.com, for more information.', ko: '더 많은 정보는 저희 웹사이트 www.teensandmovies.com을 방문하세요.' }] },
 
     { type: 'page', sec: ['', '2번 해설'],
       blocks: [{ expl: [{ no: 2, ans: '③', t: [
-        `Equipment & Facilities(장비와 시설)에서 ${E('Students enrolled in the camp will use HD digital video cameras and digital editing software.')}라고 했다. 캠프에서 정해 둔 장비와 프로그램을 사용하는 것이므로 ‘선택 가능하다’는 ③이 일치하지 않는다.`,
-        '① 각 학생이 자신만의 단편 영화를 완성한다. ② 수업은 월요일부터 토요일까지이다. ④ 반 친구들의 프로젝트를 돕는다. ⑤ 숙박은 제공되지 않지만 근처 숙소에 묵으면 할인을 받을 수 있다.'] }] }] },
+        '캠프 참가자들은 고화질 디지털 비디오카메라와 디지털 편집 소프트웨어를 사용한다고 했으므로, 선택 가능하다는 ③은 안내문의 내용과 일치하지 않는다.'] }] }] },
 
     /* p.124 */
     { type: 'page', sec: ['', '유형 PRACTICE'],
@@ -130,17 +129,19 @@ const UNIT = {
         { ans: `정답 ${A('⑤')}` }],
       side: [{ words: WORDS.p3 }],
       trans: [
-        { en: 'The chart above [v:shows] the share of people ((who [v:use] public transportation for commuting across different countries)).', ko: '〈통근·통학에 대중교통을 이용하는 사람들의 비율〉 위의 도표는 여러 나라에서 통근할 때 대중교통을 이용하는 사람들의 비율을 보여 준다.' },
-        { en: '① South Korea [v:has] the highest share, / with 42% of commuters [pt:using] public transport.', ko: '① 한국은 통근자의 42%가 대중교통을 이용하여 비율이 가장 높다.' },
-        { en: '② Poland [v:follows] closely behind South Korea, / with 39% of respondents [pt:using] public transportation, / while Austria [v:has] a slightly higher share than Mexico’s 33%.', ko: '② 폴란드는 응답자의 39%가 대중교통을 이용하여 한국 바로 뒤를 따르고, 오스트리아는 멕시코의 33%보다 약간 높은 비율을 보인다.' },
-        { en: '③ Spain [v:ranks] just behind Mexico, / with 32% of commuters [pt:relying] on public transport.', ko: '③ 스페인은 통근자의 32%가 대중교통에 의존하여 멕시코 바로 뒤에 있다.' },
-        { en: '④ Germany [v:has] more than twice the share of public transport users / compared to the United States.', ko: '④ 독일의 대중교통 이용자 비율은 미국의 두 배가 넘는다.' },
-        { en: '⑤ The United States [v:has] the lowest percentage of public transport commuters, / at over one-third of South Korea’s use, with only 13%, / compared to the United Kingdom and France’s 24% and 23%, respectively.', ko: '⑤ 미국은 대중교통 통근자 비율이 가장 낮아서, 영국과 프랑스의 각각 24%, 23%에 비해 겨우 13%로 한국 이용률의 3분의 1이 넘는다.' }] },
+        { en: 'The chart above [v:shows] the share of people ((who [v:use] public transportation for commuting across different countries)).', ko: '〈직장, 학교, 대학 통근 시 대중교통을 이용하는 사람들의 점유율〉 위의 도표는 여러 다른 국가들에 걸쳐 통근 시 대중교통을 이용하는 사람들의 점유율을 보여준다.' },
+        { en: '① South Korea [v:has] the highest share, / with 42% of commuters [pt:using] public transport.', ko: '① 한국은 가장 높은 점유율을 보이며, 통근자의 42%가 대중교통을 이용한다.' },
+        { en: '② Poland [v:follows] closely behind South Korea, / with 39% of respondents [pt:using] public transportation, / while Austria [v:has] a slightly higher share than Mexico’s 33%.', ko: '② 폴란드는 응답자의 39%가 대중교통을 이용하여 한국을 바싹 뒤쫓고, 반면에 오스트리아는 멕시코의 33%보다 약간 더 높은 점유율을 보인다.' },
+        { en: '③ Spain [v:ranks] just behind Mexico, / with 32% of commuters [pt:relying] on public transport.', ko: '③ 스페인은 통근자의 32%가 대중교통에 의지하여 멕시코의 바로 뒤 순위를 차지한다.' },
+        { en: '④ Germany [v:has] more than twice the share of public transport users / compared to the United States.', ko: '④ 독일은 대중교통 이용자의 점유율이 미국과 비교하여 두 배 이상 높다.' },
+        { en: '⑤ The United States [v:has] the lowest percentage of public transport commuters, / at over one-third of South Korea’s use, with only 13%, / compared to the United Kingdom and France’s 24% and 23%, respectively.', ko: '⑤ 미국은 대중교통 통근자 비율이 한국의 3분의 1 이상인 13%로, 영국과 프랑스의 각각 24%, 23%와 비교하여 가장 낮다.' }] },
 
     { type: 'page', sec: ['', '3번 해설'],
       blocks: [{ expl: [{ no: 3, ans: '⑤', t: [
-        '미국의 비율은 13%이고 한국은 42%이다. 42%의 3분의 1은 14%이므로, 13%는 한국 이용률의 3분의 1이 넘지 않는다. 따라서 ⑤가 일치하지 않는다.',
-        '① 한국이 42%로 가장 높다. ② 폴란드는 39%이고, 오스트리아(34%)는 멕시코(33%)보다 조금 높다. ③ 스페인(32%)은 멕시코 바로 뒤이다. ④ 독일(27%)은 미국(13%)의 두 배가 넘는다.'] }] }] },
+        '도표에서 한국의 대중교통 이용 통근자 비율은 42%이고 미국은 13%라서 한국의 3분의 1 ‘이하’이므로 도표의 내용과 일치하지 않는 것은 ⑤이다.',
+        '② 도표에서 한국의 점유율이 42%로 가장 높고, 그 뒤로 폴란드의 점유율이 39%로 두 번째로 높다.',
+        '오스트리아의 점유율은 34%, 멕시코는 33%로 오스트리아가 약간 더 높으므로 일치하는 내용이다.',
+        '③ 멕시코의 점유율은 33%, 스페인은 32%로 스페인이 멕시코의 바로 뒤 순위를 차지하고 있으므로 일치하는 내용이다.'] }] }] },
 
     { type: 'page', sec: ['', '유형 PRACTICE'],
       blocks: [
@@ -150,16 +151,16 @@ const UNIT = {
         { ans: `정답 ${A('⑤')}` }],
       side: [{ words: WORDS.p4 }],
       trans: [
-        { en: 'The graph above [v:compares] the self-reported literacy rate in Nigeria (the percentage of Nigerians ((who [v:said] they [v:could read] and [v:write]))) / with the tested literacy rate (the percentage of Nigerians ((who [v:passed] a simple reading test))).', ko: '〈나이지리아 15~49세 인구의 자기보고 문해율과 시험 문해율〉 위의 도표는 나이지리아의 자기보고 문해율(읽고 쓸 수 있다고 말한 나이지리아인의 비율)과 시험 문해율(간단한 읽기 시험을 통과한 나이지리아인의 비율)을 비교한다.' },
-        { en: '① A comparison of the self-reported and tested literacy rates [v:shows] / that self-reporting [v:was] higher in all groups than tested literacy.', ko: '① 자기보고 문해율과 시험 문해율을 비교하면, 모든 집단에서 자기보고가 시험 문해율보다 높았다.' },
-        { en: '② Based on the graph, / 62.3 percent of total survey participants [v:claimed] [ti:to be] able [ti:to read] and [ti:write].', ko: '② 도표에 따르면, 전체 조사 참가자의 62.3%가 읽고 쓸 수 있다고 주장했다.' },
-        { en: '③ However, / testing [v:showed] / that only about 55 percent [v:could] actually [v:read].', ko: '③ 그러나 시험 결과 실제로 읽을 수 있는 사람은 약 55%뿐이었다.' },
-        { en: '④ The gap between self-reported and tested literacy rate [v:was seen] across all groups: / men, women, urban residents, and rural residents.', ko: '④ 자기보고 문해율과 시험 문해율 사이의 격차는 남성, 여성, 도시 거주민, 시골 거주민 등 모든 집단에서 나타났다.' },
-        { en: '⑤ The biggest gap [v:was seen] in rural areas, / where the difference [v:was] more than twice that in urban areas.', ko: '⑤ 가장 큰 격차는 시골 지역에서 나타났는데, 그곳의 차이는 도시 지역의 두 배가 넘었다.' }] },
+        { en: 'The graph above [v:compares] the self-reported literacy rate in Nigeria (the percentage of Nigerians ((who [v:said] they [v:could read] and [v:write]))) / with the tested literacy rate (the percentage of Nigerians ((who [v:passed] a simple reading test))).', ko: '〈나이지리아 15-49세 인구의 자기보고 문해력과 시험 문해력〉 위의 도표는 나이지리아의 자기보고 문해율(읽고 쓸 수 있다고 대답한 나이지리아인의 백분율)을 시험을 거친 문해율(간단한 읽기 시험을 통과한 나이지리아인의 백분율)과 비교한다.' },
+        { en: '① A comparison of the self-reported and tested literacy rates [v:shows] / that self-reporting [v:was] higher in all groups than tested literacy.', ko: '① 자기보고 문해율과 시험을 거친 문해율의 비교에서는 모든 집단에서 자기보고 문해율이 시험을 거친 문해율보다 더 높은 것을 보여준다.' },
+        { en: '② Based on the graph, / 62.3 percent of total survey participants [v:claimed] [ti:to be] able [ti:to read] and [ti:write].', ko: '② 도표를 기반으로, 총 조사 참가자의 62.3%가 읽고 쓸 수 있다고 주장했다.' },
+        { en: '③ However, / testing [v:showed] / that only about 55 percent [v:could] actually [v:read].', ko: '③ 그러나, 시험(결과)에서는 오직 약 55%만이 실제로 읽을 수 있음을 보여줬다.' },
+        { en: '④ The gap between self-reported and tested literacy rate [v:was seen] across all groups: / men, women, urban residents, and rural residents.', ko: '④ 자기보고 문해율과 시험을 거친 문해율 사이의 격차는 남성, 여성, 도시 거주민, 시골 거주민 등 모든 집단에서 보였다.' },
+        { en: '⑤ The biggest gap [v:was seen] in rural areas, / where the difference [v:was] more than twice that in urban areas.', ko: '⑤ 가장 큰 격차는 시골 지역에서 보였는데, 그곳의 차이는 도시 지역의 두 배 이상이었다.' }] },
 
     { type: 'page', sec: ['', '4번 해설'],
       blocks: [{ expl: [{ no: 4, ans: '⑤', t: [
-        '시골 지역의 격차는 53.6 - 45.2 = 8.4이고, 도시 지역의 격차는 77.8 - 72.2 = 5.6이다. 시골의 격차가 가장 크기는 하지만, 도시의 두 배(11.2)가 넘지 않으므로 ⑤가 일치하지 않는다.',
-        '① 모든 집단에서 자기보고 문해율이 더 높다. ② 전체의 자기보고 문해율은 62.3%이다. ③ 전체의 시험 문해율은 54.9%로 약 55%이다. ④ 남성, 여성, 도시, 시골 모든 집단에서 격차가 있다.'] }] }] }
+        '자기보고 문해율과 시험을 거친 문해율의 격차가 가장 큰 곳은 8.4%인 시골 지역이 맞으나, 도시 지역의 격차 5.6%의 두 배 이상에 해당하는 수치는 아니므로 도표의 내용과 일치하지 않는 것은 ⑤이다.',
+        '③ 도표에서 나이지리아인 전체 집단의 시험을 거친 문해율은 54.9%라고 나타났으나 이는 약 55%(about 55 percent)와 같은 수치이므로 일치하는 내용이다.'] }] }] }
   ]
 };

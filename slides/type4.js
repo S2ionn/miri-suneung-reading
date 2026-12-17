@@ -9,8 +9,7 @@ const WORDS = {
           ['suit', '~에게 맞다[괜찮다]; ~에게 어울리다'], ['grateful', '감사하는'], ['regards', '(편지에서의) 안부 인사']],
   p1: [['bother', '불편하게 하다, 신경 쓰이게 하다'], ['discuss', '논의하다, 상의하다'], ['briefly', '잠깐, 잠시'], ['pile', '더미; 쌓다'], ['illusion', '착시, 착각'], ['end up', '결국 ~하게 되다'],
        ['suggest', '제안하다'], ['lawn', '잔디'], ['cost', '가격, 비용'], ['notice', '(보거나 듣고) 알다; 주목하다'], ['improvement', '개선'], ['appreciative', '감사하는, 고마워하는']],
-  p2: [['citizen', '시민'], ['support', '지원(하다)'], ['volunteer', '자원봉사자'], ['department', '(조직의 한) 부서'], ['organize', '조직하다'], ['provide', '제공하다'], ['general', '일반적인, 보통의'],
-       ['nursing', '간호직'], ['including', '~을 포함하여'], ['cuddle', '껴안기, 포옹'], ['appreciate', '고마워하다'], ['currently', '현재, 지금'], ['unpaid', '무급의'], ['seek', '찾다'], ['opportunity', '기회']],
+  p2: [['citizen', '시민'], ['support', '지원(하다)'], ['volunteer', '자원봉사자'], ['department', '(정부·기업체 등과 같은 조직의 한) 부서'], ['organize', '조직하다'], ['provide', '제공하다'], ['general', '일반적인, 보통의'], ['nursing', '간호직'], ['including', '~을 포함하여'], ['cuddle', '껴안기, 포옹'], ['appreciate', '고마워하다'], ['currently', '현재, 지금'], ['unpaid', '무급의'], ['seek', '찾다'], ['opportunity', '기회']],
   p3: [['concern', '관련되다; ~를 우려하게 만들다'], ['vehicle', '차량, 탈것'], ['theft', '절도'], ['<i>cf.</i> thief', '도둑, 절도범'], ['criminal', '범죄자'], ['sophisticated', '노련한; 세련된'],
        ['security', '보안, 경비'], ['detect', '감지하다'], ['activate', '작동하다'], ['adoption', '채택; 입양'], ['apartment complex', '아파트 단지']],
   p4: [['kind', '유형, 종류'], ['police officer', '경찰관'], ['rare', '희귀한'], ['jump out of', '~에서 뛰어나오다'], ['yell', '소리치다'], ['look up', '알아보다, 찾아보다'], ['local', '지역의, 현지의']]
@@ -70,16 +69,15 @@ const UNIT = {
       side: [{ words: WORDS.taste }],
       transKo: true,
       trans: [
-        { ko: 'Jane Watson 씨께, 저는 Crestville 고등학교의 과학 교사 John Austin입니다. 최근 저는 당신이 환경에 관해 쓴 최신 책에 감명을 받았습니다. 또 제 학생들도 당신의 책을 읽고 그 책에 대해 수업 시간에 토론을 했습니다.' },
-        { ko: '학생들은 당신 책의 열렬한 팬이어서, 저희 학교를 방문해 특별 강연을 해 주시기를 부탁드리고 싶습니다. 날짜와 시간은 당신의 일정에 맞춰 정할 수 있습니다.' },
-        { ko: '당신을 저희 학교에 모신다면 학생들에게 멋진 경험이 될 것입니다. 와 주신다면 정말 감사하겠습니다. John Austin 드림' }] },
+        { ko: '제인 왓슨 씨에게 저는 Crestville 고등학교의 과학 교사인 존 오스틴입니다. 최근에 선생님의 환경 관련 신간을 읽고 감명 받았습니다. 제 학생들도 선생님의 책을 읽고 수업 시간에 토론을 했습니다.' },
+        { ko: '학생들이 선생님의 책을 아주 좋아해서, 선생님을 저희 학교로 초대해 특별 강연을 부탁드리고 싶습니다. 날짜와 시간은 선생님의 일정에 맞출 수 있습니다.' },
+        { ko: '선생님께서 저희 학교에 와주신다면 학생들에게 정말 멋진 경험이 될 것입니다. 와주신다면 정말 감사하겠습니다. 감사합니다. 존 오스틴' }] },
 
     { type: 'page', sec: ['', '기출 맛보기 풀이'],
       blocks: [
         { expl: [{ ans: '③', t: [
-          '<b>1</b>　글쓴이의 의도가 가장 잘 드러나는 문장을 찾는다. 네 번째 문장(~, so I’d like to ask you to visit our school and give a special lecture.)에서 가장 분명하게 드러난다.',
-          '<b>2</b>　이후에도 작가의 일정에 맞춰 날짜와 시간을 정할 수 있다고 하고, 작가의 방문이 학생들에게 좋은 경험이 될 것이라고 다시 한번 방문을 요청하며 글을 마무리하고 있다.',
-          '<b>3</b>　이 편지글은 간단한 인사말과 배경 상황 설명 이후, 중반부에 편지를 쓴 진짜 의도를 밝힌다. 그 요청을 구체화하고 부연 설명하며 편지를 마무리하고 있으므로 ‘특강 강사로 작가의 방문을 요청하려는 것’이 이 글의 목적이다.'] }] }],
+          '배경 설명 이후 중반부에서 작가에게 특별 강연을 부탁하고 있다(so I’d like to ask you to visit our school and give a special lecture.).',
+          '따라서 글의 목적으로 가장 적절한 것은 ③이다.'] }] }],
       side: [{ h: '글의 구조', t: '<b>주제문</b> 글쓴이의 의도가 가장 분명하게 드러나는 문장 (~, so I’d like to ask you to visit our school and give a special lecture.)<br><b>후반부</b> 글의 목적을 재언급' }] },
 
     /* p.78 유형 PRACTICE */
@@ -92,21 +90,20 @@ const UNIT = {
         { opts: ['이웃의 낙엽 더미 관리 개선을 제안하려고', '마을의 낙엽 관리 방법 변경을 안내하려고', '새로 개발한 잔디 깎는 기계를 홍보하려고', '이웃의 쓰레기 관리 소홀에 대해 불평하려고', '마을의 낙엽을 쓸어주는 이웃에게 감사하려고'], answer: 0, col: true }],
       side: [{ h: 'Q1', title: '글에서 필자의 의도가 가장 강하게 드러나는 문장을 찾아 밑줄 그으시오.', t: A('May I suggest that you use lawn bags?') }, { words: WORDS.p1 }],
       trans: [
-        { en: 'Dear Neighbor, / This fall / I [v:find] myself [pt:bothered] by a matter ((we [v:discussed] briefly last year)).', ko: '이웃분께, 이번 가을 저는 작년에 잠깐 이야기 나누었던 문제로 신경이 쓰이고 있습니다.' },
-        { en: 'Perhaps you[v:’ve forgotten], / so I [v:thought] / I[v:’d put] it in writing this time.', ko: '아마 잊으셨을 것 같아서, 이번에는 글로 적어야겠다고 생각했습니다.' },
-        { en: 'It[v:’s] about the leaves ((your sons [v:clean up] and [v:put] in piles beside the street)).', ko: '댁의 아드님들이 쓸어 모아 길가에 더미로 쌓아 두는 낙엽에 관한 것입니다.' },
-        { en: 'As you [v:know], / our town often [v:waits] weeks / before [ger:picking up] leaves ((that [v:have been piled] beside the street)).', ko: '아시다시피, 우리 마을은 길가에 쌓인 낙엽을 수거하기까지 종종 몇 주를 기다립니다.' },
-        { en: 'During that time, / if the piles ((in front of your house)) [v:seem] [ti:to be getting] smaller, / it[v:’s] not an illusion.', ko: '그동안 댁 앞의 낙엽 더미가 작아지는 것처럼 보인다면, 그것은 착각이 아닙니다.' },
-        { en: 'Many of those leaves [v:blow] right next door / and [v:end up] on my front yard.', ko: '그 낙엽 중 많은 양이 바로 옆집으로 날아와 결국 저희 앞마당에 떨어집니다.' },
-        { en: 'May I [v:suggest] / that you [v:use] lawn bags?', ko: '잔디용 봉투를 쓰시기를 제안해도 될까요?' },
-        { en: 'The cost of lawn bags [v:is] low, / and you[v:’ll notice] an improvement very quickly. / And I[v:’d be] most appreciative. / Sincerely, John Miller', ko: '잔디용 봉투는 값이 싸고, 아주 금방 나아지는 것을 아시게 될 겁니다. 그리고 그렇게 해 주시면 정말 감사하겠습니다. John Miller 드림' }] },
+        { en: 'Dear Neighbor, / This fall / I [v:find] myself [pt:bothered] by a matter ((we [v:discussed] briefly last year)).', ko: '친애하는 이웃분들에게, 이번 가을 저는 우리가 작년에 잠깐 논의한 문제 때문에 불편해하는 저 자신을 발견합니다.' },
+        { en: 'Perhaps you[v:’ve forgotten], / so I [v:thought] / I[v:’d put] it in writing this time.', ko: '아마도 당신이 잊어버리셨을 것 같아, 이번에는 글로 적어야겠다고 생각했습니다.' },
+        { en: 'It[v:’s] about the leaves ((your sons [v:clean up] and [v:put] in piles beside the street)).', ko: '당신의 아들들이 청소한 뒤에 길가에 쌓아둔 낙엽 더미에 관한 것입니다.' },
+        { en: 'As you [v:know], / our town often [v:waits] weeks / before [ger:picking up] leaves ((that [v:have been piled] beside the street)).', ko: '아시다시피 우리 마을은 길가에 쌓아둔 낙엽을 수거해가기까지 몇 주를 기다려야 합니다.' },
+        { en: 'During that time, / if the piles ((in front of your house)) [v:seem] [ti:to be getting] smaller, / it[v:’s] not an illusion.', ko: '이 기간 동안 당신의 집 앞에 있던 낙엽 더미가 점점 작아지는 것 같다면 그것은 착시가 아닙니다.' },
+        { en: 'Many of those leaves [v:blow] right next door / and [v:end up] on my front yard.', ko: '그 낙엽 중 상당 부분이 바로 옆집으로 날아가, 결국 저희 집 앞마당에 쌓이게 됩니다.' },
+        { en: 'May I [v:suggest] / that you [v:use] lawn bags?', ko: '잔디 담는 자루를 사용하시면 어떨까요?' },
+        { en: 'The cost of lawn bags [v:is] low, / and you[v:’ll notice] an improvement very quickly. / And I[v:’d be] most appreciative. / Sincerely, John Miller', ko: '잔디 담는 자루의 가격은 저렴하고 즉각적으로 개선되는 것을 볼 수 있을 것입니다. 그리고 그렇게 해주시면 저로서는 매우 감사하겠습니다. 진심을 담아, 존 밀러' }] },
 
     { type: 'page', sec: ['', '1번 해설'],
       blocks: [{ expl: [{ no: 1, ans: '① 이웃의 낙엽 더미 관리 개선을 제안하려고', t: [
-        '작년에 잠깐 이야기했던 문제가 다시 신경 쓰여 이번에는 글로 적는다며, 이웃의 아들들이 길가에 쌓아 두는 낙엽에 관한 이야기라고 밝힌다.',
-        '마을이 낙엽을 몇 주 동안 수거하지 않는 사이, 그 낙엽이 옆집인 글쓴이의 앞마당으로 날아온다는 상황을 설명한다.',
-        `${E('May I suggest that you use lawn bags?')}에서 잔디용 봉투를 쓰라고 제안한다. 글쓴이의 의도가 가장 강하게 드러나는 문장이다(Q1). 뒤에서 봉투가 싸고 금방 나아질 것이라며 제안을 덧붙인다.`,
-        '② 마을의 낙엽 관리 방법은 바뀌지 않았다. ③ 잔디 깎는 기계는 나오지 않는다. ④ 낙엽 때문에 불편하다는 것은 제안의 배경일 뿐, 글은 해결 방법을 제안하며 끝난다. ⑤ 감사하려고 쓴 글이 아니다.'] }] }] },
+          '옆집 아들들이 청소한 뒤 쌓아 놓는 낙엽이 바람에 날려 자신의 집 앞마당에 쌓이게 되므로, 잔디 담는 자루를 사용하는 것이 어떠냐고 제안하고 있다(May I suggest that you use lawn bags?).',
+          '따라서 글의 목적으로 가장 적절한 것은 ①이다.',
+          '④ 관리 소홀에 불평하는 것이 아니라 개선 방안을 제시했기 때문에 오답이다.'] }] }] },
 
     { type: 'page', sec: ['', '유형 PRACTICE'],
       blocks: [
@@ -116,18 +113,17 @@ const UNIT = {
         { opts: ['자원봉사자를 모집하려고', '교육 프로그램을 소개하려고', '시의회의 의정 활동을 홍보하려고', '자원봉사자들의 수고를 격려하려고', '자원봉사자들의 도움을 원하는 신청자를 받으려고'], answer: 0, col: true }],
       side: [{ h: 'Q2', title: '글에서 필자의 의도가 가장 강하게 드러나는 문장을 찾아 밑줄 그으시오.', t: A('We currently welcome new unpaid workers who are seeking great opportunities to do volunteer work.') }, { words: WORDS.p2 }],
       trans: [
-        { en: 'Dear Future Citizen Support Service Volunteers, / Citizen Support Service [v:is] one of the small departments in this city / ((that [v:organize] volunteer programs)) (([pt:designed] [ti:to help] citizens (([pt:living] alone)))).', ko: '미래의 시민 지원 서비스 자원봉사자 여러분께, 시민 지원 서비스는 혼자 사는 시민들을 돕도록 만들어진 자원봉사 프로그램을 조직하는, 이 도시의 작은 부서 중 하나입니다.' },
-        { en: 'We [v:provide] support to general health and nursing programs, / including the Child Health Clinic Program and our Cuddle Program (support for families with new babies).', ko: '저희는 아동 건강 클리닉 프로그램과 커들 프로그램(신생아가 있는 가정 지원)을 포함한 일반 건강 및 간호 프로그램을 지원합니다.' },
-        { en: 'Our clients greatly [v:appreciate] the efforts of all the wonderful workers / in [ger:making] their lives better.', ko: '저희 고객들은 자신들의 삶을 더 낫게 만들어 주는 모든 훌륭한 봉사자들의 노력에 크게 고마워합니다.' },
-        { en: 'We currently [v:welcome] new unpaid workers ((who [v:are seeking] great opportunities [ti:to do] volunteer work)).', ko: '저희는 현재 자원봉사를 할 좋은 기회를 찾고 있는 새로운 무급 봉사자를 환영합니다.' },
-        { en: '[v:Feel] free [ti:to call] us / if you [v:are] interested.', ko: '관심이 있으시면 편하게 전화 주세요.' }] },
+        { en: 'Dear Future Citizen Support Service Volunteers, / Citizen Support Service [v:is] one of the small departments in this city / ((that [v:organize] volunteer programs)) (([pt:designed] [ti:to help] citizens (([pt:living] alone)))).', ko: '친애하는 시민 지원 서비스 미래 자원봉사자분들에게 시민 지원 서비스는 혼자 사는 시민들을 돕기 위해 마련된 자원봉사자 프로그램을 조직하는 우리 시의 소규모 부서 중 하나입니다.' },
+        { en: 'We [v:provide] support to general health and nursing programs, / including the Child Health Clinic Program and our Cuddle Program (support for families with new babies).', ko: '저희는 아동 건강 클리닉 프로그램과 (신생아 가정을 지원하는) 껴안기 프로그램을 포함한, 일반 건강 및 간호 프로그램에 대한 지원도 제공하고 있습니다.' },
+        { en: 'Our clients greatly [v:appreciate] the efforts of all the wonderful workers / in [ger:making] their lives better.', ko: '저희 고객들은 그들의 삶을 향상시키기 위해 기울이는 모든 훌륭한 일꾼들의 수고에 매우 감사해하고 있습니다.' },
+        { en: 'We currently [v:welcome] new unpaid workers ((who [v:are seeking] great opportunities [ti:to do] volunteer work)).', ko: '현재 저희는 자원봉사 일을 할 수 있는 멋진 기회를 찾고 있는 신규 무급 일꾼을 환영하고 있습니다.' },
+        { en: '[v:Feel] free [ti:to call] us / if you [v:are] interested.', ko: '관심 있으시면 자유롭게 저희에게 전화주세요.' }] },
 
     { type: 'page', sec: ['', '2번 해설'],
       blocks: [{ expl: [{ no: 2, ans: '① 자원봉사자를 모집하려고', t: [
-        '받는 사람이 Future Citizen Support Service Volunteers(미래의 시민 지원 서비스 자원봉사자 여러분)이다. 앞으로 봉사자가 될 사람들에게 쓴 글임을 알 수 있다.',
-        '앞부분은 시민 지원 서비스가 혼자 사는 시민을 돕는 부서이고, 어떤 프로그램을 지원하는지 소개한다.',
-        `${E('We currently welcome new unpaid workers who are seeking great opportunities to do volunteer work.')}에서 새로운 무급 봉사자를 환영한다고 밝힌다. 글쓴이의 의도가 가장 강하게 드러나는 문장이다(Q2). 마지막 문장도 관심이 있으면 전화하라며 지원을 권한다.`,
-        '② 프로그램 소개는 부서를 설명하는 배경이다. ③ 시의회는 나오지 않는다. ④ 지금 봉사자들의 수고를 격려하는 것이 아니라 새 봉사자를 찾는 글이다. ⑤ 도움을 받을 사람이 아니라 도움을 줄 사람을 찾는다.'] }] }] },
+          '시민 지원 서비스에 대해 설명한 후, 이곳에서 일할 자원봉사자를 모집한다(We currently welcome new unpaid workers who are seeking great opportunities to do volunteer work.)고 말하고 있으므로 글의 목적으로 가장 적절한 것은 ①이다.',
+          '④ 자원봉사자들의 수고에 고마워하고 있지만, 격려하기 위해 쓰여진 글은 아니다.',
+          '⑤ ‘자원봉사자의 도움을 원하는 신청자’가 아니라 ‘자원봉사자’를 모집하므로 오답이다.'] }] }] },
 
     /* p.79 */
     { type: 'page', sec: ['', '유형 PRACTICE'],
@@ -139,18 +135,17 @@ const UNIT = {
         { opts: ['차 도둑에 대해 경고하려고', '차 보험에 가입할 것을 권유하려고', '범죄를 당했을 때 지침을 설명하려고', '새로운 자동차에 대한 정보를 제공하려고', '아파트 주차장에 보안 기술 도입을 권장하려고'], answer: 4, col: true }],
       side: [{ h: 'Q3', title: '글의 소재로 가장 적절한 것을 고르시오.', t: `① a new car<br>② a new camera<br>③ a new security device<br>${A('정답 ③')}` }, { words: WORDS.p3 }],
       trans: [
-        { en: 'To whom it may concern: / I [v:have been concerned] about the increasing risk of vehicle theft, / as criminals [v:are becoming] more sophisticated every day.', ko: '관계자분께, 범죄자들이 날마다 더 노련해지고 있어서, 저는 늘어나는 차량 절도 위험을 걱정해 왔습니다.' },
-        { en: 'A British company [v:has] recently [v:developed] a new device ((that [v:uses] a small in-car security camera [ti:to detect] intruders)).', ko: '한 영국 회사가 최근 불법 침입자를 감지하기 위해 차 안의 작은 보안 카메라를 쓰는 새로운 장치를 개발했습니다.' },
-        { en: 'When it [v:detects] a thief, / a thick cloud of smoke [v:fills] the car.', ko: '그것이 도둑을 감지하면, 짙은 연기가 차 안을 가득 채웁니다.' },
-        { en: 'Additionally, / the car [v:will refuse] [ti:to start], / and a loud alarm with flashing lights [v:will activate].', ko: '게다가 차는 시동이 걸리지 않고, 번쩍이는 불빛과 함께 큰 경보음이 울립니다.' },
-        { en: 'I strongly [v:recommend] [ger:considering] the adoption of this technology / for the parking areas of our apartment complex. / Thank you, Grace Roberts', ko: '저는 우리 아파트 단지 주차장에 이 기술을 도입하는 것을 고려해 보시기를 강력히 권합니다. 감사합니다. Grace Roberts 드림' }] },
+        { en: 'To whom it may concern: / I [v:have been concerned] about the increasing risk of vehicle theft, / as criminals [v:are becoming] more sophisticated every day.', ko: '관계자 분께, 저는 범죄자들이 날이 갈수록 더 노련해짐에 따라, 차량 절도의 위험이 증가하고 있다는 점을 우려하고 있습니다.' },
+        { en: 'A British company [v:has] recently [v:developed] a new device ((that [v:uses] a small in-car security camera [ti:to detect] intruders)).', ko: '최근 한 영국 회사가 불법 침입자를 감지하려고 차량 내 작은 보안 카메라를 사용한 새로운 장치를 개발했습니다.' },
+        { en: 'When it [v:detects] a thief, / a thick cloud of smoke [v:fills] the car.', ko: '도둑을 감지하면, 차 안에 짙은 연기가 가득 차게 됩니다.' },
+        { en: 'Additionally, / the car [v:will refuse] [ti:to start], / and a loud alarm with flashing lights [v:will activate].', ko: '게다가 차량은 시동이 걸리지 않으며 큰 소리의 경고음과 함께 깜빡이는 불빛이 작동하게 됩니다.' },
+        { en: 'I strongly [v:recommend] [ger:considering] the adoption of this technology / for the parking areas of our apartment complex. / Thank you, Grace Roberts', ko: '우리 아파트 단지의 주차장에 이 기술을 채택하는 것을 고려해 주시기를 강력히 권장합니다. 감사합니다. 그레이스 로버츠' }] },
 
     { type: 'page', sec: ['', '3번 해설'],
       blocks: [{ expl: [{ no: 3, ans: '⑤ 아파트 주차장에 보안 기술 도입을 권장하려고', t: [
-        '범죄자들이 노련해지면서 차량 절도 위험이 커지고 있어 걱정이라는 배경으로 시작한다.',
-        '이어서 차 안의 보안 카메라로 침입자를 감지하면 연기가 차고, 시동이 걸리지 않고, 경보가 울리는 새로운 보안 장치(a new security device)를 소개한다(Q3).',
-        `마지막 문장 ${E('I strongly recommend considering the adoption of this technology for the parking areas of our apartment complex.')}에서 아파트 단지 주차장에 이 기술을 도입하자고 권한다. 글쓴이의 의도가 가장 분명하게 드러나는 문장이다.`,
-        '① 차량 절도 위험은 글을 쓴 배경일 뿐이다. ② 차 보험, ③ 범죄를 당했을 때의 지침은 나오지 않는다. ④ 새로운 자동차가 아니라 차에 다는 보안 장치를 소개한다.'] }] }] },
+          '차 도둑을 잡는 새로운 장치의 성능에 대해 설명하며 이를 아파트 단지에 보급할 것을 요구하고 있다.',
+          '따라서 글의 목적으로 가장 적절한 것은 ⑤이다.',
+          '①, ③, ④ 글에서 자주 반복되는 어구를 활용한 오답 선지이다.'] }] }] },
 
     { type: 'page', sec: ['', '유형 PRACTICE'],
       blocks: [
@@ -161,18 +156,17 @@ const UNIT = {
         { opts: ['희귀종의 보호를 부탁하려고', '직업 추천서 작성을 부탁하려고', '고향에 돌아가는 것을 알리려고', '자신이 희망하는 직업에 대해 알리려고', '졸업 후의 진로에 대해 조언을 얻으려고'], answer: 3, col: true }],
       side: [{ h: 'Q4', title: '글에서 필자의 의도가 가장 강하게 드러나는 문장을 찾아 밑줄 그으시오.', t: A('I know I’ll see you soon, but I wanted to tell someone about the coolest job in the world!') }, { words: WORDS.p4 }],
       trans: [
-        { en: 'Dear Jim, / I [v:know] I[v:’ll see] you soon, / but I [v:wanted] [ti:to tell] someone about the coolest job in the world!', ko: 'Jim에게, 곧 만나겠지만, 세상에서 가장 멋진 직업에 대해 누군가에게 말하고 싶었어!' },
-        { en: 'Aunt Betty [v:works] as a park ranger at Yosemite National Park. / The job [v:is] kind of like a mix between an outdoor police officer and a scientist.', ko: 'Betty 이모는 요세미티 국립공원에서 공원 경비원으로 일하셔. 그 직업은 야외 경찰관과 과학자를 섞어 놓은 것 같아.' },
-        { en: 'Betty [v:told] me / that last month she [v:stopped] some people from [ger:killing] a rare species.', ko: 'Betty 이모는 지난달에 몇몇 사람들이 희귀종을 죽이는 것을 막았다고 말씀하셨어.' },
-        { en: 'She actually [v:jumped] out of a car and [v:yelled], “Hands up!” / How cool [v:is] that?', ko: '이모는 정말로 차에서 뛰어나와 “손 들어!”라고 소리치셨대. 정말 멋지지 않아?' },
-        { en: 'Betty [v:said] / that all ((you [v:need] [ti:to become] a park ranger)) [v:is] a love for the natural world.', ko: 'Betty 이모는 공원 경비원이 되는 데 필요한 것은 자연에 대한 사랑뿐이라고 말씀하셨어.' },
-        { en: 'I[v:’m] already [v:looking up] science programs at the local universities. / I[v:’m] sure / I [v:will become] a park ranger! / Yours truly, Jill', ko: '나는 벌써 지역 대학들의 과학 프로그램을 찾아보고 있어. 나는 분명 공원 경비원이 될 거야! Jill이' }] },
+        { en: 'Dear Jim, / I [v:know] I[v:’ll see] you soon, / but I [v:wanted] [ti:to tell] someone about the coolest job in the world!', ko: '친애하는 짐에게, 곧 널 만날 거란 걸 알지만, 세상에서 가장 멋진 직업에 대해 누군가에게 이야기하고 싶었어!' },
+        { en: 'Aunt Betty [v:works] as a park ranger at Yosemite National Park. / The job [v:is] kind of like a mix between an outdoor police officer and a scientist.', ko: '베티 고모는 요세미티 국립공원에서 공원 경비원으로 일하고 있어. 그 직업은 야외 경찰관과 과학자를 섞어놓은 것 같은 유형이라고 해.' },
+        { en: 'Betty [v:told] me / that last month she [v:stopped] some people from [ger:killing] a rare species.', ko: '베티 고모가 나에게 들려준 이야기가 있는데, 지난달에 어떤 사람들이 희귀종을 죽이려고 하는 걸 고모가 저지했다지 뭐야.' },
+        { en: 'She actually [v:jumped] out of a car and [v:yelled], “Hands up!” / How cool [v:is] that?', ko: '실제로 그때 고모는 차에서 뛰어나와 “손들어!” 하고 소리쳤대. 정말 멋지지 않니?' },
+        { en: 'Betty [v:said] / that all ((you [v:need] [ti:to become] a park ranger)) [v:is] a love for the natural world.', ko: '베티 고모는 공원 경비원이 되기 위해 필요한 것은 오직 자연에 대한 사랑뿐이라고 했어.' },
+        { en: 'I[v:’m] already [v:looking up] science programs at the local universities. / I[v:’m] sure / I [v:will become] a park ranger! / Yours truly, Jill', ko: '난 벌써 우리 지역 대학에서 과학 프로그램을 알아보고 있어. 난 내가 공원 경비원이 될 거라고 확신해! 너의 진정한 친구, 질' }] },
 
     { type: 'page', sec: ['', '4번 해설'],
       blocks: [{ expl: [{ no: 4, ans: '④ 자신이 희망하는 직업에 대해 알리려고', t: [
-        `첫 문장 ${E('I know I’ll see you soon, but I wanted to tell someone about the coolest job in the world!')}에서 세상에서 가장 멋진 직업에 대해 누군가에게 말하고 싶었다며 편지를 쓴 이유를 밝힌다. 이 문장에서 필자의 의도가 가장 강하게 드러난다(Q4).`,
-        '이어서 Betty 이모가 하는 공원 경비원(park ranger)이라는 직업이 어떤 일인지, 희귀종을 죽이려는 사람들을 막은 일을 소개한다.',
-        '마지막에 지역 대학의 과학 프로그램을 벌써 찾아보고 있다며, 자신도 공원 경비원이 될 거라고 확신한다고 말한다. 따라서 자신이 희망하는 직업에 대해 알리려는 글이다.',
-        '① 희귀종 이야기는 이모의 일을 보여 주는 예시이다. ② 추천서, ③ 고향에 돌아가는 일은 나오지 않는다. ⑤ 조언을 구하지 않고, 이미 공원 경비원이 되겠다고 마음먹었다.'] }] }] }
+          '첫 문장에서 질은 짐에게 ‘세상에서 가장 멋진 직업에 대해 이야기하고 싶었다’고 말하고 있으며, 마지막 문장에서도 ‘자신이 공원 경비원이 될 것이라고 확신한다’고 말하고 있다.',
+          '따라서 글의 목적으로 가장 적절한 것은 ④이다.',
+          '① 본문에 나온 단어 a rare species를 이용하여 만든 오답 선지이다.'] }] }] }
   ]
 };

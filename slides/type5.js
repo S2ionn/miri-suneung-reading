@@ -70,17 +70,16 @@ const UNIT = {
       side: [{ words: WORDS.taste }],
       transKo: true,
       trans: [
-        { ko: '장벽 뒤에 숨는 것은 우리가 자신을 보호하기 위해 어릴 때 배우는 정상적인 반응이다. 어린 시절, 우리는 위협적인 상황에 처할 때마다 가구나 엄마의 치마 같은 단단한 물체 뒤에 숨었다.' },
-        { ko: '나이가 들면서 이 숨는 행동은 더 발달했다. (어른들은 자녀를 보호하기 위해 매우 다양한 전략을 쓰는 것으로 밝혀졌다.)' },
-        { ko: '어른이 되면 우리는 위협으로 여기는 것을 차단하려고 한쪽 또는 양쪽 팔을 가슴 앞에 접는다. 여성은 핸드백이나 지갑 같은 물건을 꽉 잡을 수 있어서 팔 장벽을 쓰는 것이 남성보다 덜 눈에 띈다.' }] },
+        { ko: '장벽 뒤에 숨는 것은 우리가 자신을 보호하기 위해 어릴 때 배우는 정상적인 반응이다. ① 어렸을 때 우리는 자신이 위협적인 상황에 처했음을 알게 될 때마다 가구 같은 단단한 물건이나 엄마 치마 뒤로 숨었다.' },
+        { ko: '② 우리가 성장하면서 이러한 숨는 행동은 더 발달되었다. (③ 어른들은 자신의 아이들을 보호하려고 다양한 전략을 사용하는 것으로 밝혀졌다.)' },
+        { ko: '④ 성인이 되면, 우리는 위협이라고 인식하는 것을 차단하려는 시도로 한쪽 팔이나 양팔을 가슴 위로 접는다. ⑤ 여성이 팔을 장벽으로 이용하는 것이 남성들보다 덜 눈에 띄는데, 이는 여성들은 손가방이나 지갑과 같은 것들을 꽉 잡고 있을 수 있기 때문이다.' }] },
 
     { type: 'page', sec: ['', '기출 맛보기 풀이'],
       blocks: [
         { expl: [{ ans: '③', t: [
-          '<b>1</b>　지문의 첫 문장을 통해 주제를 먼저 파악한다. ‘장벽 뒤에 숨는 것은 우리가 어릴 때 배우는 정상적인 반응이다’가 주제이다.',
-          '<b>2</b>　주제문에 뒤이어 구체적인 사례가 제시되고 있다. 각 문장이 글의 주제에 맞는 내용인지 확인하면서 읽는다.',
-          '<b>3</b>　네 번째 문장이 주제와 맞지 않아 보인다. Adults, protect, children 등 주제와 관련되어 보이는 단어가 쓰이긴 했지만, 이 문장은 자신을 지키는 것과 관련 없는 내용이다.',
-          '<b>4</b>　무관해 보이는 문장을 빼고 글을 읽었을 때 글의 흐름이 자연스러운지 확인해본다. 네 번째 문장을 빼고 읽었을 때 글이 훨씬 더 자연스럽고 매끄럽게 읽힌다.'] }] }],
+          '주제문인 첫 문장에서 ‘장벽 뒤에 숨는 것은 우리가 어릴 때 배우는 정상적인 반응’이라는 내용이 나온다.',
+          '이어지는 다른 문장들은 우리가 스스로를 보호하기 위해 하는 행동들을 설명하고 있지만, ③은 어른들이 자신의 아이들을 보호하는 내용이므로 글의 흐름과 관계없다.',
+          '따라서 정답은 ③이다.'] }] }],
       side: [{ h: '글의 구조', t: '<b>글의 주제</b> 장벽 뒤에 숨는 것은 정상적인 반응이다<br><b>①~⑤</b> 주제를 뒷받침하는 구체적인 예 (주제에서 벗어난 문장 제외)' }] },
 
     /* p.84 유형 PRACTICE */
@@ -91,18 +90,19 @@ const UNIT = {
         { ans: `정답 ${A('③')}` }],
       side: [{ h: 'Q1', title: '글의 주제문을 찾아 밑줄 그으시오.', t: A('There are many advantages to watching a sports event on television rather than going to the game itself.') }, { words: WORDS.p1 }],
       trans: [
-        { en: 'There [v:are] many advantages to [ger:watching] a sports event on television / rather than [ger:going] to the game itself.', ko: '경기장에 직접 가는 것보다 텔레비전으로 스포츠 경기를 보는 것에는 많은 이점이 있다.' },
-        { en: '① To begin with, / it[v:’s] much cheaper [ti:to stay] at home.', ko: '우선, 집에 있는 것이 훨씬 더 저렴하다.' },
-        { en: '② The last time ((I [v:went] to a baseball game)) / it [v:cost] me almost $80 / including the cost of admission, transportation, and the expensive stadium snacks and drinks.', ko: '지난번에 야구 경기를 보러 갔을 때, 입장료와 교통비, 비싼 경기장 간식과 음료까지 포함해 거의 80달러가 들었다.' },
-        { en: '③ Stadiums [v:have] a lot of difficulty [ger:handling] the amount of garbage (([pt:produced] by so many people)).', ko: '경기장은 그토록 많은 사람들이 만들어 내는 쓰레기의 양을 처리하는 데 큰 어려움을 겪는다.' },
-        { en: '④ Furthermore, / at home / there [v:are] no traffic jams or aggressive crowds of people.', ko: '게다가 집에서는 교통 체증도, 난폭한 관중도 없다.' },
-        { en: '⑤ I [v:can] always [v:get] a comfortable seat, / and it [v:doesn’t matter] / if it [v:rains] or [v:snows].', ko: '나는 언제나 편안한 자리에 앉을 수 있고, 비나 눈이 와도 상관없다.' }] },
+        { en: 'There [v:are] many advantages to [ger:watching] a sports event on television / rather than [ger:going] to the game itself.', ko: '직접 경기를 보러 가는 것보다는 텔레비전으로 스포츠 경기를 관람하는 것에 많은 이점이 있다.' },
+        { en: '① To begin with, / it[v:’s] much cheaper [ti:to stay] at home.', ko: '우선, 집에 있는 비용이 훨씬 더 저렴하다.' },
+        { en: '② The last time ((I [v:went] to a baseball game)) / it [v:cost] me almost $80 / including the cost of admission, transportation, and the expensive stadium snacks and drinks.', ko: '지난번에 내가 야구 경기에 갔을 때, 입장료와 교통비, 비싼 경기장 간식과 음료를 포함해 거의 80달러가 들었다.' },
+        { en: '③ Stadiums [v:have] a lot of difficulty [ger:handling] the amount of garbage (([pt:produced] by so many people)).', ko: '(경기장 측은 그토록 많은 사람들이 쏟아내는 쓰레기양을 처리하는 데 큰 어려움을 겪고 있다.)' },
+        { en: '④ Furthermore, / at home / there [v:are] no traffic jams or aggressive crowds of people.', ko: '더욱이, 집에서는 교통 체증도 없고 난폭한 관중도 없다.' },
+        { en: '⑤ I [v:can] always [v:get] a comfortable seat, / and it [v:doesn’t matter] / if it [v:rains] or [v:snows].', ko: '나는 언제나 편안한 좌석을 차지할 수 있고, 비나 눈이 와도 문제없다.' }] },
 
     { type: 'page', sec: ['', '1번 해설'],
       blocks: [{ expl: [{ no: 1, ans: '③', t: [
-        `첫 문장 ${E('There are many advantages to watching a sports event on television rather than going to the game itself.')}가 주제문이다(Q1). 경기장에 가는 것보다 텔레비전으로 보는 것의 이점을 말하는 글이다.`,
-        '①② 집에 있으면 돈이 덜 든다, ④ 교통 체증과 난폭한 관중이 없다, ⑤ 늘 편한 자리에 앉고 날씨도 상관없다는 텔레비전 시청의 이점이 차례로 나온다.',
-        '③ 경기장이 많은 사람이 만드는 쓰레기를 처리하는 데 어려움을 겪는다는 내용이다. stadium이라는 단어가 나오지만, 텔레비전으로 경기를 볼 때의 이점과 관련이 없다.'] }] }] },
+          '스포츠 경기를 경기장에서 직접 관람하는 것보다 집에서 텔레비전으로 보는 것에 이점이 많다고 설명하는 글이다.',
+          '③은 경기장에서 처리하는 쓰레기에 관한 내용이므로 이 글의 내용과 무관하며, 앞뒤 문장과도 관계가 없다.',
+          '①, ④, ⑤ 집에서 텔레비전으로 경기를 관람하는 것의 구체적인 장점에 해당한다.',
+          '② ①의 내용을 뒷받침하는 예시이다.'] }] }] },
 
     { type: 'page', sec: ['', '유형 PRACTICE'],
       blocks: [
@@ -111,20 +111,20 @@ const UNIT = {
         { ans: `정답 ${A('②')}` }],
       side: [{ h: 'Q2', title: '글의 내용을 다음과 같이 요약할 때, 빈칸에 들어갈 말을 본문에서 찾아 그대로 쓰시오.', t: `Nonverbal signals are important for making a positive impression in interviews, more than the ( ${A('words')} ) spoken.` }, { words: WORDS.p2 }],
       trans: [
-        { en: 'Actions [v:speak] louder than words.', ko: '행동이 말보다 더 많은 것을 말해 준다.' },
-        { en: 'When [pt:preparing] for interviews, / most people [v:spend] the majority of their time / [pt:focused] on ((what they [v:will say])).', ko: '면접을 준비할 때, 대부분의 사람들은 자신이 무슨 말을 할지에 집중하면서 대부분의 시간을 보낸다.' },
-        { en: 'Yet when people [v:meet] you, / ((what you [v:say])) [v:accounts for] only seven percent of the impression ((they [v:form])).', ko: '그러나 사람들이 당신을 만날 때, 당신이 하는 말은 그들이 받는 인상의 7퍼센트만 차지한다.' },
-        { en: '① When you [v:greet] your interviewer, / [v:hold] your head up, [v:smile], [v:make] eye contact, / and [v:offer] a firm handshake.', ko: '면접관에게 인사할 때는 고개를 들고, 미소 짓고, 눈을 맞추고, 굳게 악수하라.' },
-        { en: '② Even if you [v:don’t make] eye contact, / you [v:can] still [v:make] a good impression / if you [v:give] clear answers / and [v:show] you [v:know] a lot about the job.', ko: '눈을 맞추지 않더라도, 분명하게 대답하고 그 일에 대해 많이 안다는 것을 보여 주면 여전히 좋은 인상을 줄 수 있다.' },
-        { en: '③ If you [v:are sitting] with your arms crossed, / you [v:may be perceived] as angry or closed-minded.', ko: '팔짱을 낀 채 앉아 있으면, 화가 났거나 편협한 사람으로 보일 수 있다.' },
-        { en: '④ If you [v:sink] into your chair, / you [v:may be viewed] as lazy or bored.', ko: '의자에 푹 파묻혀 앉으면, 게으르거나 지루해하는 사람으로 보일 수 있다.' },
-        { en: '⑤ [ger:Leaning] in, [ger:nodding], and [ger:smiling] [v:will make] you look more engaged.', ko: '몸을 앞으로 기울이고, 고개를 끄덕이고, 미소 짓는 것은 당신을 더 집중하는 사람으로 보이게 할 것이다.' }] },
+        { en: 'Actions [v:speak] louder than words.', ko: '말보다 행동이 중요하다.' },
+        { en: 'When [pt:preparing] for interviews, / most people [v:spend] the majority of their time / [pt:focused] on ((what they [v:will say])).', ko: '면접을 준비할 때, 대부분의 사람들은 무슨 말을 할 것인가에 집중하며 대부분의 시간을 보낸다.' },
+        { en: 'Yet when people [v:meet] you, / ((what you [v:say])) [v:accounts for] only seven percent of the impression ((they [v:form])).', ko: '하지만 사람들이 당신을 만날 때, 당신이 말하는 것은 그들이 형성하는 인상의 단 7%만을 차지한다.' },
+        { en: '① When you [v:greet] your interviewer, / [v:hold] your head up, [v:smile], [v:make] eye contact, / and [v:offer] a firm handshake.', ko: '면접관과 인사할 때, 고개를 들고 미소를 지으며 눈을 맞추고 굳은 악수를 건네라.' },
+        { en: '② Even if you [v:don’t make] eye contact, / you [v:can] still [v:make] a good impression / if you [v:give] clear answers / and [v:show] you [v:know] a lot about the job.', ko: '(눈을 마주치지 않더라도, 명확한 답변을 하고 직무에 대해 많이 알고 있다는 것을 보여주면 좋은 인상을 남길 수 있다.)' },
+        { en: '③ If you [v:are sitting] with your arms crossed, / you [v:may be perceived] as angry or closed-minded.', ko: '팔짱을 끼고 앉아 있으면 화나거나 편협한 사람으로 인식될 수 있다.' },
+        { en: '④ If you [v:sink] into your chair, / you [v:may be viewed] as lazy or bored.', ko: '의자에 (누워 있는 자세로) 가라앉아있으면 게으르거나 지루해한다고 여겨질 수 있다.' },
+        { en: '⑤ [ger:Leaning] in, [ger:nodding], and [ger:smiling] [v:will make] you look more engaged.', ko: '몸을 기울여 고개를 끄덕이고 미소를 지으면, 더 집중하고 있는 것처럼 보일 것이다.' }] },
 
     { type: 'page', sec: ['', '2번 해설'],
       blocks: [{ expl: [{ no: 2, ans: '②', t: [
-        `첫 문장 ${E('Actions speak louder than words.')}가 주제이다. 이어서 면접에서 하는 말은 인상의 7퍼센트만 차지한다고 하며, 말보다 행동(몸짓)이 인상을 좌우한다는 것을 보여 준다. 요약문의 빈칸에는 words가 들어간다(Q2).`,
-        '① 고개를 들고 눈을 맞추고 악수하기, ③ 팔짱 낀 자세, ④ 의자에 파묻힌 자세, ⑤ 몸을 기울이고 고개를 끄덕이는 행동은 모두 몸짓이 주는 인상에 관한 예이다.',
-        '② 눈을 맞추지 않아도 분명한 대답과 일에 대한 지식으로 좋은 인상을 줄 수 있다는 내용이다. 말이 더 중요하다는 쪽이어서 행동이 말보다 중요하다는 주제와 맞지 않는다.'] }] }] },
+          '면접에서 말이 아닌 행동과 비언어적 표현이 인상에 미치는 영향을 설명하는 글이다.',
+          '②는 면접 중 명확한 답변과 직무 지식이 중요하다는 내용으로, 비언어적 행동보다는 언어적 요소에 초점을 맞추고 있으므로 이 글의 내용과 반대된다.',
+          '①, ③, ④, ⑤ 모두 면접에서 좋은 인상을 주는 비언어적 행동과 태도에 관한 내용으로 주제와 관련된 것이다.'] }] }] },
 
     /* p.85 */
     { type: 'page', sec: ['', '유형 PRACTICE'],
@@ -134,20 +134,19 @@ const UNIT = {
         { ans: `정답 ${A('④')}` }],
       side: [{ h: 'Q3', title: '글의 주제문을 찾아 밑줄 그으시오.', t: A('Why then are owls so often considered wise?') }, { words: WORDS.p3 }],
       trans: [
-        { en: '[ti:To say] someone [v:is] “as wise as an owl” [v:is] a great way [ti:to praise] their intelligence, / but owls [v:are not] particularly smart / compared to other birds.', ko: '누군가를 “올빼미만큼 지혜롭다”고 말하는 것은 그 사람의 지능을 칭찬하는 좋은 방법이지만, 올빼미는 다른 새들에 비해 특별히 똑똑하지 않다.' },
-        { en: 'Why then [v:are] owls so often [v:considered] wise?', ko: '그렇다면 왜 올빼미는 그토록 자주 지혜롭다고 여겨질까?' },
-        { en: '① First of all, / their large and sharp eyes [v:make] them look educated.', ko: '우선, 크고 날카로운 눈이 올빼미를 많이 배운 것처럼 보이게 한다.' },
-        { en: '② Also, / excellent night vision and sharp hunting skills [v:may be] part of the reason.', ko: '또한, 뛰어난 야간 시력과 날카로운 사냥 기술도 이유의 일부일 것이다.' },
-        { en: '③ It[v:’s] also an old idea; / Athena, the ancient Greek goddess of wisdom, [v:was] often [v:shown] [ger:holding] an owl.', ko: '그것은 오래된 생각이기도 하다. 고대 그리스의 지혜의 여신 아테나는 흔히 올빼미를 들고 있는 모습으로 그려졌다.' },
-        { en: '④ In some cultures, / because of their nighttime activity, / owls [v:are considered] bad luck.', ko: '어떤 문화에서는 야간 활동 때문에 올빼미가 불운으로 여겨진다.' },
-        { en: '⑤ Whether they [v:are] truly wise or not, / it [v:seems] / they [v:will] forever [v:be associated] with intelligence in our culture.', ko: '올빼미가 정말 지혜롭든 아니든, 우리 문화에서 올빼미는 영원히 지능과 연관될 것 같다.' }] },
+        { en: '[ti:To say] someone [v:is] “as wise as an owl” [v:is] a great way [ti:to praise] their intelligence, / but owls [v:are not] particularly smart / compared to other birds.', ko: '누군가를 ‘올빼미처럼 현명하다’고 말하는 것은 그 사람의 지능을 칭찬하는 멋진 방법이지만, 올빼미가 다른 새에 비해 특별히 똑똑한 것은 아니다.' },
+        { en: 'Why then [v:are] owls so often [v:considered] wise?', ko: '그렇다면 올빼미는 왜 그토록 자주 현명하다고 여겨지는 것일까?' },
+        { en: '① First of all, / their large and sharp eyes [v:make] them look educated.', ko: '무엇보다, 올빼미의 크고 날카로운 눈이 그들을 많이 배운 것처럼(즉, 똑똑한 것처럼) 보이게 만든다.' },
+        { en: '② Also, / excellent night vision and sharp hunting skills [v:may be] part of the reason.', ko: '또한 뛰어난 야간 시력과 날카로운 사냥 기술도 그 이유의 일부인지 모른다.' },
+        { en: '③ It[v:’s] also an old idea; / Athena, the ancient Greek goddess of wisdom, [v:was] often [v:shown] [ger:holding] an owl.', ko: '고대 그리스 지혜의 여신 아테나가 종종 올빼미를 들고 있는 모습을 보였다는 것 또한 오래된 생각이다.' },
+        { en: '④ In some cultures, / because of their nighttime activity, / owls [v:are considered] bad luck.', ko: '(어떤 문화에서는, 올빼미의 야간 활동 때문에 올빼미가 불운으로 간주된다.)' },
+        { en: '⑤ Whether they [v:are] truly wise or not, / it [v:seems] / they [v:will be] forever [v:associated] with intelligence in our culture.', ko: '올빼미가 정말로 현명하든 그렇지 않든, 올빼미는 우리 문화에서 영원히 지능과 연관되어 있을 것으로 보인다.' }] },
 
     { type: 'page', sec: ['', '3번 해설'],
       blocks: [{ expl: [{ no: 3, ans: '④', t: [
-        '첫 문장에서 올빼미는 다른 새들에 비해 특별히 똑똑하지 않다고 한 뒤, 질문을 던진다.',
-        `${E('Why then are owls so often considered wise?')}가 이 글의 중심 질문이다(Q3). 뒤에 이어지는 문장들은 이 질문에 대한 답, 즉 올빼미가 지혜롭다고 여겨지는 이유이다.`,
-        '① 크고 날카로운 눈, ② 뛰어난 야간 시력과 사냥 기술, ③ 지혜의 여신 아테나가 올빼미를 들고 있었다는 오래된 생각이 이유로 나오고, ⑤에서 올빼미는 앞으로도 지능과 연관될 것이라고 마무리한다.',
-        '④ 어떤 문화에서는 올빼미가 불운으로 여겨진다는 내용이다. 올빼미가 지혜롭다고 여겨지는 이유와 관련이 없다.'] }] }] },
+          '올빼미는 실제로 똑똑한 새가 아님에도 불구하고 우리 사회에서 현명하다고 여겨지는 이유를 설명하는 글이다.',
+          '④는 올빼미가 현명함의 상징으로 꼽히는 이유를 설명하는 것이 아니라 ‘불운’으로 간주되는 것에 관해 이야기하므로 글의 흐름과 무관하다.',
+          '①, ②, ③ 올빼미가 똑똑하게 보이는 이유를 설명해주는 것이므로 흐름상 자연스럽다.'] }] }] },
 
     { type: 'page', sec: ['', '유형 PRACTICE'],
       blocks: [
@@ -156,18 +155,18 @@ const UNIT = {
         { ans: `정답 ${A('④')}` }],
       side: [{ h: 'Q4', title: '글의 주제문을 찾아 밑줄 그으시오.', t: A('However, there are a few female-controlled societies around the world.') }, { words: WORDS.p4 }],
       trans: [
-        { en: 'In most of the world, / power [v:has] almost always [v:been held] by men for centuries.', ko: '세계 대부분의 지역에서 권력은 수 세기 동안 거의 언제나 남성이 쥐고 있었다.' },
-        { en: 'However, / there [v:are] a few female-controlled societies around the world.', ko: '하지만 세계에는 여성이 이끄는 사회가 몇 군데 있다.' },
-        { en: '① One such example [v:is] the Nagovisi of Papua New Guinea, / where women [v:organize] the society / and mothers [v:pass on] valuable items and land to their daughters, not sons.', ko: '그 한 예가 파푸아뉴기니의 나고비시족인데, 그곳에서는 여성이 사회를 조직하고, 어머니가 귀중한 물건과 땅을 아들이 아닌 딸에게 물려준다.' },
-        { en: '② When a man and woman [v:marry], / the man usually [v:goes] [ti:to live] in his wife’s home, / [pt:reflecting] the structure of their society.', ko: '남자와 여자가 결혼하면, 보통 남자가 아내의 집에 들어가 사는데, 이는 그들 사회의 구조를 반영한다.' },
-        { en: '③ However, / the most significant sign of female power in Nagovisi society [v:is] their control of the gardens.', ko: '하지만 나고비시 사회에서 여성 권력의 가장 중요한 징표는 여성이 밭을 관리한다는 것이다.' },
-        { en: '④ Nagovisi people [v:do] gardening every day / because gardening [v:is] good for their health.', ko: '나고비시 사람들은 밭일이 건강에 좋기 때문에 매일 밭일을 한다.' },
-        { en: '⑤ [ger:Producing] food [v:is] the basis of wealth for the Nagovisi, / so gardens [v:symbolize] all the wealth of the society.', ko: '나고비시족에게는 식량을 생산하는 것이 부의 토대여서, 밭은 그 사회의 모든 부를 상징한다.' }] },
+        { en: 'In most of the world, / power [v:has] almost always [v:been held] by men for centuries.', ko: '세계 대부분의 지역에서 권력은 수세기 동안 거의 언제나 남성이 장악해 왔다.' },
+        { en: 'However, / there [v:are] a few female-controlled societies around the world.', ko: '그러나 세계 곳곳에 여성이 주도하는 몇몇 사회가 존재하고 있다.' },
+        { en: '① One such example [v:is] the Nagovisi of Papua New Guinea, / where women [v:organize] the society / and mothers [v:pass on] valuable items and land to their daughters, not sons.', ko: '그 한 사례가 파푸아뉴기니의 나고비시인데, 이곳에서는 여성이 사회를 조직하며 어머니들이 소중한 물건과 땅을 아들이 아닌 딸들에게 물려준다.' },
+        { en: '② When a man and woman [v:marry], / the man usually [v:goes] [ti:to live] in his wife’s home, / [pt:reflecting] the structure of their society.', ko: '남성과 여성이 결혼하면, 대개 남성이 아내의 집에 가서 사는데, 이것은 그 사회의 구조를 반영한 것이다.' },
+        { en: '③ However, / the most significant sign of female power in Nagovisi society [v:is] their control of the gardens.', ko: '그러나 나고비시 사회에서 여성의 힘을 표시하는 가장 중요한 징표는 여성들이 정원을 관리한다는 사실이다.' },
+        { en: '④ Nagovisi people [v:do] gardening every day / because gardening [v:is] good for their health.', ko: '(나고비시 사람들은 매일 정원 일을 하는데, 정원 일이 건강에 좋기 때문이다.)' },
+        { en: '⑤ [ger:Producing] food [v:is] the basis of wealth for the Nagovisi, / so gardens [v:symbolize] all the wealth of the society.', ko: '음식을 생산하는 것은 나고비시 사람들에게 부의 토대이며, 그래서 정원은 사회의 모든 부를 상징한다.' }] },
 
     { type: 'page', sec: ['', '4번 해설'],
       blocks: [{ expl: [{ no: 4, ans: '④', t: [
-        `세계 대부분에서 권력은 남성이 쥐어 왔다고 한 뒤, However로 흐름을 바꿔 ${E('However, there are a few female-controlled societies around the world.')}라고 말한다. 이 문장이 주제문이다(Q4).`,
-        '① 그 예로 나고비시족을 들고, 여성이 사회를 조직하고 딸에게 재산을 물려준다고 한다. ② 결혼하면 남자가 아내의 집에 가서 산다. ③⑤ 여성 권력의 가장 중요한 징표는 밭을 관리하는 것이고, 밭은 사회의 모든 부를 상징한다.',
-        '④ 나고비시 사람들이 건강에 좋아서 매일 밭일을 한다는 내용이다. gardening이라는 단어가 나오지만, 여성이 이끄는 사회라는 주제와 관련이 없다.'] }] }] }
+          '여성이 주도하는 사회인 파푸아뉴기니의 나고비시를 설명하는 글이다.',
+          '④는 앞뒤 문장과 관련되어 보이는 gardening이라는 단어가 쓰이긴 했지만, ‘정원 일을 하는 이유’에 초점이 맞춰졌으므로 ‘여성이 주도하는 사회’를 다루는 글의 내용과 무관하다.',
+          '⑤ ③의 내용(However ~ the gardens)을 뒷받침하는 이유에 해당한다.'] }] }] }
   ]
 };

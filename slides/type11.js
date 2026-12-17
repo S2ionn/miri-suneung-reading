@@ -64,17 +64,14 @@ const UNIT = {
       side: [{ words: WORDS.taste }],
       transKo: true,
       trans: [
-        { ko: '우편함에서 걸어오는 동안 내 심장은 빠르게 뛰고 있었다. 내 손에는 내가 지원했던 대학에서 온 편지가 들려 있었다. 나는 내 성적이 합격선을 넘을 만큼 좋고 지원서도 잘 썼다고 생각했지만, 그것으로 충분했을까? 나는 며칠 동안 한숨도 자지 못했다.' },
-        { ko: '조심스럽게 봉투를 찢자, 편지가 “저희는 매우 기쁘게도...”라는 첫 문구와 함께 천천히 모습을 드러냈다. 나는 기뻐서 “나 합격이야!”라고 소리쳤다.' },
-        { ko: '편지를 든 채, 나는 멀리 떨어진 도시에서의 대학 생활을 상상하기 시작했다.' }] },
+        { ko: '우체통에서 걸어올 때 내 심장은 빠르게 뛰고 있었다. 내 손에는 내가 지원했던 대학에서 보낸 편지가 들려 있었다. 내 성적은 합격할 만큼 좋았고 지원서도 잘 썼다고 생각했지만, 그것으로 충분했을까? 며칠 동안 한숨도 자지 못했다.' },
+        { ko: '봉투의 종이를 조심스럽게 찢자 ‘매우 기쁘게도…’라는 첫 문구와 함께 편지가 천천히 모습을 드러냈다. 나는 기뻐서 소리를 질렀다. “합격이야!”' },
+        { ko: '나는 편지를 손에 쥐고 멀리 떨어진 도시에서의 대학 생활에 대해 상상하기 시작했다.' }] },
 
     { type: 'page', sec: ['', '기출 맛보기 풀이'],
       blocks: [
         { expl: [{ ans: '② anxious → delighted', t: [
-          '<b>1</b>　심경의 변화를 묻고 있으므로 상황이 변하면서 주인공의 심경도 변할 것임을 알 수 있다. 글을 읽으면서 상황을 파악한다.',
-          '<b>2</b>　대학 합격 통지서를 기다리던 주인공이 드디어 편지를 손에 쥐고 읽기 시작한 상황이다. ‘심장이 빠르게 뛰고 있었다(my heart was beating rapidly)’라고 했으므로 주인공이 불안해하고 있음을 알 수 있다.',
-          '<b>3</b>　편지의 첫 문장이 “It is our great pleasure...”로 시작되는 것을 보며 합격을 확신한 상황이다. ‘I shouted with joy(나는 기뻐서 소리를 질렀다)’를 통해 주인공의 심경이 변했음을 짐작할 수 있다.',
-          '<b>4</b>　대학 합격 여부를 알기 전 불안해하던(anxious) 주인공이 합격을 확인한 후에는 기뻐하고(delighted) 있음을 알 수 있다.'] }] }],
+          '‘I’가 며칠 동안 한숨도 못 잘 정도로 불안해하는(anxious) 상태로 대학 합격 통지서를 기다리다가, 편지의 첫 문구가 ‘매우 기쁘게도…’로 시작되는 것을 보고 합격을 확신하게 되었고, 기뻐서(delighted) 소리치며 대학 생활을 상상하기 시작했으므로 정답은 ②이다.'] }] }],
       side: [{ h: '글의 구조', t: '<b>1</b> 글을 읽으면서 주인공이 처한 상황을 파악한다.<br><b>2</b> 주인공이 처한 상황에서 느낄 심경을 추론한다.<br><b>3</b> 상황이 변함에 따라 주인공의 심경이 어떻게 변하는지도 추론한다.' }] },
 
     /* p.112 유형 PRACTICE */
@@ -85,19 +82,18 @@ const UNIT = {
         { opts: [TO('worried', 'relieved'), TO('excited', 'frightened'), TO('curious', 'ashamed'), TO('bored', 'delighted'), TO('angry', 'calm')], answer: 1, col: true }],
       side: [{ h: 'Q1', title: '글의 마지막 부분에서 필자의 심경이 가장 잘 드러나는 행동을 찾아 밑줄 그으시오.', t: A('I dropped my stuff and ran.') }, { words: WORDS.p1 }],
       trans: [
-        { en: 'When I [v:was] 17, / I [v:asked] my parents / if I [v:could stay] in our family’s lake cabin alone for a few days.', ko: '17살 때, 나는 부모님께 가족 소유의 호숫가 오두막에서 며칠 동안 혼자 지내도 되는지 여쭤보았다.' },
-        { en: 'The cabin [v:was] always locked / and it [v:was] in a safe area, / so my parents [v:agreed]. / They even [v:let] me borrow the car for the trip.', ko: '오두막은 항상 잠겨 있었고 안전한 지역에 있어서 부모님은 허락하셨다. 심지어 여행을 위해 차도 빌려주셨다.' },
-        { en: '[ger:Driving] up there alone for the first time [v:gave] me an incredible sense of freedom. / I [v:was] finally a real adult.', ko: '처음으로 혼자 그곳까지 운전해 가는 것은 엄청난 해방감을 주었다. 나는 마침내 진짜 어른이 된 것이었다.' },
-        { en: 'After [ger:parking] the car, / I [v:grabbed] my bag and [v:walked] around to the back door.', ko: '차를 세운 뒤, 나는 가방을 들고 뒷문으로 돌아갔다.' },
-        { en: 'As soon as I [v:stepped] inside, / I [v:heard] something ((that [v:sent] a chill through my spine)). / Someone [v:was] in the shower upstairs!', ko: '안으로 들어서자마자, 나는 등골이 오싹해지는 소리를 들었다. 누군가 위층에서 샤워를 하고 있었다!' },
-        { en: 'I [v:knew] for a fact / that it [v:wasn’t] anyone in my family, / so I [v:dropped] my stuff and [v:ran].', ko: '나는 그게 우리 가족 중 누구도 아니라는 것을 확실히 알았기 때문에, 짐을 떨어뜨리고 달아났다.' }] },
+        { en: 'When I [v:was] 17, / I [v:asked] my parents / if I [v:could stay] in our family’s lake cabin alone for a few days.', ko: '내가 열일곱 살이었을 때 나는 부모님께 우리 가족의 호숫가 오두막집에서 며칠 동안 혼자 머물러도 되는지 여쭈었다.' },
+        { en: 'The cabin [v:was] always locked / and it [v:was] in a safe area, / so my parents [v:agreed]. / They even [v:let] me borrow the car for the trip.', ko: '그 오두막집은 항상 잠겨 있었고 안전한 지역에 있어서 부모님은 승낙하셨다. 부모님은 심지어 여행을 위해 차도 빌려주셨다.' },
+        { en: '[ger:Driving] up there alone for the first time [v:gave] me an incredible sense of freedom. / I [v:was] finally a real adult.', ko: '처음으로 혼자서 그곳으로 운전해 가는 것은 나에게 엄청난 해방감을 주었다. 나는 마침내 진정한 어른이 되었다.' },
+        { en: 'After [ger:parking] the car, / I [v:grabbed] my bag and [v:walked] around to the back door.', ko: '차를 주차한 후 나는 가방을 들고 뒷문을 향해 걸어갔다.' },
+        { en: 'As soon as I [v:stepped] inside, / I [v:heard] something ((that [v:sent] a chill through my spine)). / Someone [v:was] in the shower upstairs!', ko: '집 안으로 들어서자마자 나는 내 등골을 오싹하게 하는 어떤 소리를 들었다. 누군가 위층에서 샤워를 하고 있었다!' },
+        { en: 'I [v:knew] for a fact / that it [v:wasn’t] anyone in my family, / so I [v:dropped] my stuff and [v:ran].', ko: '나는 확실히 우리 가족 중 누군가는 아니라는 사실을 알고 있어서, 내 짐을 떨어뜨리고 도망쳤다.' }] },
 
     { type: 'page', sec: ['', '1번 해설'],
       blocks: [{ expl: [{ no: 1, ans: '② excited → frightened', t: [
-        '17살에 처음으로 혼자 차를 몰고 가족의 호숫가 오두막에 가는 상황이다. gave me an incredible sense of freedom(엄청난 해방감을 주었다), I was finally a real adult(마침내 진짜 어른이 되었다)에서 들뜬(excited) 기분을 알 수 있다.',
-        '그런데 오두막에 들어서자마자 sent a chill through my spine(등골이 오싹했다)이라고 하고, 가족이 아닌 누군가가 위층에서 샤워하는 소리를 듣는다.',
-        `마지막 문장의 ${E('I dropped my stuff and ran.')}(짐을 떨어뜨리고 달아났다)이라는 행동에서 겁먹은(frightened) 심경이 가장 잘 드러난다(Q1).`,
-        '① 처음에 걱정하지 않았고, 마지막에 안도하지도 않았다. ③ 창피한, ④ 기쁜, ⑤ 차분한 심경은 나오지 않는다.'] }] }] },
+          '‘I’가 혼자 가족 소유의 호숫가 오두막집으로 여행을 갔다가 겪은 일에 대한 글이다.',
+          '운전해서 갈 때는 해방감을 느껴 들떴을(excited) 것이고, 오두막집에 들어섰을 때는 가족이 아닌 다른 누군가가 위층에서 샤워하는 소리를 듣고 짐을 떨어뜨리고 도망친 것으로 보아 겁먹었을(frightened) 것이다.',
+          '따라서 정답은 ②이다.'] }] }] },
 
     { type: 'page', sec: ['', '유형 PRACTICE'],
       blocks: [
@@ -106,21 +102,20 @@ const UNIT = {
         { opts: [TO('sad', 'calm'), TO('nervous', 'pleased'), TO('angry', 'excited'), TO('hopeful', 'desperate'), TO('irritated', 'doubtful')], answer: 1, col: true }],
       side: [{ h: 'Q2', title: '글의 내용과 일치하지 않는 것을 고르시오.', t: `① 오늘은 Powercom 합격 발표가 나오는 날이다.<br>② Tim은 면접을 잘 봤다고 생각했다.<br>③ Tim은 합격 명단에서 자신의 이름을 바로 발견하지 못했다.<br>${A('정답 ②')}` }, { words: WORDS.p2 }],
       trans: [
-        { en: 'Tim [v:paced] back and forth in the room.', ko: 'Tim은 방 안을 왔다 갔다 서성거렸다.' },
-        { en: 'Rachel [v:noticed] and [v:asked], / “Tim, [v:isn’t] Powercom [v:announcing] ((who [v:got hired])) today?”', ko: 'Rachel이 그것을 알아차리고 물었다. “Tim, 오늘 Powercom에서 합격자를 발표하지 않아?”' },
-        { en: 'Tim [v:stopped], [v:took] a deep breath, and [v:said], / “Yes, but I [v:don’t think] I [v:did] well in the interview. / I [v:felt] like I [v:gave] all the wrong answers.”', ko: 'Tim은 멈춰 서서 숨을 깊이 들이쉬고 말했다. “응, 그런데 면접을 잘 본 것 같지 않아. 대답을 전부 틀리게 한 것 같아.”' },
-        { en: '“I [v:know] you [v:did] well,” / Rachel [v:insisted]. / Just then, / Rachel’s eyes [v:opened] wide.', ko: '“너는 잘했을 거야.” Rachel이 단언했다. 바로 그때, Rachel의 눈이 휘둥그레졌다.' },
-        { en: '“Here[v:’s] the announcement. / [v:Let’s check] the results.” / Tim’s heart [v:raced] / as he [v:approached] the computer.', ko: '“발표가 나왔어. 결과를 확인해 보자.” 컴퓨터로 다가가면서 Tim의 심장이 빠르게 뛰었다.' },
-        { en: '“Alright,” he [v:muttered]. / He [v:scanned] the list but [v:didn’t see] his name. / “I [v:didn’t get] it,” he [v:said].', ko: '“좋아.” 그가 중얼거렸다. 그는 명단을 훑어보았지만 자기 이름을 보지 못했다. “떨어졌어.” 그가 말했다.' },
-        { en: '“[v:Hold on],” Rachel [v:said], [pt:scrolling] further. / “Here you [v:are]! Tim Landers, ID number 11035. / You [v:got] the job! Congratulations!”', ko: '“잠깐만.” Rachel이 화면을 더 내리며 말했다. “여기 있다! Tim Landers, 수험 번호 11035. 너 합격했어! 축하해!”' },
-        { en: '“[v:Are] you sure?” Tim [v:asked], / his jaw [pt:dropping] in disbelief. / “It [v:seems] like a dream!”', ko: '“정말이야?” Tim은 믿기지 않아 입을 떡 벌린 채 물었다. “꿈만 같아!”' }] },
+        { en: 'Tim [v:paced] back and forth in the room.', ko: '팀은 방을 왔다 갔다 서성거렸다.' },
+        { en: 'Rachel [v:noticed] and [v:asked], / “Tim, [v:isn’t] Powercom [v:announcing] ((who [v:got hired])) today?”', ko: '레이첼이 알아차리고 물었다. “팀, 파워콤에서 누가 채용됐는지 오늘 발표하지 않니?”' },
+        { en: 'Tim [v:stopped], [v:took] a deep breath, and [v:said], / “Yes, but I [v:don’t think] I [v:did] well in the interview. / I [v:felt] like I [v:gave] all the wrong answers.”', ko: '팀은 멈춰서 심호흡을 하고 말했다. “맞아, 하지만 내가 면접에서 잘 한 것 같지 않아. 전부 오답만 말한 것 같은 기분이야.”' },
+        { en: '“I [v:know] you [v:did] well,” / Rachel [v:insisted]. / Just then, / Rachel’s eyes [v:opened] wide.', ko: '“난 네가 잘 했다는 거 알아.” 레이첼이 단언했다. 바로 그때 레이첼의 눈이 커졌다.' },
+        { en: '“Here[v:’s] the announcement. / [v:Let’s check] the results.” / Tim’s heart [v:raced] / as he [v:approached] the computer.', ko: '“여기 발표가 떴어. 결과를 확인해보자.” 팀이 컴퓨터로 다가갈 때 심장이 빠르게 뛰었다.' },
+        { en: '“Alright,” he [v:muttered]. / He [v:scanned] the list but [v:didn’t see] his name. / “I [v:didn’t get] it,” he [v:said].', ko: '“그래.” 그는 중얼거렸다. 그는 명단을 훑어봤지만 자신의 이름을 보지 못했다. “안 됐어.” 그가 말했다.' },
+        { en: '“[v:Hold on],” Rachel [v:said], [pt:scrolling] further. / “Here you [v:are]! Tim Landers, ID number 11035. / You [v:got] the job! Congratulations!”', ko: '“잠깐 기다려 봐.” 레이첼이 스크롤을 더 내리면서 말했다. “너 여기 있다! 팀 랜더스, 아이디 번호 11035. 너 취업했구나! 축하해!”' },
+        { en: '“[v:Are] you sure?” Tim [v:asked], / his jaw [pt:dropping] in disbelief. / “It [v:seems] like a dream!”', ko: '“정말이야?” 믿기지 않는 마음에 입이 떡 벌어진 팀이 물었다. “꿈만 같아!”' }] },
 
     { type: 'page', sec: ['', '2번 해설'],
       blocks: [{ expl: [{ no: 2, ans: '② nervous → pleased', t: [
-        '합격 발표를 기다리며 Tim은 방 안을 서성거리고(paced back and forth), 면접을 잘 본 것 같지 않다고 말한다. 컴퓨터로 다가갈 때는 심장이 빠르게 뛰었다(heart raced). 긴장하고 초조한(nervous) 상태이다.',
-        'Rachel이 명단에서 Tim의 이름을 찾아 합격을 알리자, Tim은 믿기지 않아 입을 벌리고 It seems like a dream!(꿈만 같아!)이라고 말한다. 기뻐하는(pleased) 심경으로 바뀌었다.',
-        'Tim은 면접을 잘 보지 못했다고 생각했으므로 ②가 글의 내용과 일치하지 않는다(Q2). 오늘이 Powercom 발표일이고(①), Tim은 처음에 명단에서 이름을 보지 못했다(③).',
-        '④ 희망에서 절망으로 바뀌는 것은 결과와 반대이다. ③ 화가 난, ⑤ 짜증 난 심경은 나오지 않는다.'] }] }] },
+          '팀은 입사 합격자 명단이 나오기를 기다리는 동안 방을 계속 왔다 갔다 하며 면접을 잘 못 봤다고 걱정했으므로 긴장한(nervous) 상태였을 것이다.',
+          '그러나 나중에 결국 합격한 것을 알게 되어 꿈만 같다고 말했으므로 마지막에는 기뻤을(pleased) 것으로 추측할 수 있다.',
+          '따라서 팀의 심경 변화로 가장 적절한 것은 ②이다.'] }] }] },
 
     /* p.113 */
     { type: 'page', sec: ['', '유형 PRACTICE'],
@@ -130,20 +125,19 @@ const UNIT = {
         { opts: [TO('scared', 'relieved'), TO('delighted', 'frightened'), TO('nervous', 'ashamed'), TO('horrified', 'proud'), TO('disappointed', 'excited')], answer: 0, col: true }],
       side: [{ words: WORDS.p3 }],
       trans: [
-        { en: 'As she [v:left] the library late at night, / Sophia [v:noticed] / that the streets [v:were] empty and quiet.', ko: '밤늦게 도서관을 나서면서, Sophia는 거리가 텅 비고 조용하다는 것을 알아차렸다.' },
-        { en: 'She [v:decided] [ti:to take] a shortcut through the park / [ti:to get] home.', ko: '그녀는 집에 가려고 공원을 가로지르는 지름길로 가기로 했다.' },
-        { en: 'The autumn full moon [v:was casting] a faint glow over the surroundings.', ko: '가을 보름달이 주변에 희미한 빛을 드리우고 있었다.' },
-        { en: 'When she [v:reached] the halfway point, / she [v:heard] the sound of leaves [pt:rustling] behind her.', ko: '중간쯤 왔을 때, 그녀는 뒤에서 나뭇잎이 바스락거리는 소리를 들었다.' },
-        { en: 'She quickly [v:glanced] back, / but the street [v:was] deserted.', ko: '그녀는 재빨리 뒤를 돌아보았지만, 길에는 아무도 없었다.' },
-        { en: 'Sophia [v:started] [ti:to walk] faster / with her heart [pt:pounding] in her chest.', ko: 'Sophia는 가슴이 쿵쿵 뛰는 채로 더 빨리 걷기 시작했다.' },
-        { en: 'The sound of her footsteps [v:echoed] in the empty park / as she [v:ran].', ko: '그녀가 달리자 텅 빈 공원에 발소리가 울렸다.' },
-        { en: 'Finally, / when she [v:saw] the familiar street directly ahead, / she [v:exhaled] deeply. / “I[v:’m] glad that[v:’s] over,” she [v:thought] to herself.', ko: '마침내 바로 앞에 익숙한 거리가 보이자, 그녀는 숨을 깊이 내쉬었다. “끝나서 다행이야.” 그녀는 속으로 생각했다.' }] },
+        { en: 'As she [v:left] the library late at night, / Sophia [v:noticed] / that the streets [v:were] empty and quiet.', ko: '소피아는 밤늦게 도서관을 나갈 때 거리가 텅 비고 조용한 것을 알아차렸다.' },
+        { en: 'She [v:decided] [ti:to take] a shortcut through the park / [ti:to get] home.', ko: '그녀는 집에 가기 위해 공원을 통과하는 지름길로 가기로 결심했다.' },
+        { en: 'The autumn full moon [v:was casting] a faint glow over the surroundings.', ko: '가을의 보름달이 주위에 희미한 불빛을 드리우고 있었다.' },
+        { en: 'When she [v:reached] the halfway point, / she [v:heard] the sound of leaves [pt:rustling] behind her.', ko: '중간 지점에 도달했을 때 그녀는 자기 뒤에서 바스락거리는 나뭇잎 소리를 들었다.' },
+        { en: 'She quickly [v:glanced] back, / but the street [v:was] deserted.', ko: '그녀는 재빨리 휙 뒤돌아보았지만, 거리에는 사람이 없었다.' },
+        { en: 'Sophia [v:started] [ti:to walk] faster / with her heart [pt:pounding] in her chest.', ko: '소피아는 심장이 가슴에서 쿵쿵 뛰는 채로 더 빨리 걷기 시작했다.' },
+        { en: 'The sound of her footsteps [v:echoed] in the empty park / as she [v:ran].', ko: '그녀가 달릴 때 그녀의 발걸음 소리가 텅 빈 공원에 울려 퍼졌다.' },
+        { en: 'Finally, / when she [v:saw] the familiar street directly ahead, / she [v:exhaled] deeply. / “I[v:’m] glad that[v:’s] over,” she [v:thought] to herself.', ko: '마침내 바로 앞에 있는 친숙한 거리를 보았을 때 그녀는 깊은 숨을 내쉬었다. “끝나서 다행이야.”라고 그녀는 마음속으로 생각했다.' }] },
 
     { type: 'page', sec: ['', '3번 해설'],
       blocks: [{ expl: [{ no: 3, ans: '① scared → relieved', t: [
-        '밤늦게 아무도 없는 공원을 지나가던 Sophia가 뒤에서 나뭇잎이 바스락거리는 소리를 듣는다. 돌아봐도 아무도 없자 가슴이 쿵쿵 뛰는(heart pounding) 채로 빨리 걷다가 달리기 시작한다. 겁먹은(scared) 심경이다.',
-        '익숙한 거리가 보이자 숨을 깊이 내쉬고(exhaled deeply) “I’m glad that’s over(끝나서 다행이야)”라고 생각한다. 안도하는(relieved) 심경으로 바뀌었다.',
-        '② 처음에 기쁜 심경이 아니다. ③ 창피한, ④ 자랑스러운, ⑤ 실망한 심경은 나오지 않는다.'] }] }] },
+          '소피아는 한밤중 공원을 통과하다가 자기 뒤에서 나뭇잎이 바스락거리는 소리를 듣고 심장이 뛰며 무서웠을(scared) 것이고, 마침내 공원을 무사히 빠져나와 친숙한 거리를 보았을 때 깊은 숨을 내쉰 것으로 보아 안도했을(relieved) 것이다.',
+          '따라서 소피아의 심경 변화로 가장 적절한 것은 ①이다.'] }] }] },
 
     { type: 'page', sec: ['', '유형 PRACTICE'],
       blocks: [
@@ -152,19 +146,19 @@ const UNIT = {
         { opts: [TO('furious', 'excited'), TO('relieved', 'anxious'), TO('annoyed', 'desperate'), TO('jealous', 'ashamed'), TO('indifferent', 'amazed')], answer: 3, col: true }],
       side: [{ h: 'Q3', title: '마지막 부분에서 Olivia의 심경이 가장 잘 드러나는 단어(형용사)를 찾아 밑줄 그으시오.', t: A('bad') }, { words: WORDS.p4 }],
       trans: [
-        { en: 'Olivia [v:is] really good at math and other things.', ko: 'Olivia는 수학과 다른 것들을 정말 잘한다.' },
-        { en: 'Today in math class, / her teacher [v:gave] her a very hard problem.', ko: '오늘 수학 시간에 선생님이 그녀에게 아주 어려운 문제를 내 주셨다.' },
-        { en: 'Olivia [v:was] able [ti:to solve] it, / but Samantha, who always [v:sits] at the front, / [v:got praised] for it.', ko: 'Olivia는 그 문제를 풀 수 있었지만, 늘 앞자리에 앉는 Samantha가 그 문제로 칭찬을 받았다.' },
-        { en: 'Olivia’s face [v:turned] red. / She [v:felt] like Samantha [v:had taken] her chance.', ko: 'Olivia의 얼굴이 빨개졌다. 그녀는 Samantha가 자기 기회를 빼앗은 것 같다고 느꼈다.' },
-        { en: 'After class, / Olivia [v:told] Emma / that Samantha always [v:tries] [ti:to impress] the teacher, / and hardly ever [v:says] hello to her.', ko: '수업이 끝나고, Olivia는 Emma에게 Samantha가 늘 선생님께 잘 보이려 하고 자기한테는 인사도 거의 안 한다고 말했다.' },
-        { en: 'Emma then [v:said] / that Samantha [v:has] weak vision due to an eye injury, / and that[v:’s] why she [v:struggles] [ti:to see] unless things [v:are] close.', ko: '그러자 Emma는 Samantha가 눈을 다쳐서 시력이 약하고, 그래서 가까이 있지 않으면 잘 보지 못한다고 말했다.' },
-        { en: 'Olivia’s expression [v:changed], / and she [v:looked] down.', ko: 'Olivia의 표정이 바뀌었고, 그녀는 고개를 숙였다.' },
-        { en: 'She [v:understood] Samantha’s situation / and [v:felt] really bad / for [ger:saying] mean things about her.', ko: '그녀는 Samantha의 상황을 이해했고, 그녀에 대해 못된 말을 한 것에 대해 정말 미안한 마음이 들었다.' }] },
+        { en: 'Olivia [v:is] really good at math and other things.', ko: '올리비아는 수학과 다른 일들을 정말 잘한다.' },
+        { en: 'Today in math class, / her teacher [v:gave] her a very hard problem.', ko: '오늘 수학 시간에 선생님이 그녀에게 매우 어려운 문제를 내주셨다.' },
+        { en: 'Olivia [v:was] able [ti:to solve] it, / but Samantha, who always [v:sits] at the front, / [v:got praised] for it.', ko: '올리비아는 그것을 풀 수 있었지만, 항상 앞줄에 앉는 사만다가 그 일로 칭찬을 받았다.' },
+        { en: 'Olivia’s face [v:turned] red. / She [v:felt] like Samantha [v:had taken] her chance.', ko: '올리비아의 얼굴은 빨개졌다. 그녀는 사만다가 자신의 기회를 가져간 것처럼 느꼈다.' },
+        { en: 'After class, / Olivia [v:told] Emma / that Samantha always [v:tries] [ti:to impress] the teacher, / and hardly ever [v:says] hello to her.', ko: '수업이 끝난 후에, 올리비아는 엠마에게 사만다가 늘 선생님께 좋은 인상을 남기려고 애쓰며 자기에게 인사를 건넨 적은 거의 없었다고 말했다.' },
+        { en: 'Emma then [v:said] / that Samantha [v:has] weak vision due to an eye injury, / and that[v:’s] why she [v:struggles] [ti:to see] unless things [v:are] close.', ko: '엠마는 그때 사만다가 눈 부상으로 인해 시력이 매우 나쁘며, 그래서 사물이 가까이 있지 않는 한 보기 위해 고군분투하는 거라고 말해주었다.' },
+        { en: 'Olivia’s expression [v:changed], / and she [v:looked] down.', ko: '올리비아의 표정이 바뀌었고 그녀는 아래를 내려다보았다.' },
+        { en: 'She [v:understood] Samantha’s situation / and [v:felt] really bad / for [ger:saying] mean things about her.', ko: '그녀는 사만다의 상황을 이해하고 그녀에 대해 못된 말을 한 것에 대해 정말로 마음이 좋지 않았다.' }] },
 
     { type: 'page', sec: ['', '4번 해설'],
       blocks: [{ expl: [{ no: 4, ans: '④ jealous → ashamed', t: [
-        'Olivia가 푼 문제로 Samantha가 칭찬을 받자 Olivia의 얼굴이 빨개지고(face turned red), Samantha가 자기 기회를 빼앗았다고 느낀다. 그리고 Samantha가 늘 선생님께 잘 보이려 한다고 험담한다. 질투하는(jealous) 심경이다.',
-        'Samantha가 눈을 다쳐 앞자리에 앉는다는 사정을 듣고, Olivia는 표정이 바뀌어 고개를 숙이고(looked down) 못된 말을 한 것을 미안해한다(felt really bad). 부끄러운(ashamed) 심경으로 바뀌었다. 마지막 부분의 형용사 bad에서 그 심경이 가장 잘 드러난다(Q3).',
-        '① 몹시 화가 났다가 신나는, ③ 짜증 났다가 절망하는, ⑤ 무관심했다가 놀라는 심경은 글의 흐름과 맞지 않는다. ② 처음에 안도하지 않았다.'] }] }] }
+          '올리비아는 사만다가 선생님의 관심을 가로채고 칭찬을 받아서 그녀에 대해 험담을 하는 등 질투심(jealous)을 느꼈을 것이다.',
+          '그러나 나중에는 자신이 그녀의 사정을 모르고 험담했음을 깨닫고 아래를 내려다보며 마음이 좋지 않았던 것으로 보아 부끄러웠을(ashamed) 것으로 추측할 수 있다.',
+          '따라서 올리비아의 심경 변화로 가장 적절한 것은 ④이다.'] }] }] }
   ]
 };

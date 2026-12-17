@@ -63,17 +63,17 @@ const UNIT = {
       side: [{ words: WORDS.taste }],
       transKo: true,
       trans: [
-        { ko: '나는 막 TV 대본 쓰기를 마치고 서둘러 인쇄하려던 참이었다. 그때 갑자기 컴퓨터가 멈췄다. 커서도 없고, 대본도 없고, 아무것도 없었다. 허둥지둥 나는 컴퓨터 전문가인 친구 Neil에게 전화했다.' },
-        { ko: '알고 보니 내 컴퓨터에 악성 스파이웨어가 있었고, 그것이 컴퓨터 고장을 일으키고 있었다. 그는 내 컴퓨터가 느렸는지, 새 툴바가 갑자기 나타났는지 물었다. 내가 어떻게 그것에 감염되었는지 정확히 모르겠지만, Neil이 그것을 없애 주었다.' },
-        { ko: '우리는 정기 점검을 위해 차를 정비사에게 맡긴다. 왜 우리는 같은 관리도 하지 않으면서 컴퓨터가 정상적으로 작동하기를 기대하는가?' }] },
+        { ko: '나는 막 TV 대본을 다 쓰고 그것을 인쇄하려고 서두르고 있었다. 그때, 내 컴퓨터가 갑자기 (A) 멈추었다. 커서가 사라졌다. 대본도 보이지 않았다. 아무것도 보이지 않았다. 허둥지둥 나는 컴퓨터 전문가인 친구 닐을 불렀다.' },
+        { ko: '컴퓨터가 악성 스파이웨어에 감염되어 그것이 컴퓨터의 고장을 (B) 일으킨 것으로 밝혀졌다. 그는 컴퓨터가 느리게 작동했는지, 그리고 새 툴바가 난데없이 나타났는지 물었다. 내 컴퓨터가 어떻게 감염되었는지 정확히 알 수 없지만, 닐이 그것을 제거했다.' },
+        { ko: '우리는 정기 점검을 하려고 차를 정비사에게 가져간다. 왜 우리는 우리의 컴퓨터가 그러한 점검 없이도 (C) 정상적으로 작동하기를 기대하는가?' }] },
 
     { type: 'page', sec: ['', '기출 맛보기 풀이'],
       blocks: [
         { expl: [{ ans: '③ froze …… causing …… normally', t: [
-          '<b>1</b>　글을 읽으면서 내용을 파악한다. (A)에서는 TV 대본을 인쇄하려고 했을 때 컴퓨터가 작동을 멈추었는지 속도가 빨라졌는지 골라야 한다. 바로 뒤에서 커서도, 대본도, 아무것도 없다(No cursor. No script. No nothing.)고 했으므로 작동을 ‘멈추었다(froze up)’는 것이 적절하다.',
-          '<b>2</b>　(B)에서는 악성 스파이웨어가 컴퓨터 고장을 고쳤는지, 고장을 일으켰는지 골라야 한다. 악성 스파이웨어이므로 고장을 ‘일으켰다(causing)’는 말이 와야 자연스럽다.',
-          '<b>3</b>　(C)에서는 ‘정기적으로 점검하지도 않으면서 왜 컴퓨터가 ‘어떠하게’ 작동하길 기대하는가?’라고 했으므로 여기에는 ‘정상적으로(normally)’라는 말이 적절하다.',
-          '<b>4</b>　따라서 (A)에 froze, (B)에 causing, (C)에 normally를 쓰는 게 자연스럽다.'] }] }],
+          '(A) 작성한 TV 대본을 인쇄하려고 했을 때, 컴퓨터에 커서도, 대본도 없어졌다고 했으므로 작동이 ‘멈추었다(froze up)’는 말이 적절하다.',
+          '(B) 악성 스파이웨어가 컴퓨터의 고장을 ‘일으켰다(causing)’고 하는 것이 적절하다.',
+          '(C) 정기 점검을 해야 컴퓨터도 정상적으로 작동한다는 의도로 한 말이므로 ‘정기적으로 점검하지도 않으면서 왜 컴퓨터가 ‘정상적으로(normally)’ 작동하길 기대하는가?’라고 말하는 것이 자연스럽다.',
+          '따라서 정답은 ③이다.'] }] }],
       side: [{ h: '글의 구조', t: '<b>1</b> 글을 읽으면서 내용을 파악한다.<br><b>2</b> (A), (B), (C) 각각 서로 반대 의미를 갖는 단어가 짝지어져 있다.<br><b>3</b> 문맥에 맞는 단어를 고른다.' }] },
 
     /* p.138 유형 PRACTICE */
@@ -84,18 +84,19 @@ const UNIT = {
         { opts: SPOTS, answer: 4 }],
       side: [{ h: 'Q1', title: '밑줄 친 부분 중 문맥상 적절하지 않은 말을 바르게 고치시오.', t: A('impossible → possible') }, { words: WORDS.p1 }],
       trans: [
-        { en: 'Smoking in movies and on TV [v:has led] many people into addiction to tobacco.', ko: '영화와 TV 속 흡연은 많은 사람들을 담배 중독으로 이끌어 왔다.' },
-        { en: 'That it [v:can look] “cool” on screen [v:is] one of the main factors ((that [v:attracts] young people to smoking)).', ko: '흡연이 화면에서 ‘멋있어’ 보일 수 있다는 것은 젊은이들을 흡연으로 끌어들이는 주요 요인 중 하나이다.' },
-        { en: 'Teens [v:want] [ti:to imitate] their favorite stars, / and that [v:includes] smoking / if the star [v:is] a smoker.', ko: '십대들은 좋아하는 스타를 따라 하고 싶어 하고, 그 스타가 흡연자라면 흡연도 따라 하게 된다.' },
-        { en: 'Also, / kids ((who [v:see] their parents [pt:smoking])) [v:are] more likely [ti:to become] smokers themselves.', ko: '또한 부모가 담배 피우는 것을 보는 아이들은 자신도 흡연자가 될 가능성이 더 높다.' },
-        { en: 'Children [v:need] [ti:to be taught] / that smoking [v:may look] cool / but [v:is] actually a kind of sickness.', ko: '아이들은 흡연이 멋있어 보일지 몰라도 사실은 일종의 병이라는 것을 배워야 한다.' },
-        { en: 'Nevertheless, / those ((who [v:have] unfortunately [v:become] addicted)) [v:need not feel] hopeless.', ko: '그럼에도 불구하고, 불행히도 중독된 사람들이 절망할 필요는 없다.' },
-        { en: 'Though not easy, / [ger:quitting] smoking [v:is] very much possible and worth the effort.', ko: '쉽지는 않지만, 담배를 끊는 것은 충분히 가능하고 노력할 가치가 있다.' }] },
+        { en: 'Smoking in movies and on TV [v:has led] many people into addiction to tobacco.', ko: '영화나 TV에 나오는 흡연 장면은 많은 사람들을 담배 중독으로 이끌었다.' },
+        { en: 'That it [v:can look] “cool” on screen [v:is] one of the main factors ((that [v:attracts] young people to smoking)).', ko: '화면상에서 ‘멋지게’ 보일 수 있다는 점이 젊은이들을 흡연으로 ① <u>유인하는</u> 주요한 요인 중 하나다.' },
+        { en: 'Teens [v:want] [ti:to imitate] their favorite stars, / and that [v:includes] smoking / if the star [v:is] a smoker.', ko: '십대들은 자신이 좋아하는 스타들을 ② <u>흉내 내고</u> 싶어 하며, 만약 그 스타가 흡연자라면 거기에는(흉내 내는 것에는) 흡연도 포함된다.' },
+        { en: 'Also, / kids ((who [v:see] their parents [pt:smoking])) [v:are] more likely [ti:to become] smokers themselves.', ko: '또한, 부모가 흡연하는 것을 보는 아이들은 흡연자가 될 가능성이 ③ <u>더 크다</u>.' },
+        { en: 'Children [v:need] [ti:to be taught] / that smoking [v:may look] cool / but [v:is] actually a kind of sickness.', ko: '흡연이 ‘멋지게’ 보일지 몰라도 실제로는 질병의 일종이라는 사실을 아이들은 배울 필요가 있다.' },
+        { en: 'Nevertheless, / those ((who [v:have] unfortunately [v:become] addicted)) [v:need not feel] hopeless.', ko: '그럼에도, ④ <u>불행히도</u> (흡연에) 중독된 사람이라 해도 절망할 필요는 없다.' },
+        { en: 'Though not easy, / [ger:quitting] smoking [v:is] very much possible and worth the effort.', ko: '쉽지는 않지만, 담배를 끊는 일은 충분히 ⑤ <u>불가능하며(→ 가능하며)</u> 그만큼 노력할 만한 가치가 있다.' }] },
 
     { type: 'page', sec: ['', '1번 해설'],
       blocks: [{ expl: [{ no: 1, ans: '⑤', t: [
-        '앞 문장에서 중독된 사람들이 절망할 필요는 없다(need not feel hopeless)고 했고, 뒤에서 노력할 가치가 있다(worth the effort)고 했다. 따라서 담배를 끊는 것은 ‘불가능한’ 것이 아니라 ‘가능한’ 것이어야 하므로 ⑤ impossible을 possible로 고쳐야 한다(Q1).',
-        '① 멋있어 보이는 것이 젊은이들을 흡연으로 끌어들인다. ② 십대들은 좋아하는 스타를 따라 한다. ③ 부모가 담배 피우는 것을 본 아이들은 흡연자가 될 가능성이 더 높다. ④ 불행히도 중독된 사람들이다.'] }] }] },
+        '십대의 흡연 원인을 밝히고 금연을 장려하는 글이다.',
+        '앞에서 ‘불행하게 흡연에 중독되었다고 해도 절망감을 느낄 필요는 없다(Nevertheless, ~ hopeless)’라고 했으므로 금연이 충분히 ‘가능하다’는 문맥이 되어야 한다.',
+        '따라서 ⑤ impossible(불가능한)을 possible(가능한)로 고쳐야 한다.'] }] }] },
 
     { type: 'page', sec: ['', '유형 PRACTICE'],
       blocks: [
@@ -104,18 +105,18 @@ const UNIT = {
         { opts: SPOTS, answer: 3 }],
       side: [{ h: 'Q2', title: '밑줄 친 부분 중 문맥상 적절하지 않은 말을 바르게 고치시오.', t: A('worse → better') }, { words: WORDS.p2 }],
       trans: [
-        { en: 'Even though [ger:dressing] down [v:is] popular, / many people [v:don’t like] this trend.', ko: '간편한 옷차림이 유행이지만, 많은 사람들은 이 유행을 좋아하지 않는다.' },
-        { en: 'Some workers ((who [v:are] strongly opposed)) [v:argue] / that “they [v:can dress] down when they [v:retire].”', ko: '강하게 반대하는 몇몇 직원들은 “간편한 옷은 은퇴하고 나서 입으면 된다”고 주장한다.' },
-        { en: 'Others [v:say] / that [ger:dressing] casually ― even for one day ― [v:damages] an employer’s professional image.', ko: '다른 사람들은 단 하루라도 격식 없이 옷을 입는 것이 고용주의 전문적인 이미지를 훼손한다고 말한다.' },
-        { en: '“We [v:had] some important clients come in on a Friday,” / [v:says] another worker.', ko: '“금요일에 중요한 고객 몇 분이 오셨어요.”라고 또 다른 직원이 말한다.' },
-        { en: '“These people [v:dressed] in navy suits. / Our people [v:dressed] way down. / I [v:thought] / it [v:sent] the wrong message about our company.”', ko: '“그분들은 남색 정장을 입었어요. 우리 직원들은 아주 편하게 입었고요. 그게 우리 회사에 대해 잘못된 메시지를 준다고 생각했어요.”' },
-        { en: 'If your company [v:wants] [ti:to present] a positive professional image, / suits, ties, and dresses [v:are] better than casual clothes.', ko: '회사가 긍정적이고 전문적인 이미지를 보여 주고 싶다면, 정장, 넥타이, 원피스가 편한 옷보다 낫다.' },
-        { en: 'According to these critics, / [ger:dressing] down at work [v:is] one of the signs / that society’s standards [v:are getting] lower.', ko: '이렇게 비판하는 사람들에 따르면, 직장에서 간편하게 입는 것은 사회의 기준이 낮아지고 있다는 징후 중 하나이다.' }] },
+        { en: 'Even though [ger:dressing] down [v:is] popular, / many people [v:don’t like] this trend.', ko: '간편한 복장이 유행이지만, 많은 사람들은 이러한 유행을 좋아하지 않는다.' },
+        { en: 'Some workers ((who [v:are] strongly opposed)) [v:argue] / that “they [v:can dress] down when they [v:retire].”', ko: '여기에 강경하게 ① <u>반대하는</u> 일부 근로자들은 “퇴직하면 그때 옷을 간편하게 입어도 된다.”고 주장한다.' },
+        { en: 'Others [v:say] / that [ger:dressing] casually ― even for one day ― [v:damages] an employer’s professional image.', ko: '또 어떤 근로자들은 단 하루라도 격식을 차리지 않은 차림을 하면 고용주의 전문적 이미지를 ② <u>훼손한다고</u> 말한다.' },
+        { en: '“We [v:had] some important clients come in on a Friday,” / [v:says] another worker.', ko: '“금요일에 중요한 고객들이 오기로 되어 있었어요.” 또 다른 근로자의 말이다.' },
+        { en: '“These people [v:dressed] in navy suits. / Our people [v:dressed] way down. / I [v:thought] / it [v:sent] the wrong message about our company.”', ko: '“그분들은 짙은 남색 정장을 입고 있었어요. 우리 직원들은 간편한 옷을 입고 있었고요. 나는 그것이 우리 회사에 관한 ③ <u>잘못된</u> 메시지를 보냈다고 생각했어요.”' },
+        { en: 'If your company [v:wants] [ti:to present] a positive professional image, / suits, ties, and dresses [v:are] better than casual clothes.', ko: '만약 당신의 회사가 긍정적인 전문적 이미지를 보여주고 싶다면 정장, 타이, 그리고 드레스가 격식을 차리지 않은 옷보다 ④ <u>더 못하다(→ 더 낫다)</u>.' },
+        { en: 'According to these critics, / [ger:dressing] down at work [v:is] one of the signs / that society’s standards [v:are getting] lower.', ko: '이들 비판자에 따르면 직장에서 간편한 옷을 입는 것은 그 집단의 수준이 ⑤ <u>낮아지고</u> 있다는 신호 가운데 하나다.' }] },
 
     { type: 'page', sec: ['', '2번 해설'],
       blocks: [{ expl: [{ no: 2, ans: '④', t: [
-        '이 글은 직장에서 간편한 옷을 입는 유행을 반대하는 사람들의 의견이다. 긍정적이고 전문적인 이미지를 보여 주려면 정장, 넥타이, 원피스가 편한 옷보다 ‘더 나쁜’ 것이 아니라 ‘더 나은’ 것이어야 하므로 ④ worse를 better로 고쳐야 한다(Q2).',
-        '① 유행에 강하게 반대한다. ② 격식 없는 옷차림이 이미지를 훼손한다. ③ 잘못된 메시지를 준다. ⑤ 사회의 기준이 낮아지고 있다.'] }] }] },
+        '직장에서 간편한 복장 착용을 반대하는 의견에 대한 글이다.',
+        '따라서 회사의 전문적인 이미지를 보여주고 싶다면 정장, 넥타이, 드레스가 격식을 차리지 않은 옷차림보다 ‘더 낫다’는 문맥이 되어야 하므로 ④ worse(더 못한)는 better(더 나은)로 바꿔야 한다.'] }] }] },
 
     /* p.139 */
     { type: 'page', sec: ['', '유형 PRACTICE'],
@@ -125,19 +126,19 @@ const UNIT = {
         { opts: SPOTS, answer: 4 }],
       side: [{ h: 'Q3', title: '밑줄 친 부분 중 문맥상 적절하지 않은 말을 바르게 고치시오.', t: A('increase → decrease 또는 limit') }, { words: WORDS.p3 }],
       trans: [
-        { en: 'How often [v:do] you [v:watch] or [v:listen] to the news?', ko: '뉴스를 얼마나 자주 보거나 듣는가?' },
-        { en: 'If you [v:find] yourself [pt:feeling] dependent on it, [pt:checking] it almost automatically, / it [v:might be] time [ti:to question] / whether you[v:’re] addicted to the news.', ko: '뉴스에 의존하고 있고 거의 자동으로 확인하고 있다면, 뉴스에 중독된 것은 아닌지 의문을 가져 볼 때일지도 모른다.' },
-        { en: 'While [ger:staying] informed [v:seems] important, / constant news exposure [v:has] negative effects.', ko: '소식을 잘 아는 것은 중요해 보이지만, 계속 뉴스에 노출되는 것은 부정적인 영향을 준다.' },
-        { en: 'News often [v:focuses] on conflicts, / rarely on good events.', ko: '뉴스는 흔히 갈등에 초점을 맞추고, 좋은 일에는 좀처럼 초점을 맞추지 않는다.' },
-        { en: 'So, / if you [v:consume] too much news, / you [v:might start] [ti:to believe] / that there[v:’s] more violence than love in the world, / which [v:can be] harmful to your mental health.', ko: '그래서 뉴스를 너무 많이 보면, 세상에 사랑보다 폭력이 더 많다고 믿기 시작할 수 있고, 이는 정신 건강에 해로울 수 있다.' },
-        { en: 'Distressing news [v:can make] you feel worried, sad, and guilty / for not [ger:being] able [ti:to do] something about it, / [pt:leading] to a sense of helplessness.', ko: '괴로운 뉴스는 걱정스럽고 슬프게 하며, 그에 대해 아무것도 할 수 없다는 것에 죄책감을 느끼게 해서 무력감으로 이어질 수 있다.' },
-        { en: 'If you [v:find] yourself in this situation, / [v:try] [ti:to decrease] your news consumption.', ko: '이런 상황에 있다면, 뉴스 소비를 줄이도록 노력하라.' },
-        { en: '[v:Be] selective about ((what you [v:watch] or [v:listen] to)), / and [v:consider] [ger:getting] your news just once a day.', ko: '무엇을 보고 들을지 가려서 고르고, 뉴스를 하루에 한 번만 접하는 것을 생각해 보라.' }] },
+        { en: 'How often [v:do] you [v:watch] or [v:listen] to the news?', ko: '당신은 얼마나 자주 뉴스를 보거나 듣는가?' },
+        { en: 'If you [v:find] yourself [pt:feeling] dependent on it, [pt:checking] it almost automatically, / it [v:might be] time [ti:to question] / whether you[v:’re] addicted to the news.', ko: '거의 자동으로 확인하면서 그것(뉴스)에 ① <u>의존한다고</u> 깨닫는다면, 당신이 뉴스에 중독된 건지 의심할 때일지도 모른다.' },
+        { en: 'While [ger:staying] informed [v:seems] important, / constant news exposure [v:has] negative effects.', ko: '많이 알고 있는 상태를 유지하는 것은 중요해 보이지만, 지속적인 뉴스 노출은 ② <u>부정적인</u> 영향을 미친다.' },
+        { en: 'News often [v:focuses] on conflicts, / rarely on good events.', ko: '뉴스는 종종 갈등에 초점을 맞추고, ③ <u>좋은</u> 일에는 거의 초점을 두지 않는다.' },
+        { en: 'So, / if you [v:consume] too much news, / you [v:might start] [ti:to believe] / that there[v:’s] more violence than love in the world, / which [v:can be] harmful to your mental health.', ko: '그러므로 뉴스를 너무 많이 소비하면 세상에는 사랑보다 폭력이 더 많다고 믿기 시작할지도 모르는데, 이것은 당신의 정신 건강에 해로울 수 있다.' },
+        { en: 'Distressing news [v:can make] you feel worried, sad, and guilty / for not [ger:being] able [ti:to do] something about it, / [pt:leading] to a sense of helplessness.', ko: '괴로운 뉴스는 걱정과 슬픔, 그리고 아무것도 할 수 없다는 죄책감을 느끼게 할 수 있으며, 이는 ④ <u>무력감</u>으로 이어진다.' },
+        { en: 'If you [v:find] yourself in this situation, / [v:try] [ti:to decrease] your news consumption.', ko: '자신이 이러한 상황에 처해 있음을 깨달으면, 뉴스 소비를 ⑤ <u>증가(→ 감소)시키도록</u> 노력하라.' },
+        { en: '[v:Be] selective about ((what you [v:watch] or [v:listen] to)), / and [v:consider] [ger:getting] your news just once a day.', ko: '당신이 보거나 듣는 것에 대해 까다롭게 굴고, 하루에 한 번만 뉴스를 보는 것을 고려하라.' }] },
 
     { type: 'page', sec: ['', '3번 해설'],
       blocks: [{ expl: [{ no: 3, ans: '⑤', t: [
-        '뉴스에 계속 노출되면 부정적인 영향이 있고 정신 건강에 해로울 수 있다는 글이다. 뒤 문장에서 무엇을 볼지 가려서 고르고 뉴스를 하루에 한 번만 접하라고 하므로, 뉴스 소비를 ‘늘리는’ 것이 아니라 ‘줄이도록’ 노력해야 한다. ⑤ increase를 decrease 또는 limit으로 고쳐야 한다(Q3).',
-        '① 뉴스에 의존한다. ② 부정적인 영향이 있다. ③ 뉴스는 좋은 일에는 좀처럼 초점을 맞추지 않는다. ④ 아무것도 할 수 없다는 죄책감은 무력감으로 이어진다.'] }] }] },
+        '뉴스는 부정적인 내용 쪽으로 편향되어 있어서 지나치게 소비하면 정신 건강을 해치고 무력감을 느낄 수도 있다는 글이다.',
+        '이러한 상황에서는 뉴스 소비를 증가시키는 것이 아니라 ‘감소(제한)시켜’야 하므로 ⑤ increase(증가하다)를 decrease(감소하다) 또는 limit(제한하다) 등으로 고쳐야 한다.'] }] }] },
 
     { type: 'page', sec: ['', '유형 PRACTICE'],
       blocks: [
@@ -146,20 +147,22 @@ const UNIT = {
         { opts: [ABC('few', 'disappeared', 'weaker'), ABC('many', 'existed', 'stronger'), ABC('few', 'existed', 'stronger'), ABC('many', 'disappeared', 'weaker'), ABC('few', 'existed', 'weaker')], answer: 2, col: true }],
       side: [{ words: WORDS.p4 }],
       trans: [
-        { en: 'Before the printing press [v:was invented], / books [v:were copied] by hand.', ko: '인쇄기가 발명되기 전에는 책을 손으로 베껴 썼다.' },
-        { en: 'But [ger:copying] a book [v:was] so expensive / that few copies of each book [v:were made].', ko: '하지만 책을 베끼는 일은 너무 비싸서 책마다 몇 부밖에 만들어지지 않았다.' },
-        { en: 'As a result, / only rich people [v:had] access to books and [v:learned] [ti:to read].', ko: '그 결과 부자들만 책을 접할 수 있었고 글 읽기를 배웠다.' },
-        { en: 'While the printing press [v:was invented] in 1450 by Johannes Gutenberg from Germany, / printing [v:had] already [v:existed].', ko: '인쇄기는 1450년 독일의 요하네스 구텐베르크가 발명했지만, 인쇄는 그전에 이미 있었다.' },
-        { en: 'In China, / wooden blocks (([pt:carved] with text)) [v:were used] [ti:to print].', ko: '중국에서는 글자를 새긴 나무 판을 인쇄에 썼다.' },
-        { en: 'Instead of [ger:using] wood, however, / Gutenberg [v:used] small, metal blocks.', ko: '하지만 구텐베르크는 나무 대신 작은 금속 활자를 썼다.' },
-        { en: 'Compared to wooden blocks, / metal blocks [v:were] much stronger, / so books [v:could be produced] cheaply and efficiently.', ko: '나무 판에 비해 금속 활자는 훨씬 더 튼튼해서 책을 싸고 효율적으로 만들 수 있었다.' },
-        { en: 'The impact of his machine [v:is] sometimes [v:compared] to the impact of the Internet.', ko: '그의 기계가 미친 영향은 때때로 인터넷의 영향에 비유된다.' },
-        { en: 'Society’s remarkable progress [v:owes] much to Gutenberg’s printing press.', ko: '사회의 놀라운 발전은 구텐베르크의 인쇄기 덕분인 부분이 크다.' }] },
+        { en: 'Before the printing press [v:was invented], / books [v:were copied] by hand.', ko: '인쇄기가 발명되기 전에는 책을 손으로 베꼈다.' },
+        { en: 'But [ger:copying] a book [v:was] so expensive / that few copies of each book [v:were made].', ko: '하지만 책을 (손으로) 베끼는 일은 비용이 너무 비싸서 (A) <u>소량의</u> 복사본이 만들어졌다.' },
+        { en: 'As a result, / only rich people [v:had] access to books and [v:learned] [ti:to read].', ko: '그 결과, 부자들만이 책에 접근할 수 있었고 글 읽는 법을 배웠다.' },
+        { en: 'While the printing press [v:was invented] in 1450 by Johannes Gutenberg from Germany, / printing [v:had] already [v:existed].', ko: '인쇄기는 1450년 독일의 요하네스 구텐베르크에 의해 발명되었지만, 인쇄술은 (그 전부터) 이미 (B) <u>존재하고</u> 있었다.' },
+        { en: 'In China, / wooden blocks (([pt:carved] with text)) [v:were used] [ti:to print].', ko: '중국에서는 글씨가 새겨진 목판을 인쇄에 사용했다.' },
+        { en: 'Instead of [ger:using] wood, however, / Gutenberg [v:used] small, metal blocks.', ko: '그러나 구텐베르크는 나무를 사용하는 대신 작은 크기의 금속판을 사용했다.' },
+        { en: 'Compared to wooden blocks, / metal blocks [v:were] much stronger, / so books [v:could be produced] cheaply and efficiently.', ko: '목판에 비해서 금속판은 훨씬 (C) <u>더 튼튼했기</u> 때문에, 저렴하고 효율적으로 책을 만들 수 있었다.' },
+        { en: 'The impact of his machine [v:is] sometimes [v:compared] to the impact of the Internet.', ko: '그의 기계가 준 영향은 종종 인터넷이 미친 영향에 비교되곤 한다.' },
+        { en: 'Society’s remarkable progress [v:owes] much to Gutenberg’s printing press.', ko: '사회의 주목할 만한 발전은 구텐베르크가 만든 인쇄기 덕분이다.' }] },
 
     { type: 'page', sec: ['', '4번 해설'],
       blocks: [{ expl: [{ no: 4, ans: '③ few …… existed …… stronger', t: [
-        '(A) 책을 베끼는 일이 너무 비싸서 그 결과 부자들만 책을 접할 수 있었다고 했으므로, 책은 ‘몇 부밖에(few)’ 만들어지지 않았다.',
-        '(B) 뒤 문장에서 중국에서는 글자를 새긴 나무 판으로 인쇄했다고 하므로, 구텐베르크 이전에도 인쇄는 이미 ‘있었다(existed)’.',
-        '(C) 금속 활자 덕분에 책을 싸고 효율적으로 만들 수 있었다고 했으므로, 금속 활자는 나무 판보다 훨씬 ‘더 튼튼했다(stronger)’.'] }] }] }
+        '(A) 손으로 일일이 책을 베낄 때는 비용이 많이 들어 ‘소량의(few)’ 복사본밖에 만들지 못했을 것으로 유추할 수 있다.',
+        '(B) 해당 문장은 While(~이긴 하지만)로 시작하므로 구텐베르크가 인쇄기를 발명했지만, 그 이전에 이미 인쇄술은 ‘존재했다(existed)’라는 흐름이 적절하다.',
+        '다음 문장에서 중국의 사례가 나와 이를 뒷받침한다.',
+        '(C) 구텐베르크의 인쇄기로 책을 저렴하고 효율적으로 만들 수 있었던 이유는 목판보다 훨씬 ‘더 튼튼한(stronger)’ 금속판을 이용했기 때문일 것이다.',
+        '따라서 정답은 ③이다.'] }] }] }
   ]
 };

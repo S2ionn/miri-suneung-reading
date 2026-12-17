@@ -74,17 +74,15 @@ const UNIT = {
       side: [{ words: WORDS.taste }],
       transKo: true,
       trans: [
-        { ko: '거북은 새나 포유류처럼 자동으로 체온을 조절하지 못한다. 거북의 체온은 환경에 따라 바뀐다. 너무 추워지면, 거북은 연못 바닥의 진흙이나 숲의 흙 속으로 깊이 구멍을 판다.' },
-        { ko: '땅에 묻혀 있을 때 거북은 어떻게 숨을 쉴 수 있을까? 거북은 코와 입으로 공기를 들이마시는 것을 멈춘다. ⑤ 대신 거북은 피부와 꼬리 아래에 있는 구멍을 통해 공기를 들이마신다.' },
-        { ko: '그리고 봄이 와서 땅이 따뜻해지면, 거북은 땅을 파고 나와 다시 평소대로 숨을 쉬기 시작한다.' }] },
+        { ko: '거북은 조류와 포유류처럼 체온을 자동으로 조절하는 능력이 없다. 거북의 체온은 주위 환경에 따라 변한다. 날씨가 너무 추워지면, 거북은 연못 바닥의 진흙이나 숲의 흙 속 깊이 구멍을 판다.' },
+        { ko: '흙 속에 묻히면 거북은 어떻게 숨을 쉴 수 있을까? 거북은 코와 입으로 숨 쉬는 것을 멈춘다. 대신 거북은 피부와 꼬리 아래에 있는 구멍을 통해 공기를 들이마신다.' },
+        { ko: '그리고 봄이 와서 땅이 따뜻해지면, 거북은 땅을 파고 나와 다시 평소대로 숨 쉬기 시작한다.' }] },
 
     { type: 'page', sec: ['', '기출 맛보기 풀이'],
       blocks: [
         { expl: [{ ans: '⑤', t: [
-          '<b>1</b>　주어진 문장을 읽고 단서를 찾아본다. it은 지문에 여러 번 등장하고 있는 a turtle을 가리키는 것 같다. ‘피부와 꼬리 아래에 있는 구멍을 통해 공기를 들이마신다(it takes in air ~ its tail)’는 내용이 Instead(대신에)와 함께 쓰인 걸 보니 앞에 올 내용은 호흡과 관련이 있지 않을까?',
-          '<b>2</b>　호흡과 관련된 표현을 찾아보니 ④ 앞에 breathe라는 단어가 보인다. 하지만, ④ 자리에 주어진 문장을 넣었을 때 자연스럽게 이어지지 않는다.',
-          '<b>3</b>　⑤ 앞에도 stops breathing이라는 표현이 나온다. 또한, 주어진 문장이 How can ~ buried?에 대한 답임을 확인할 수 있다.',
-          '<b>4</b>　⑤ 자리에 주어진 문장을 넣어 읽어보니 글이 자연스럽게 이어진다. 따라서 이곳이 주어진 문장이 들어갈 자리임을 알 수 있다.'] }] }],
+          '주어진 문장은 Instead(대신에)로 시작하여 거북이 호흡하는 방법을 설명하고 있으므로, 거북의 호흡 관련 내용 뒤에 이어져야 함을 알 수 있다.',
+          '따라서 코와 입으로 숨 쉬는 것을 멈춘다는 내용 뒤인 ⑤에 오는 것이 적절하다.'] }] }],
       side: [{ h: '글의 구조', t: '<b>주어진 문장</b> 단서 파악<br>1. it = a turtle<br>2. Instead에 주목하여 앞의 내용 추론<br><b>지문</b> 글에서 흐름이 끊기는 부분 파악' }] },
 
     /* p.92 유형 PRACTICE */
@@ -96,22 +94,21 @@ const UNIT = {
         { opts: SPOTS, answer: 1 }],
       side: [{ h: 'Q1', title: '글의 소재로 가장 적절한 것을 고르시오.', t: `① World War II<br>② recording bans<br>③ the popularity of swing music<br>${A('정답 ③')}` }, { words: WORDS.p1 }],
       trans: [
-        { lb: '주어진 문장', en: 'However, / swing music [v:began] [ti:to lose] popularity during World War II.', ko: '하지만 스윙 음악은 제2차 세계대전 동안 인기를 잃기 시작했다.' },
-        { en: 'The time of swing music [v:lasted] from 1935 to 1946.', ko: '스윙 음악의 시대는 1935년부터 1946년까지 이어졌다.' },
-        { en: 'It [v:was] a time ((when young people across the country [v:would gather] [ti:to listen] to large jazz bands)).', ko: '그때는 전국의 젊은이들이 대규모 재즈 밴드의 연주를 들으려고 모이던 시기였다.' },
-        { en: 'Many people [v:would dance] to the music, / and several dance steps [v:were] popular during this period.', ko: '많은 사람들이 그 음악에 맞춰 춤을 추었고, 이 시기에 몇 가지 춤 동작이 유행했다.' },
-        { lb: '②', en: 'However, / swing music [v:began] [ti:to lose] popularity during World War II.', ko: '하지만 스윙 음악은 제2차 세계대전 동안 인기를 잃기 시작했다.' },
-        { en: 'For one, / it [v:was] hard [ti:to keep] a large jazz band going / when many of its members [v:were fighting] a war.', ko: '우선, 단원 중 많은 사람들이 전쟁에 나가 싸우고 있어서 대규모 재즈 밴드를 계속 운영하기 어려웠다.' },
-        { en: 'There [v:were] also several recording bans (([pt:established] after 1942)).', ko: '또한 1942년 이후에 생긴 몇 가지 음반 녹음 금지법도 있었다.' },
-        { en: 'It [v:was] very difficult for bands [ti:to travel] around the country / because of laws against travel during wartime.', ko: '전시에 여행을 막는 법 때문에 밴드가 전국을 돌아다니기가 매우 어려웠다.' },
-        { en: 'Eventually, / the spotlight [v:turned] to bebop, / another type of jazz ((that [v:became] popular through the 1950s and 1960s)).', ko: '결국 관심은 1950년대와 1960년대에 걸쳐 인기를 얻은 또 다른 재즈인 비밥으로 옮겨 갔다.' }] },
+        { lb: '주어진 문장', en: 'However, / swing music [v:began] [ti:to lose] popularity during World War II.', ko: '그러나 스윙 음악은 제2차 세계대전 시기에 인기를 잃어가기 시작했다.' },
+        { en: 'The time of swing music [v:lasted] from 1935 to 1946.', ko: '스윙 음악의 시대는 1935년부터 1946년까지 지속되었다.' },
+        { en: 'It [v:was] a time ((when young people across the country [v:would gather] [ti:to listen] to large jazz bands)).', ko: '그때는 전국의 젊은이들이 함께 모여 대규모 재즈 밴드의 음악을 듣곤 했다.' },
+        { en: 'Many people [v:would dance] to the music, / and several dance steps [v:were] popular during this period.', ko: '많은 사람들이 음악에 맞춰 춤을 췄으며, 몇몇 춤 스텝이 이 시기에 유행했다.' },
+        { lb: '②', en: 'However, / swing music [v:began] [ti:to lose] popularity during World War II.', ko: '그러나 스윙 음악은 제2차 세계대전 시기에 인기를 잃어가기 시작했다.' },
+        { en: 'For one, / it [v:was] hard [ti:to keep] a large jazz band going / when many of its members [v:were fighting] a war.', ko: '한 가지 이유는, 많은 구성원들이 전쟁터에서 싸우고 있는 상황에서 대규모 재즈 밴드 연주를 지속하기가 어려웠다.' },
+        { en: 'There [v:were] also several recording bans (([pt:established] after 1942)).', ko: '또 1942년 이후에 수립된 몇 차례의 녹음 금지법도 있었다.' },
+        { en: 'It [v:was] very difficult for bands [ti:to travel] around the country / because of laws against travel during wartime.', ko: '밴드들은 전시 여행 금지법 때문에 전국을 돌아다니기가 매우 어려웠다.' },
+        { en: 'Eventually, / the spotlight [v:turned] to bebop, / another type of jazz ((that [v:became] popular through the 1950s and 1960s)).', ko: '결국 1950년대와 1960년대에 걸쳐 유행했던 또 다른 재즈 종류인 비밥으로 사람들의 관심이 돌아갔다.' }] },
 
     { type: 'page', sec: ['', '1번 해설'],
       blocks: [{ expl: [{ no: 1, ans: '②', t: [
-        '주어진 문장은 However로 시작해 스윙 음악이 제2차 세계대전 동안 인기를 잃기 시작했다고 한다. 앞에는 스윙 음악이 인기 있었다는 내용이, 뒤에는 인기를 잃은 이유가 와야 한다. 글의 소재는 스윙 음악의 인기(the popularity of swing music)이다(Q1).',
-        '② 앞까지는 젊은이들이 재즈 밴드 연주를 들으러 모이고, 춤 동작이 유행했다는 인기 있던 시절 이야기이다.',
-        '② 뒤의 For one(우선)은 이유를 하나씩 들기 시작할 때 쓰는 말이다. 단원들이 전쟁에 나가 밴드를 유지하기 어려웠고, 녹음 금지법과 여행 제한법도 있었다는 이유가 이어진다.',
-        '인기 있던 내용과 인기를 잃은 이유 사이에서 흐름이 끊기므로 주어진 문장은 ②에 들어간다.'] }] }] },
+          '스윙 음악이 인기를 잃기 시작했다는 주어진 문장이 역접을 나타내는 연결어 However로 시작하므로, 앞에는 스윙 음악이 인기 있었다는 내용이, 그 뒤에는 스윙 음악이 인기를 잃은 것과 관련된 내용이 나와야 한다.',
+          '②의 앞에 스윙 음악의 전성기에 대해 나오고 뒤부터는 전쟁, 녹음 금지 등 스윙 음악이 인기를 잃은 이유가 제시되고 있으므로 주어진 문장은 ②에 오는 것이 적절하다.',
+          '③ 앞 문장과 연결되는 스윙 음악이 인기를 잃어가는 이유 중 하나이다.'] }] }] },
 
     { type: 'page', sec: ['', '유형 PRACTICE'],
       blocks: [
@@ -121,22 +118,22 @@ const UNIT = {
         { opts: SPOTS, answer: 1 }],
       side: [{ h: 'Q2', title: '글의 주제문을 찾아 밑줄 그으시오.', t: A('All animals deserve respect, and we create problems for ourselves when we forget that.') }, { words: WORDS.p2 }],
       trans: [
-        { lb: '주어진 문장', en: 'Bats, on the other hand, [v:eat] insects.', ko: '반면에 박쥐는 곤충을 먹는다.' },
-        { en: 'One [v:can sting]. / One [v:lives] in dark caves / and [v:hangs out] with Dracula.', ko: '하나는 쏠 수 있다. 하나는 어두운 동굴에 살고 드라큘라와 어울려 다닌다.' },
-        { en: 'So why [v:should] we [v:care] / if bats and bees [v:are dying]?', ko: '그렇다면 박쥐와 벌이 죽어 가는 것을 왜 신경 써야 할까?' },
-        { en: 'Actually, / bees [v:pollinate] crops, / so without them, / crops [v:won’t produce] as much / and the food supply [v:will be] smaller.', ko: '사실 벌은 농작물을 수분시키기 때문에, 벌이 없으면 농작물이 그만큼 많이 열리지 않고 식량 공급량이 줄어들 것이다.' },
-        { lb: '②', en: 'Bats, on the other hand, [v:eat] insects.', ko: '반면에 박쥐는 곤충을 먹는다.' },
-        { en: 'They [v:kill] ((what we [v:don’t want])), / and without them, / we [v:may face] a world ((full of mosquitos and other harmful bugs)).', ko: '박쥐는 우리가 원하지 않는 것을 죽이고, 박쥐가 없으면 우리는 모기와 다른 해로운 벌레로 가득한 세상을 마주하게 될지도 모른다.' },
-        { en: 'We [v:are connected] to every other living thing on Earth: / bees [v:help] our crops grow; / bats [v:protect] us and our food from bugs.', ko: '우리는 지구의 다른 모든 생물과 연결되어 있다. 벌은 우리의 농작물이 자라도록 돕고, 박쥐는 벌레로부터 우리와 우리의 식량을 지켜 준다.' },
-        { en: 'Cute animals [v:are not] the only ones ((that [v:are] important)).', ko: '귀여운 동물만 중요한 것은 아니다.' },
-        { en: 'All animals [v:deserve] respect, / and we [v:create] problems for ourselves / when we [v:forget] that.', ko: '모든 동물은 존중받을 가치가 있고, 그것을 잊을 때 우리는 스스로 문제를 만든다.' }] },
+        { lb: '주어진 문장', en: 'Bats, on the other hand, [v:eat] insects.', ko: '한편, 박쥐는 곤충을 잡아먹는다.' },
+        { en: 'One [v:can sting]. / One [v:lives] in dark caves / and [v:hangs out] with Dracula.', ko: '하나는 쏠 수 있다. 또 하나는 어두운 동굴에 살면서 드라큘라(흡혈귀)와 어울려 다닌다.' },
+        { en: 'So why [v:should] we [v:care] / if bats and bees [v:are dying]?', ko: '그런데 왜 박쥐와 벌이 죽어가는 것에 대해 우리가 신경을 써야 하는가?' },
+        { en: 'Actually, / bees [v:pollinate] crops, / so without them, / crops [v:won’t produce] as much / and the food supply [v:will be] smaller.', ko: '사실 벌은 농작물에 수분을 시키며, 그래서 벌이 없으면 농작물이 충분히 많이 생산되지 않게 되어 식량 공급이 줄어들 것이다.' },
+        { lb: '②', en: 'Bats, on the other hand, [v:eat] insects.', ko: '한편, 박쥐는 곤충을 잡아먹는다.' },
+        { en: 'They [v:kill] ((what we [v:don’t want])), / and without them, / we [v:may face] a world ((full of mosquitos and other harmful bugs)).', ko: '그들은 우리가 원하지 않는 것을 죽이며, 박쥐가 없으면 우리는 모기와 다른 해충으로 가득한 세상과 마주해야 할지 모른다.' },
+        { en: 'We [v:are connected] to every other living thing on Earth: / bees [v:help] our crops grow; / bats [v:protect] us and our food from bugs.', ko: '우리는 지구상의 다른 모든 생물과 연관되어 있다. 벌은 농작물의 성장을 도와주고, 박쥐는 우리와 우리의 식량을 벌레로부터 보호해준다.' },
+        { en: 'Cute animals [v:are not] the only ones ((that [v:are] important)).', ko: '귀여운 동물만이 중요한 동물은 아니다.' },
+        { en: 'All animals [v:deserve] respect, / and we [v:create] problems for ourselves / when we [v:forget] that.', ko: '모든 동물이 존중받을 가치가 있으며, 우리가 그 사실을 망각한다면 우리 스스로 문제를 일으키는 것이 된다.' }] },
 
     { type: 'page', sec: ['', '2번 해설'],
       blocks: [{ expl: [{ no: 2, ans: '②', t: [
-        '주어진 문장은 on the other hand(반면에)로 박쥐가 곤충을 먹는다고 한다. 앞에는 박쥐와 비교되는 다른 동물, 즉 벌 이야기가 와야 한다.',
-        '② 앞은 벌이 농작물을 수분시켜서, 벌이 없으면 식량이 줄어든다는 내용이다.',
-        '② 뒤의 They kill what we don’t want(그들은 우리가 원하지 않는 것을 죽인다)에서 They가 가리킬 대상이 앞에 없다. 주어진 문장을 넣으면 They가 곤충을 먹는 박쥐(Bats)를 가리키게 되어 흐름이 자연스럽다.',
-        `글의 주제문은 마지막 문장 ${E('All animals deserve respect, and we create problems for ourselves when we forget that.')}이다(Q2). 벌과 박쥐의 예를 들어 모든 동물이 존중받아야 한다고 말한다.`] }] }] },
+          '주어진 문장에 대조를 나타내는 연결어 on the other hand가 나왔으므로 주어진 문장 앞에는 박쥐가 아닌 다른 동물에 대한 이야기가 나와야 할 것이다.',
+          '또한, 주어진 문장에서 박쥐가 곤충을 잡아먹는다고 이야기했으므로 뒤에는 이와 연관된 내용이 이어져야 한다.',
+          '② 앞에서는 벌이 필요한 이유가, 뒤에서는 박쥐의 중요성이 이어지고 있으므로 주어진 문장은 ②에 오는 것이 자연스럽다.',
+          '⑤ 뒤의 문장은 결론 부분에 해당하므로 전체 문맥과 연결된다.'] }] }] },
 
     /* p.93 */
     { type: 'page', sec: ['', '유형 PRACTICE'],
@@ -147,21 +144,21 @@ const UNIT = {
         { opts: SPOTS, answer: 3 }],
       side: [{ h: 'Q3', title: '주어진 문장의 ‘a new invention’이 가리키는 것을 고르시오.', t: `① a buttonhook<br>② the zipper<br>③ a bicycle gear<br>${A('정답 ②')}` }, { words: WORDS.p3 }],
       trans: [
-        { lb: '주어진 문장', en: 'Then, / the interlocking teeth of the gear [v:sparked] an idea in his mind, / [pt:prompting] him [ti:to create] a new invention.', ko: '그때, 서로 맞물린 톱니바퀴의 톱니가 그의 머릿속에 아이디어를 떠올리게 했고, 그가 새로운 발명품을 만들도록 했다.' },
-        { en: 'Whitcomb Judson, an accomplished inventor in the 1880s, / [v:had] a close friend ((who [v:suffered] from a painful back condition)).', ko: '1880년대의 뛰어난 발명가 Whitcomb Judson에게는 고통스러운 허리 질환을 앓는 친한 친구가 있었다.' },
-        { en: 'Every time his friend [v:bent] down [ti:to fasten] his shoes / [pt:using] a buttonhook, an outdated method from a century ago, / it [v:caused] him great pain.', ko: '친구가 100년 전의 구식 방법인 단추 걸이로 신발을 잠그려고 몸을 숙일 때마다, 그것은 그에게 큰 고통을 주었다.' },
-        { en: 'Judson [v:was determined] [ti:to create] a solution ((that [v:would spare] his friend from this suffering)).', ko: 'Judson은 친구가 이 고통을 겪지 않도록 해결책을 만들기로 결심했다.' },
-        { en: 'While [pt:searching] through his workshop, / he [v:noticed] a bicycle gear ((he [v:had] recently [v:repaired])).', ko: '작업장을 뒤지던 중, 그는 최근에 고친 자전거 톱니바퀴를 발견했다.' },
-        { lb: '④', en: 'Then, / the interlocking teeth of the gear [v:sparked] an idea in his mind, / [pt:prompting] him [ti:to create] a new invention.', ko: '그때, 서로 맞물린 톱니바퀴의 톱니가 그의 머릿속에 아이디어를 떠올리게 했고, 그가 새로운 발명품을 만들도록 했다.' },
-        { en: 'He [v:thought], / “What if I [v:created] a specialized gear system for [ger:fastening] shoes?” / and thus, / the zipper [v:was born].', ko: '그는 “신발을 잠그는 특수한 톱니바퀴 장치를 만들면 어떨까?”라고 생각했고, 그렇게 지퍼가 탄생했다.' },
-        { en: 'Although initially the zipper [v:struggled] [ti:to gain] recognition, / Judson [v:persisted] / by [ger:reflecting] on the idea of a gear system (([pt:designed] for shoe fastening)).', ko: '처음에 지퍼는 인정받는 데 어려움을 겪었지만, Judson은 신발을 잠그기 위해 고안된 톱니바퀴 장치라는 아이디어를 깊이 생각하며 끈질기게 계속했다.' }] },
+        { lb: '주어진 문장', en: 'Then, / the interlocking teeth of the gear [v:sparked] an idea in his mind, / [pt:prompting] him [ti:to create] a new invention.', ko: '그때 톱니바퀴의 맞물리는 톱니가 그의 마음속에 어떤 아이디어를 떠올리게 했고, 그가 새로운 발명품을 만들도록 했다.' },
+        { en: 'Whitcomb Judson, an accomplished inventor in the 1880s, / [v:had] a close friend ((who [v:suffered] from a painful back condition)).', ko: '1880년대의 뛰어난 기량을 갖춘 발명가 휘트컴 저드슨에게는 고통스러운 척추 질환으로 고통받는 절친한 친구가 있었다.' },
+        { en: 'Every time his friend [v:bent] down [ti:to fasten] his shoes / [pt:using] a buttonhook, an outdated method from a century ago, / it [v:caused] him great pain.', ko: '그의 친구가 100년 전의 구식 방식인 단추 걸이를 사용하여 신발 끈을 매려고 몸을 아래로 구부릴 때마다 그는 큰 고통을 겪었다.' },
+        { en: 'Judson [v:was determined] [ti:to create] a solution ((that [v:would spare] his friend from this suffering)).', ko: '저드슨은 친구가 이 고통을 겪지 않아도 되게 해줄 해결책을 만들어 내기로 결심했다.' },
+        { en: 'While [pt:searching] through his workshop, / he [v:noticed] a bicycle gear ((he [v:had] recently [v:repaired])).', ko: '자신의 작업장을 철저히 조사하던 중 그는 최근에 수리했던 자전거 톱니바퀴에 주목했다.' },
+        { lb: '④', en: 'Then, / the interlocking teeth of the gear [v:sparked] an idea in his mind, / [pt:prompting] him [ti:to create] a new invention.', ko: '그때 톱니바퀴의 맞물리는 톱니가 그의 마음속에 어떤 아이디어를 떠올리게 했고, 그가 새로운 발명품을 만들도록 했다.' },
+        { en: 'He [v:thought], / “What if I [v:created] a specialized gear system for [ger:fastening] shoes?” / and thus, / the zipper [v:was born].', ko: '그는 “내가 신발 끈을 매는 특수 톱니바퀴 시스템을 만들면 어떨까?”라고 생각했고, 그리하여 지퍼가 탄생했다.' },
+        { en: 'Although initially the zipper [v:struggled] [ti:to gain] recognition, / Judson [v:persisted] / by [ger:reflecting] on the idea of a gear system (([pt:designed] for shoe fastening)).', ko: '처음에 지퍼는 인정받느라 힘들었지만, 저드슨은 신발 끈 매기용으로 고안된 톱니바퀴 시스템에 대한 아이디어를 깊이 생각하며 끈질기게 계속해 나갔다.' }] },
 
     { type: 'page', sec: ['', '3번 해설'],
       blocks: [{ expl: [{ no: 3, ans: '④', t: [
-        '주어진 문장의 the gear(그 톱니바퀴)는 정관사 the가 붙어 있으므로 앞에 톱니바퀴가 이미 나와 있어야 한다. Then(그때)도 앞 장면에 바로 이어지는 일을 나타낸다.',
-        '④ 앞에서 Judson이 작업장을 뒤지다 최근에 고친 자전거 톱니바퀴(a bicycle gear)를 발견한다. 이 톱니바퀴가 주어진 문장의 the gear이다.',
-        '④ 뒤에서 Judson은 신발을 잠그는 톱니바퀴 장치를 떠올리고 지퍼가 탄생한다. 주어진 문장의 a new invention은 지퍼(the zipper)를 가리킨다(Q3).',
-        '톱니바퀴를 발견한 일과 그것으로 아이디어를 떠올린 일 사이에 주어진 문장이 들어가야 흐름이 자연스러우므로 답은 ④이다.'] }] }] },
+          '주어진 문장은 톱니바퀴를 보고 그가 발명품 아이디어를 떠올리게 됐다는 내용이며, Then(그때)으로 보아 아이디어를 떠올리게 된 배경이 앞에서 전개되어야 함을 알 수 있다.',
+          '④ 앞에서 그가 자전거 톱니바퀴에 주목했다고 했으며 ④ 앞의 a bicycle gear가 주어진 문장의 the gear로 자연스럽게 이어진다.',
+          '④ 뒤에서는 구체화된 아이디어인 지퍼의 탄생을 언급하므로, 주어진 문장은 ④에 위치하는 것이 적절하다.',
+          '①, ②, ③ 톱니바퀴에 대한 내용이 나오기 전이다.'] }] }] },
 
     { type: 'page', sec: ['', '유형 PRACTICE'],
       blocks: [
@@ -171,21 +168,20 @@ const UNIT = {
         { opts: SPOTS, answer: 2 }],
       side: [{ h: 'Q4', title: '글의 주제문을 찾아 밑줄 그으시오.', t: A('However, being in a place filled with many people, such as a concert hall or a sports stadium, does have health risks.') }, { words: WORDS.p4 }],
       trans: [
-        { lb: '주어진 문장', en: 'However, / [ger:being] in a place (([pt:filled] with many people)), such as a concert hall or a sports stadium, / [v:does have] health risks.', ko: '하지만 콘서트홀이나 스포츠 경기장처럼 많은 사람들로 가득 찬 장소에 있는 것은 분명히 건강상의 위험이 있다.' },
-        { en: 'There [v:are] thousands of people (([pt:attending] the concert)).', ko: '콘서트에 수천 명의 사람들이 와 있다.' },
-        { en: 'Do you [v:feel] safe inside the closed concert hall with all those people?', ko: '그 모든 사람들과 함께 닫힌 콘서트홀 안에 있으면 안전하다고 느끼는가?' },
-        { en: 'What if the person ((next to you)) [v:had] an infectious disease?', ko: '옆 사람이 전염병에 걸려 있다면 어떨까?' },
-        { en: 'You probably [v:don’t] even [v:think] about that / while you [v:are] out [pt:enjoying] yourself.', ko: '밖에서 즐겁게 놀고 있을 때 당신은 아마 그런 생각조차 하지 않을 것이다.' },
-        { lb: '③', en: 'However, / [ger:being] in a place (([pt:filled] with many people)), such as a concert hall or a sports stadium, / [v:does have] health risks.', ko: '하지만 콘서트홀이나 스포츠 경기장처럼 많은 사람들로 가득 찬 장소에 있는 것은 분명히 건강상의 위험이 있다.' },
-        { en: '[ger:Ignoring] those risks [v:could cause] you [ti:to become] ill, / so you [v:should be] aware of the danger.', ko: '그런 위험을 무시하면 병에 걸릴 수 있으므로, 그 위험을 알고 있어야 한다.' },
-        { en: 'We [v:are not recommending] / that you [v:stay away] from crowds.', ko: '우리는 당신에게 사람 많은 곳을 피하라고 권하는 것이 아니다.' },
-        { en: 'But just [v:be] sure [ti:to protect] your health and safety / while [ger:enjoying] the excitement of life.', ko: '다만 삶의 즐거움을 누리는 동안 건강과 안전을 꼭 지키라는 것이다.' }] },
+        { lb: '주어진 문장', en: 'However, / [ger:being] in a place (([pt:filled] with many people)), such as a concert hall or a sports stadium, / [v:does have] health risks.', ko: '그러나 콘서트장이나 스포츠 경기장처럼 많은 사람으로 가득 찬 장소에 있을 때 건강상 위험 요인이 있다.' },
+        { en: 'There [v:are] thousands of people (([pt:attending] the concert)).', ko: '콘서트에 수천 명의 인파가 모여 있다.' },
+        { en: 'Do you [v:feel] safe inside the closed concert hall with all those people?', ko: '이 많은 사람과 폐쇄된 콘서트장 안에 있으면서 안전하다고 느끼는가?' },
+        { en: 'What if the person ((next to you)) [v:had] an infectious disease?', ko: '바로 옆자리에 앉은 사람이 전염병을 갖고 있다면 어떻겠는가?' },
+        { en: 'You probably [v:don’t] even [v:think] about that / while you [v:are] out [pt:enjoying] yourself.', ko: '당신은 밖에서 즐겁게 시간을 보내고 있는 동안 그것에 관해 생각조차 하지 않을 것이다.' },
+        { lb: '③', en: 'However, / [ger:being] in a place (([pt:filled] with many people)), such as a concert hall or a sports stadium, / [v:does have] health risks.', ko: '그러나 콘서트장이나 스포츠 경기장처럼 많은 사람으로 가득 찬 장소에 있을 때 건강상 위험 요인이 있다.' },
+        { en: '[ger:Ignoring] those risks [v:could cause] you [ti:to become] ill, / so you [v:should be] aware of the danger.', ko: '그런 위험 요인을 무시하면 병에 걸릴 수 있으므로, 당신은 그 위험성에 대해 알고 있어야 한다.' },
+        { en: 'We [v:are not recommending] / that you [v:stay away] from crowds.', ko: '군중에게서 떨어져 있으라고 권유하는 것은 아니다.' },
+        { en: 'But just [v:be] sure [ti:to protect] your health and safety / while [ger:enjoying] the excitement of life.', ko: '그러나 다만 삶의 즐거움을 즐기면서도 당신의 건강과 안전을 확실히 보호하라는 것이다.' }] },
 
     { type: 'page', sec: ['', '4번 해설'],
       blocks: [{ expl: [{ no: 4, ans: '③', t: [
-        '주어진 문장은 However로 시작해 사람이 많은 장소에는 분명히 건강상의 위험(health risks)이 있다고 한다. 앞에는 그런 위험을 생각하지 않는다는 내용이 와야 한다.',
-        '③ 앞은 즐겁게 놀 때 옆 사람이 전염병에 걸렸을지도 모른다는 생각조차 하지 않는다는 내용이다. 여기에 However로 ‘하지만 위험이 있다’가 이어지면 자연스럽다.',
-        '③ 뒤의 those risks(그런 위험)는 앞에 위험이 나와 있어야 쓸 수 있는데, 주어진 문장이 없으면 가리킬 말이 없다. 주어진 문장의 health risks를 가리키므로 답은 ③이다.',
-        '주어진 문장을 ③에 넣으면, 이 문장이 글의 주제문이 된다(Q4). 사람이 많은 곳에는 분명히 건강상의 위험이 있다는 내용을 앞에서는 질문으로 끌어내고, 뒤에서는 그 위험을 알고 건강을 지키라고 덧붙인다.'] }] }] }
+          '주어진 문장에 역접 연결어 However가 있으므로, 앞에는 ‘많은 사람들이 있는 장소는 위험하지 않다고 생각할 수 있다’는 내용이 나올 가능성이 크다.',
+          '③의 앞에 우리는 사람들이 많은 곳에 있어도 위험성에 대해 생각하지 못한다는 내용이 나오며, 뒤의 ‘those risks’는 주어진 문장에서 말한 ‘health risks’를 가리킴을 알 수 있다.',
+          '따라서 주어진 문장은 ③에 들어가야 글의 흐름이 자연스럽다.'] }] }] }
   ]
 };

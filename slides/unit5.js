@@ -2,23 +2,16 @@
    look 'bookpage' 와 page 슬라이드의 쓰임은 unit6.js 머리 주석 참고
    given 은 주어진 문장 상자 */
 const WORDS = {
-  p40: [['operate', '운영되다, 돌아가다'], ['monsoon', '몬순'], ['crop', '작물'], ['harvest', '수확']],
+  p40: [['operate', '운영되다, 돌아가다'], ['monsoon', '몬순 ((계절에 따라 방향을 바꿔 주기적으로 일정한 방향으로 부는 바람))'], ['crop', '작물'], ['harvest', '수확']],
   p41a: [['various', '다양한'], ['belief', '믿음, 신념; 생각'], ['remove', '벗다; 없애다'], ['unacceptable', '용인되지 않는']],
-  p41b: [['in order to-v', 'v하기 위해서'], ['detect', '감지하다, 알아내다'], ['distant', '멀리 떨어진, 먼'], ['footstep', '발소리; 발자국'], ['tap', '(가볍게) 톡톡 두드리다'],
-         ['opposite', '맞은편의, 건너편의'], ['press', '바짝 대다, 누르다']],
+  p41b: [['in order to-v', 'v하기 위해서'], ['detect', '감지하다, 알아내다'], ['distant', '멀리 떨어진, 먼'], ['footstep', '발소리; 발자국'], ['tap', '(가볍게) 톡톡 두드리다'], ['opposite', '맞은편의, 건너편의; 반대쪽'], ['press', '바짝 대다, 누르다']],
   p42: [['tend to-v', 'v하는 경향이 있다'], ['willingness', '기꺼이 하는 마음'], ['disclose', '(정보를) 공개하다'], ['stranger', '낯선 사람'], ['except', '~을 제외하고']],
   check1: [['individual', '개인'], ['task', '일, 과제'], ['ability', '능력'], ['motivation', '동기, 자극'], ['due to A', 'A 때문에'], ['lack of', '~의 부족'], ['require', '필요로 하다, 요구하다'], ['degree', '수준, 정도']],
   p43a: [['glamorous', '화려한'], ['limit', '제한하다, 한정하다'], ['intake', '섭취(량)'], ['pass by', '지나가다'], ['essential', '필수적인; 본질적인']],
-  p43b: [['graduate', '졸업생; 졸업하다'], ['plantation', '(대규모) 농장'], ['slavery', '노예 (제도)'], ['backbreaking', '매우 힘든'], ['demand', '(힘든) 일; 요구'],
-         ['relieve', '덜어주다'], ['fiber', '섬유'], ['process', '처리하다'], ['labor', '노동']],
-  check2: [['view A as B', 'A를 B로 보다[여기다]'], ['arousing', '자극적인'], ['aspect', '측면'], ['episode', '에피소드, 사건'], ['recall', '기억해 내다'], ['highlight', '가장 흥미로운 부분'],
-           ['fade away', '희미해지다'], ['estimate', '추정하다'], ['<i>cf.</i> overestimate', '과대평가하다']],
-  p45: [['imitate', '흉내 내다, 모방하다'], ['untrained', '훈련되어 있지 않은'], ['aquarium', '수족관'], ['go through', '~을 거치다; 겪다'], ['perfectly', '완벽하게'], ['limit', '국한하다; 제한하다'],
-        ['unlike', '~와는 달리'], ['lie(-lay-lain)', '눕다'], ['position', '자세; 위치'], ['belly', '(신체 부위) 배'], ['surface', '표면'], ['from time to time', '가끔, 이따금'],
-        ['[선택지]', ''], ['fur seal', '물개'], ['tank', '수조']],
-  p46: [['initial', '초기의, 처음의'], ['relationship', '관계'], ['relatively', '비교적으로'], ['conflict', '갈등, 충돌'], ['absence', '없음, 부재'], ['consider', '여기다, 생각하다'],
-        ['standard', '기준, 수준'], ['strive for', '~을 추구하다'], ['crucial', '중요한, 결정적인'], ['long-term', '장기적인'], ['vaccine', '(예방) 백신'], ['minor', '사소한'],
-        ['handle', '다루다, 처리하다'], ['strengthen', '강화하다'], ['flexible', '융통성 있는; 유연한']]
+  p43b: [['graduate', '졸업생; 졸업하다'], ['plantation', '(열대 지방의 대규모) 농장'], ['slavery', '노예 (제도)'], ['<i>cf.</i> slave', '노예'], ['backbreaking', '매우 힘든'], ['demand', '(어렵거나 힘든) 일; 요구'], ['relieve', '덜어주다; 안도하게 하다'], ['fiber', '섬유'], ['process', '처리하다'], ['labor', '노동']],
+  check2: [['view A as B', 'A를 B로 보다[여기다]'], ['arousing', '자극적인'], ['aspect', '측면'], ['episode', '에피소드, 사건'], ['recall', '기억해 내다'], ['highlight', '가장 흥미로운 부분, 하이라이트'], ['fade away', '희미해지다'], ['estimate', '추정하다'], ['<i>cf.</i> overestimate', '과대평가하다']],
+  p45: [['imitate', '흉내 내다, 모방하다'], ['<i>cf.</i> imitator', '모방자'], ['untrained', '훈련되어 있지 않은'], ['aquarium', '수족관'], ['go through', '~을 거치다; 겪다'], ['perfectly', '완벽하게; 완전히'], ['limit', '국한하다; 제한하다'], ['<i>cf.</i> limitation', '한계; 국한'], ['unlike', '~와는 달리; ~와 다른'], ['lie(-lay-lain)', '눕다'], ['position', '자세; 위치'], ['belly', '(신체 부위) 배'], ['surface', '표면'], ['from time to time', '가끔, 이따금'], ['[선택지]', ''], ['fur seal', '물개'], ['tank', '수조 (= fish tank); 통']],
+  p46: [['initial', '초기의, 처음의'], ['relationship', '관계'], ['marriage', '결혼 (생활)'], ['relatively', '상대적[비교적]으로'], ['conflict', '갈등, 충돌'], ['-free', '~이 없는'], ['absence', '없음, 부재'], ['consider', '여기다, 생각하다; 고려하다'], ['standard', '(사람들이 인정하는) 기준, 수준'], ['strive for', '~을 추구하다, ~을 얻으려고 하다'], ['crucial', '중요한, 결정적인'], ['long-term', '장기적인'], ['vaccine', '(예방) 백신'], ['fight against', '~에 맞서 싸우다'], ['be prepared for', '~에 대비하다'], ['minor', '사소한; 작은, 가벼운'], ['handle', '다루다, 처리하다'], ['strengthen', '강화하다'], ['encourage', '고무하다, 격려하다'], ['flexible', '융통성 있는; 유연한']]
 };
 const BLANK = l => `<span class="blank">${l ? '(' + l + ')' : ''}</span>`;
 
@@ -90,9 +83,9 @@ const UNIT = {
         { h: '개념 정리', title: '‘대조’를 알려주는 연결어', t: 'in contrast, on the contrary, on the other hand, however, whereas(반면에), but, yet(하지만) 등' },
         { words: WORDS.check1 }],
       trans: [
-        { en: 'In order [ti:to understand] / why an individual [v:fails] or [v:succeeds] at some task, / we [v:must know] two things: / how much ability he [v:has] for the task / and how strong his motivation [v:is].', ko: '한 개인이 어떤 일에 실패하거나 성공하는 이유를 이해하려면 우리는 두 가지를 알아야 한다. 그가 그 일에 대해 얼마나 많은 능력을 지니고 있는지와 그의 동기가 얼마나 강한지이다.' },
+        { en: 'In order [ti:to understand] / why an individual [v:fails] or [v:succeeds] at some task, / we [v:must know] two things: / how much ability he [v:has] for the task / and how strong his motivation [v:is].', ko: '개인이 왜 어떤 일에서 실패하거나 성공하는지를 이해하려면, 두 가지를 알아야 한다. 그 일을 하기 위한 능력을 얼마나 갖추고 있는가와 동기가 얼마나 강한가이다.' },
         { en: 'Failure [v:may be] due to lack ((of ability or motivation)).', ko: '실패는 능력이나 동기의 부족 때문일 수 있다.' },
-        { en: '________, / success [v:requires] a high degree ((of motivation and ability)).', ko: '반면에, 성공은 높은 수준의 동기와 능력을 필요로 한다.' }] },
+        { en: '________, / success [v:requires] a high degree ((of motivation and ability)).', ko: '반면에, 성공에는 높은 수준의 동기와 능력이 필요하다.' }] },
 
     { type: 'page', sec: ['', "CHECK UP 해설"],
       blocks: [{ expl: [{"ans": "③ On the other hand", "t": ["첫 문장은 개인이 어떤 일에 성공하거나 실패하는 이유를 알려면 능력과 동기, 두 가지를 알아야 한다고 말한다.", "빈칸 앞 <span class=\"en\">Failure may be due to lack of ability or motivation.</span>은 실패가 능력이나 동기의 부족 때문일 수 있다는 내용이다.", "빈칸 뒤 <span class=\"en\">success requires a high degree of motivation and ability</span>는 성공에는 높은 수준의 동기와 능력이 필요하다는 내용이다.", "실패와 성공, 부족과 높은 수준이 서로 반대되므로 대조의 연결어 On the other hand(반면에)가 알맞다.", "① Moreover(게다가)는 앞 내용과 같은 방향의 내용을 덧붙일 때, ② For example(예를 들어)은 앞 내용의 구체적인 예를 들 때 쓴다. 빈칸 뒤는 실패의 예도, 실패에 덧붙이는 말도 아니다."]}] }] },
@@ -134,10 +127,10 @@ const UNIT = {
         { opts: ['As a result', 'For example', 'In contrast'], answer: 0, col: true }],
       side: [{ words: WORDS.check2 }],
       trans: [
-        { en: 'We [v:tend] [ti:to view] the past / as a collection ((of exciting events)).', ko: '우리는 과거를 흥미진진한 사건들의 모음으로 여기는 경향이 있다.' },
-        { en: 'We [v:remember] the arousing aspects ((of an episode)) / and [v:forget] the boring ones.', ko: '우리는 어떤 사건의 자극적인 측면은 기억하고 지루한 측면은 잊는다.' },
-        { en: 'A summer vacation [v:will be recalled] for its highlights, / and the less exciting parts [v:will fade away] with time, / eventually [ti:to be forgotten] forever.', ko: '여름휴가는 가장 흥미로운 부분으로 기억되고, 덜 흥미로운 부분은 시간이 지나며 희미해져 결국 영원히 잊힌다.' },
-        { en: '________, / when we [v:estimate] / how our next summer vacation [v:will make] us feel, / we [v:overestimate] the positive.', ko: '그 결과, 다음 여름휴가가 어떤 기분이 들게 할지 추정할 때 우리는 좋은 점을 과대평가한다.' }] },
+        { en: 'We [v:tend] [ti:to view] the past / as a collection ((of exciting events)).', ko: '우리는 과거를 흥미진진한 사건들의 모음으로 바라보는 경향이 있다.' },
+        { en: 'We [v:remember] the arousing aspects ((of an episode)) / and [v:forget] the boring ones.', ko: '우리는 에피소드의 자극적인 측면을 기억하고 지루한 부분은 잊어버린다.' },
+        { en: 'A summer vacation [v:will be recalled] for its highlights, / and the less exciting parts [v:will fade away] with time, / eventually [ti:to be forgotten] forever.', ko: '여름휴가는 가장 흥미로운 부분으로 기억되고, 덜 흥미로운 부분은 시간이 지나면서 희미해지다가 결국 영원히 잊힐 것이다.' },
+        { en: '________, / when we [v:estimate] / how our next summer vacation [v:will make] us feel, / we [v:overestimate] the positive.', ko: '그 결과, 다음 여름휴가가 어떤 느낌을 들게 할지를 추정할 때, 우리는 긍정적인 면을 과대평가한다.' }] },
 
     { type: 'page', sec: ['', "CHECK UP 해설"],
       blocks: [{ expl: [{"ans": "① As a result", "t": ["빈칸 앞은 우리가 과거를 흥미로운 사건들의 모음으로 여겨서 자극적인 부분은 기억하고 지루한 부분은 잊는다고 말한다. 여름휴가도 가장 흥미로운 부분만 기억에 남고 나머지는 결국 잊힌다.", "빈칸 뒤 <span class=\"en\">we overestimate the positive</span>는 다음 여름휴가가 어떨지 추정할 때 좋은 점을 과대평가한다는 내용이다.", "좋은 기억만 남는 것이 원인이고, 다음 휴가를 지나치게 좋게 예상하는 것이 그 결과이므로 As a result(그 결과)가 알맞다.", "② For example은 앞 내용의 예를 들 때 쓰는데, 빈칸 뒤는 예시가 아니라 앞 내용 때문에 생기는 일이다. ③ In contrast는 앞과 반대되는 내용이 이어질 때 쓴다."]}] }] },
@@ -149,11 +142,11 @@ const UNIT = {
         { pas: [{ en: 'Dolphins love to imitate. ( ① ) Often an untrained dolphin in an aquarium watches another dolphin go through its act and then does the act perfectly without training. ( ② ) But dolphins don’t limit themselves to imitating each other. ( ③ ) Unlike a dolphin, she lay on her side, imitating Tommy’s sleeping position. ( ④ ) As Tommy did, she also lay belly-up on the surface of the water. ( ⑤ ) This put her blowhole underwater, so from time to time she had to turn over to breathe.' }], src: '모의 응용', fn: '*blowhole (고래의) 숨구멍', plain: true }],
       side: [{ words: WORDS.p45 }],
       trans: [
-        { en: 'Dolphins [v:love] [ti:to imitate]. ( ① )', ko: '돌고래는 흉내 내는 것을 좋아한다.' },
-        { en: 'Often an untrained dolphin ((in an aquarium)) [v:watches] another dolphin go through its act / and then [v:does] the act perfectly / without [ger:training]. ( ② )', ko: '종종 수족관에서 훈련받지 않은 돌고래가 다른 돌고래가 묘기를 하는 것을 보고 나서 훈련 없이 그 묘기를 완벽하게 해낸다.' },
-        { en: 'But dolphins [v:don’t limit] themselves / to [ger:imitating] each other. ( ③ )', ko: '하지만 돌고래는 서로를 흉내 내는 데만 그치지 않는다.' },
-        { en: 'Unlike a dolphin, / she [v:lay] on her side, / [pt:imitating] Tommy’s sleeping position. ( ④ )', ko: '돌고래와는 달리, 그녀는 Tommy의 자는 자세를 흉내 내며 옆으로 누웠다.' },
-        { en: 'As Tommy [v:did], / she also [v:lay] belly-up / on the surface ((of the water)). ( ⑤ ) / This [v:put] her blowhole underwater, / so from time to time / she [v:had to turn over] / [ti:to breathe].', ko: 'Tommy가 그랬던 것처럼, 그녀도 물 표면에서 배를 위로 하고 누웠다. 이것 때문에 숨구멍이 물속에 잠겨서, 그녀는 숨을 쉬려고 이따금 몸을 뒤집어야 했다.' }] },
+        { en: 'Dolphins [v:love] [ti:to imitate]. ( ① )', ko: '돌고래는 흉내 내기를 좋아한다.' },
+        { en: 'Often an untrained dolphin ((in an aquarium)) [v:watches] another dolphin go through its act / and then [v:does] the act perfectly / without [ger:training]. ( ② )', ko: '종종 수족관에서 훈련되어 있지 않은 돌고래가 다른 돌고래가 연기하는 것을 지켜 본 다음 훈련 없이 그 연기를 완벽하게 해낸다.' },
+        { en: 'But dolphins [v:don’t limit] themselves / to [ger:imitating] each other. ( ③ )', ko: '하지만 돌고래들은 서로를 흉내 내는 것에 자신들을 국한하지 않는다.' },
+        { en: 'Unlike a dolphin, / she [v:lay] on her side, / [pt:imitating] Tommy’s sleeping position. ( ④ )', ko: '돌고래답지 않게, 애니카는 토미의 잠자는 자세를 흉내 내 옆으로 누웠다.' },
+        { en: 'As Tommy [v:did], / she also [v:lay] belly-up / on the surface ((of the water)). ( ⑤ ) / This [v:put] her blowhole underwater, / so from time to time / she [v:had to turn over] / [ti:to breathe].', ko: '토미가 그랬듯이, 애니카는 또한 수면 위에서 배를 위로 향한 채 누웠다. 이로 인해 숨구멍이 물속에 있게 되었고, 그래서 애니카는 가끔 숨을 쉬기 위해 몸을 뒤집어야 했다.' }] },
 
     { type: 'page', sec: ['', '기출 지문으로 [1-3]'],
       blocks: [
@@ -166,10 +159,10 @@ const UNIT = {
         { opts: ['예시', '열거', '비교'], answer: 0 }] },
 
     { type: 'page', sec: ['', "기출 [1-3] 해설"],
-      blocks: [{ expl: [{"no": 1, "ans": "③", "t": ["주어진 문장 <span class=\"en\">For example, Anika ... started to imitate Tommy, a fur seal in the same tank.</span>는 돌고래 Anika가 같은 수조의 물개 Tommy를 흉내 냈다는 예시이다.", "③ 앞 문장 <span class=\"en\">But dolphins don’t limit themselves to imitating each other.</span>는 돌고래가 서로만 흉내 내는 것은 아니라는 내용이다. 주어진 문장은 돌고래가 다른 동물인 물개를 흉내 낸 예이므로 바로 이 문장 뒤에 와야 한다.", "③ 뒤 문장의 <span class=\"en\">she</span>와 <span class=\"en\">Tommy’s sleeping position</span>은 주어진 문장에서 Anika와 Tommy가 먼저 소개되어야 무엇을 가리키는지 알 수 있다."]}] }] },
+      blocks: [{ expl: [{"no": 1, "ans": "③", "t": ["③ 앞에서는 돌고래들의 일반적인 특성을 이야기하다가 ③ 이후에 갑자기 she와 Tommy가 등장하여 흐름이 매끄럽지 않음을 알 수 있다.", "따라서 Anika와 Tommy가 소개되는 주어진 문장이 그 사이에 들어가야 자연스러우므로 정답은 ③이다."]}] }] },
 
     { type: 'page', sec: ['', "기출 [1-3] 해설"],
-      blocks: [{ expl: [{"no": 2, "ans": "① Dolphins: Excellent Imitators", "t": ["첫 문장 <span class=\"en\">Dolphins love to imitate.</span>가 주제문이고, 수족관 돌고래와 Anika의 사례가 이를 뒷받침한다. 따라서 ‘돌고래: 뛰어난 모방자’가 제목으로 알맞다.", "② 해양 동물을 훈련하는 이유, ③ 돌고래처럼 도전하자, ⑤ 물개와 돌고래의 공통점은 글에 나오지 않는다. ④ 물속 호흡은 마지막 문장의 숨구멍 이야기만 다룬다."]}, {"no": 3, "ans": "① 예시", "t": ["주제문(돌고래는 흉내 내기를 좋아한다) 다음에 구체적인 사례가 이어지고, 두 번째 사례는 For example로 시작한다. 주제문을 사례로 설명하는 예시 구조이다."]}] }] },
+      blocks: [{ expl: [{"no": 2, "ans": "① Dolphins: Excellent Imitators", "t": ["돌고래들이 다른 동물을 잘 흉내 낸다는 내용의 글이다.", "따라서 글의 제목으로 가장 적절한 것은 ①이다."]}, {"no": 3, "ans": "① 예시", "t": ["돌고래가 다른 동물을 흉내 내는 것의 예로 Anika를 들면서 설명하고 있다.", "따라서 정답은 ①이다."]}] }] },
 
     /* p.46 [4-5] */
     { type: 'page', sec: ['', '기출 지문으로'],
@@ -178,11 +171,11 @@ const UNIT = {
         { pas: [{ en: `The initial stages of a relationship ― courtship, marriage, honeymoon ― are usually relatively conflict-free. But then, while the couple is together, there is conflict. To many, conflict within a relationship means that the relationship itself is in trouble; perfect harmony ― the absence of conflict ― is considered the standard we should all strive for. ${BLANK('A')}, conflict is not only impossible to avoid, but actually crucial for the long-term success of the relationship. Think of conflicts as a form of vaccine. Vaccines actually work by putting a little bit of a disease into the body. The body then responds by fighting against the disease. Later, the body is prepared for the real thing. ${BLANK('B')}, minor conflicts in a relationship teach us how to handle serious problems. They strengthen the relationship and encourage flexible thinking.` }], src: '모의 응용', fn: '*courtship (결혼 전의) 교제 기간', plain: true }],
       side: [{ words: WORDS.p46 }],
       trans: [
-        { en: 'The initial stages ((of a relationship)) ― courtship, marriage, honeymoon ― / [v:are] usually relatively conflict-free. / But then, / while the couple [v:is] together, / there [v:is] conflict.', ko: '관계의 초기 단계인 교제, 결혼, 신혼여행은 대개 비교적 갈등이 없다. 하지만 그다음, 커플이 함께 지내는 동안 갈등이 생긴다.' },
-        { en: 'To many, / conflict ((within a relationship)) [v:means] / that the relationship itself [v:is] in trouble; / perfect harmony ― the absence of conflict ― [v:is considered] the standard ((we [v:should] all [v:strive for])).', ko: '많은 사람들에게 관계 속의 갈등은 관계 자체에 문제가 있다는 뜻이고, 완벽한 조화, 즉 갈등이 없는 것이 우리 모두가 추구해야 할 기준으로 여겨진다.' },
-        { lb: '(A)', en: '________, / conflict [v:is] not only impossible [ti:to avoid], / but actually crucial / for the long-term success ((of the relationship)). / [v:Think] of conflicts / as a form of vaccine.', ko: '하지만, 갈등은 피할 수 없을 뿐 아니라 실제로 관계의 장기적인 성공에 매우 중요하다. 갈등을 일종의 백신으로 생각하라.' },
-        { en: 'Vaccines actually [v:work] / by [ger:putting] a little bit of a disease / into the body. / The body then [v:responds] / by [ger:fighting] against the disease. / Later, / the body [v:is prepared] for the real thing.', ko: '백신은 실제로 몸속에 질병을 조금 넣는 방식으로 작용한다. 그러면 몸은 그 질병에 맞서 싸우는 것으로 반응한다. 나중에 몸은 진짜 질병에 대비가 된다.' },
-        { lb: '(B)', en: '________, / minor conflicts ((in a relationship)) [v:teach] us / how [ti:to handle] serious problems. / They [v:strengthen] the relationship / and [v:encourage] flexible thinking.', ko: '마찬가지로, 관계 속의 사소한 갈등은 우리에게 심각한 문제를 다루는 법을 가르쳐 준다. 그것은 관계를 강화하고 유연한 사고를 북돋운다.' }] },
+        { en: 'The initial stages ((of a relationship)) ― courtship, marriage, honeymoon ― / [v:are] usually relatively conflict-free. / But then, / while the couple [v:is] together, / there [v:is] conflict.', ko: '교제 기간, 결혼, 신혼여행과 같은 관계의 초기 단계들은 대개 상대적으로 갈등이 없다. 그러나 그 후에, 커플이 함께하는 동안 갈등은 존재한다.' },
+        { en: 'To many, / conflict ((within a relationship)) [v:means] / that the relationship itself [v:is] in trouble; / perfect harmony ― the absence of conflict ― [v:is considered] the standard ((we [v:should] all [v:strive for])).', ko: '많은 사람들에게 관계 내에서의 갈등은 관계 자체가 곤경에 빠졌다는 것을 의미한다. 갈등이 없는 완벽한 조화가 우리 모두가 추구해야 하는 기준으로 여겨진다.' },
+        { lb: '(A)', en: '________, / conflict [v:is] not only impossible [ti:to avoid], / but actually crucial / for the long-term success ((of the relationship)). / [v:Think] of conflicts / as a form of vaccine.', ko: '하지만, 갈등은 피할 수 없을 뿐만 아니라, 실제로 관계가 장기적으로 성공하는 데도 중요하다. 갈등을 백신의 한 형태로 생각하라.' },
+        { en: 'Vaccines actually [v:work] / by [ger:putting] a little bit of a disease / into the body. / The body then [v:responds] / by [ger:fighting] against the disease. / Later, / the body [v:is prepared] for the real thing.', ko: '백신은 몸에 약간의 질병을 주입함으로써 실제로 작용한다. 그러면 몸은 그 병에 맞서 싸움으로써 반응한다. 그 후에, 몸은 실제 질병에 대비하게 된다.' },
+        { lb: '(B)', en: '________, / minor conflicts ((in a relationship)) [v:teach] us / how [ti:to handle] serious problems. / They [v:strengthen] the relationship / and [v:encourage] flexible thinking.', ko: '마찬가지로, 관계에서 사소한 갈등은 심각한 문제를 다루는 방법을 가르쳐준다. 이것들은 관계를 강화하고 융통성 있는 생각을 하도록 고무한다.' }] },
 
     { type: 'page', sec: ['', '기출 지문으로 [4-5]'],
       blocks: [
@@ -192,6 +185,6 @@ const UNIT = {
         { opts: ['심리적인 안정이 질병에 대한 면역력을 강화시킨다.', '분쟁 조정을 위해 제삼자의 객관적 조언이 필요하다.', '장기적인 관점에서 갈등은 관계 유지에 도움이 된다.', '성공적인 관계를 규정하는 기준은 사람마다 다르다.', '학습 시 단기적 목표와 장기적 목표를 각각 수립해야 한다.'], answer: 2, col: true }] },
 
     { type: 'page', sec: ['', "기출 [4-5] 해설"],
-      blocks: [{ expl: [{"no": 4, "ans": "③ However …… Likewise", "t": ["(A) 앞은 많은 사람들이 갈등을 관계에 문제가 있다는 뜻으로 여기고, 갈등 없는 조화를 기준으로 삼는다는 내용이다. (A) 뒤는 갈등이 피할 수 없을 뿐 아니라 관계의 장기적인 성공에 매우 중요하다는 내용이다. 일반적인 생각을 뒤집으므로 However(하지만)가 알맞다.", "(B) 앞은 백신이 몸에 질병을 조금 넣어 진짜 질병에 대비하게 한다는 내용이다. (B) 뒤는 사소한 갈등이 심각한 문제를 다루는 법을 가르쳐 준다는 내용이다. 백신과 갈등이 같은 원리이므로 비슷한 내용을 이을 때 쓰는 Likewise(마찬가지로)가 알맞다.", "(A)에 For example이나 In addition을 넣으면 앞의 생각을 뒷받침하는 말이 되어 흐름이 맞지 않는다. (B)의 On the contrary, In contrast는 반대 내용을, As a result는 결과를 이을 때 쓴다."]}, {"no": 5, "ans": "③", "t": ["(A) 뒤 문장 <span class=\"en\">conflict is ... actually crucial for the long-term success of the relationship</span>가 주제문이고, 마지막 문장 <span class=\"en\">They strengthen the relationship</span>도 같은 내용을 말한다.", "③ ‘장기적인 관점에서 갈등은 관계 유지에 도움이 된다’가 이 내용을 그대로 옮긴 것이다.", "① 면역력은 백신 비유에서 나온 말일 뿐이고, ② 제삼자의 조언, ④ 사람마다 다른 기준, ⑤ 학습 목표는 글에 나오지 않는다."]}] }] }
+      blocks: [{ expl: [{"no": 4, "ans": "③ However …… Likewise", "t": ["(A) 앞에서는 갈등 없는 완벽한 조화가 우리가 추구해야 하는 기준으로 여겨진다고 했으나, (A) 뒤에서는 갈등은 피할 수 없으며 관계에 중요하다는 상반되는 내용이 나오고 있으므로 역접을 나타내는 However가 적절하다.", "(B) 앞에서는 백신이 우리 몸에 들어가 실제 질병에 대비할 수 있게 작용한다는 내용이 나오고 있고, (B) 뒤에서는 사소한 갈등이 심각한 문제를 다룰 수 있게 해준다고 하며 백신과 갈등을 비교하고 있으므로 비교를 나타내는 Likewise가 적절하다.", "따라서 정답은 ③이다."]}, {"no": 5, "ans": "③", "t": ["주제문을 통해 요지를 쉽게 파악할 수 있다.", "갈등은 피할 수 없으며, 관계의 장기적인 성공에 중요하다고 했으므로 글의 요지로 가장 적절한 것은 ③이다."]}] }] }
   ]
 };

@@ -55,18 +55,19 @@ const UNIT = {
       side: [{ words: WORDS.taste }],
       transKo: true,
       trans: [
-        { ko: '의미 있는 일, 즉 성취감과 권한을 주는 일이 인간에게 얼마나 중요한지는 아무리 강조해도 지나치지 않다. 자신의 직업에서 더 깊은 의미를 찾은 사람들은 하루하루를 훨씬 더 활기차고 만족스럽게 느끼며, 자신의 일을 기쁨과 자부심의 가장 큰 원천 중 하나로 여긴다.' },
-        { ko: '캘리포니아 대학의 심리학 교수 Sonya Lyubomirsky는 사람들이 일에서 더 성취감을 느낄 때 더 질 높은 일을 하고 더 많은 성과를 낼 뿐 아니라 대체로 더 높은 수입을 얻는다는 것을 보여 주는 수많은 직장 연구를 수행했다. 자기 일에 가장 만족하는 사람들은 전반적으로 삶에도 훨씬 더 행복할 가능성이 높다.' },
-        { ko: '연구자 Jessica Pryce-Jones는 자신의 책 「Happiness at Work」를 위해 79개국 3,000명의 노동자를 조사했는데, 자기 일에서 더 큰 만족을 얻는 사람들이 전반적으로 더 행복한 삶을 살 가능성이 150% 더 높다는 것을 발견했다.' }] },
+        { ko: '인간에게 의미 있는 일, 즉 성취감과 권한을 부여하는 일이 얼마나 중요한지를 과장해서 말하는 것은 어려울 것이다. (아무리 과장해서 말해도 부족하다.) 자신의 직업에서 더 깊은 의미를 찾은 사람들은 자신의 일상이 훨씬 더 활기차고 만족스럽다고 생각하고, 자신의 직업을 기쁨과 자부심의 가장 큰 원천 중 하나로 여긴다.' },
+        { ko: '캘리포니아 대학교의 심리학 교수인 소냐 류보미르스키는 사람들이 일에 더 많은 성취감을 느낄 때 더 질 높은 업무와 더 큰 성과를 만들어 낼 뿐만 아니라 일반적으로 더 높은 수입을 거둔다는 것을 보여주는 수많은 업무 현장 연구를 수행했다. 자신의 일에 가장 만족하는 사람은 전반적으로 자신의 삶에서도 더 행복해할 가능성이 훨씬 더 크다.' },
+        { ko: '자신의 저서 〈직장에서의 행복〉을 위해 연구원 제시카 프라이스존스는 79개 국가의 3,000명의 근로자에 대한 연구를 수행했고, 자신의 일에서 더 큰 만족감을 갖는 사람이 전반적으로 더 행복한 삶을 살 가능성이 150퍼센트나 더 크다는 것을 알아냈다.' }] },
 
     { type: 'page', sec: ['', '기출 맛보기 풀이'],
       blocks: [
         { expl: [{ ans: '②', t: [
-          '<b>1</b>　①~⑤ 각각의 밑줄에서 어떤 문법 사항을 묻고 있는지 파악한다. ①에서는 that이 관계대명사 역할로 적절하게 쓰였는지 판단해야 한다. 뒤에 주어가 빠진 불완전한 절(provides ~ empowerment)이 와서 선행사 work를 수식하므로 주격 관계대명사 역할을 하는 that이 알맞다.',
-          '<b>2</b>　②에서는 등위접속사 and가 무엇을 병렬로 연결하고 있는지 파악해야 한다. 문장 구조상 주어 Those의 동사에 해당하는 동사구가 find ~ satisfying과 함께 and로 병렬 연결되어야 하므로 to count는 동사의 형태인 count로 바꿔야 한다.',
-          '<b>3</b>　③에서는 현재분사 형태가 알맞게 쓰였는지 파악한다. showing이 numerous workplace studies를 수식하는데, 둘은 능동 관계이므로 현재분사 showing이 알맞다.',
-          '<b>4</b>　④에서는 동사의 복수형이 적절한지 확인한다. 이 문장의 주어는 복수형인 Those이며, 뒤의 most satisfied with their work는 이를 수식하는 형용사구이므로 복수동사 are가 알맞다.',
-          '<b>5</b>　⑤에서는 분사구문에서 현재분사 형태가 적절한지 확인한다. 분사구문의 의미상 주어인 researcher Jessica Pryce-Jones와 find는 서로 능동 관계이다. 따라서 현재분사 finding이 적절하다.'] }] }],
+          '② 문장 구조상 주어 Those의 동사에 해당하는 동사구가 find ~ satisfying과 함께 and로 병렬 연결되어야 한다.',
+          '따라서 to count가 아닌 동사의 형태인 count로 바꿔야 한다.',
+          '① that 뒤에 주어가 빠진 불완전한 절이 오므로 앞의 명사 work를 선행사로 하는 주격 관계대명사 that이 알맞게 쓰였다.',
+          '③ numerous workplace studies(수많은 업무 현장 연구)와 show(보여주다)는 능동 관계이므로 현재분사 showing이 알맞게 쓰였다.',
+          '④ 주어가 복수형인 Those이고 most satisfied with their work는 이를 수식하는 형용사구이므로 복수동사 are가 알맞게 쓰였다.',
+          '⑤ 분사구문의 의미상 주어인 researcher Jessica Pryce-Jones와 find(알아내다)가 능동 관계이므로 현재분사 finding이 알맞게 쓰였다.'] }] }],
       side: [{ h: '묻는 문법 사항', t: '① 관계대명사 that<br>② 병렬구조<br>③ 현재분사 vs. 과거분사<br>④ 동사의 수일치<br>⑤ 현재분사 vs. 과거분사' }] },
 
     /* p.134 유형 PRACTICE */
@@ -75,20 +76,24 @@ const UNIT = {
         { qno: 1, q: '다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?' },
         { pas: [{ en: 'Day by day, little by little, Thailand’s capital of over 12 million people ① <u>is sinking</u> into the sea. On average, it sinks between 1.5 and 5 centimeters per year. That’s a lot for a city ② <u>{mark:where}</u> was built only 1.5 meters above sea level. Some believe that parts of Bangkok will be underwater by 2030. ③ <u>Saving</u> Bangkok will take time, money, and effort. The government of Thailand must act fast if it wants ④ <u>to avoid</u> this disaster. If the government of Thailand waits for too long, it might find that it only has one option left: leave the capital of the country and ⑤ <u>build</u> a new city somewhere else.' }], plain: true },
         { opts: SPOTS, answer: 1 }],
-      side: [{ h: 'Q1', title: '밑줄 친 부분 중 어법상 틀린 부분을 찾아 바르게 고치시오.', t: A('where → which 또는 that') }, { words: WORDS.p1 }],
+      side: [{ h: 'Q1', title: '밑줄 친 부분 중 어법상 틀린 부분을 찾아 바르게 고치시오.', t: A('where → that 또는 which') }, { words: WORDS.p1 }],
       trans: [
-        { en: 'Day by day, little by little, / Thailand’s capital of over 12 million people [v:is sinking] into the sea.', ko: '날마다 조금씩, 1,200만 명이 넘는 인구가 사는 태국의 수도가 바다로 가라앉고 있다.' },
-        { en: 'On average, / it [v:sinks] between 1.5 and 5 centimeters per year.', ko: '그곳은 평균적으로 1년에 1.5~5센티미터씩 가라앉는다.' },
-        { en: 'That[v:’s] a lot for a city ((which [v:was built] only 1.5 meters above sea level)).', ko: '해발 1.5미터밖에 안 되는 곳에 지어진 도시로서는 많이 가라앉는 것이다.' },
-        { en: 'Some [v:believe] / that parts of Bangkok [v:will be] underwater by 2030.', ko: '어떤 사람들은 2030년이면 방콕의 일부가 물에 잠길 것이라고 생각한다.' },
-        { en: '[ger:Saving] Bangkok [v:will take] time, money, and effort.', ko: '방콕을 구하려면 시간, 돈, 노력이 들 것이다.' },
-        { en: 'The government of Thailand [v:must act] fast / if it [v:wants] [ti:to avoid] this disaster.', ko: '태국 정부가 이 재난을 피하고 싶다면 빨리 행동해야 한다.' },
-        { en: 'If the government of Thailand [v:waits] for too long, / it [v:might find] / that it only [v:has] one option left: / [v:leave] the capital of the country and [v:build] a new city somewhere else.', ko: '태국 정부가 너무 오래 기다리면, 남은 선택지가 하나뿐이라는 것을 알게 될지도 모른다. 바로 나라의 수도를 떠나 다른 어딘가에 새 도시를 짓는 것이다.' }] },
+        { en: 'Day by day, little by little, / Thailand’s capital of over 12 million people [v:is sinking] into the sea.', ko: '1천2백만 명이 넘는 인구가 사는 태국의 수도는 매일 조금씩 바다로 가라앉고 있다.' },
+        { en: 'On average, / it [v:sinks] between 1.5 and 5 centimeters per year.', ko: '매년 평균 1.5cm에서 5cm 정도 가라앉고 있다.' },
+        { en: 'That[v:’s] a lot for a city ((which [v:was built] only 1.5 meters above sea level)).', ko: '이 수치는 해수면에서 고작 1.5m 위에 지어진 도시로서는 큰 수치다.' },
+        { en: 'Some [v:believe] / that parts of Bangkok [v:will be] underwater by 2030.', ko: '어떤 사람은 2030년이 되면 방콕 일부가 물에 잠길 것이라 믿는다.' },
+        { en: '[ger:Saving] Bangkok [v:will take] time, money, and effort.', ko: '방콕을 구하려면 시간과 돈, 노력이 들 것이다.' },
+        { en: 'The government of Thailand [v:must act] fast / if it [v:wants] [ti:to avoid] this disaster.', ko: '이런 재난을 피하고자 한다면 태국 정부는 신속하게 행동을 취해야 한다.' },
+        { en: 'If the government of Thailand [v:waits] for too long, / it [v:might find] / that it only [v:has] one option left: / [v:leave] the capital of the country and [v:build] a new city somewhere else.', ko: '만약 태국 정부가 너무 오래 지체한다면, 남는 선택권은 오직 하나밖에 없을지도 모른다. 바로 태국의 수도를 떠나 다른 곳에 새 도시를 짓는 일이다.' }] },
 
     { type: 'page', sec: ['', '1번 해설'],
       blocks: [{ expl: [{ no: 1, ans: '②', t: [
-        '② 뒤에 주어가 빠진 불완전한 절(was built ~ sea level)이 오므로, 관계부사 where가 아니라 주격 관계대명사 which 또는 that을 써야 한다(Q1). 관계부사 뒤에는 완전한 절이 온다.',
-        '① 주어가 단수(Thailand’s capital)이므로 is sinking이 맞다. ③ 동명사 Saving이 주어로 쓰였다. ④ want는 to부정사를 목적어로 쓴다. ⑤ leave와 build가 and로 병렬 연결되어 있다.'] }] }] },
+        '② 관계부사 where 뒤에는 완전한 구조가 와야 하는데, was built 이하는 주어가 없는 불완전한 형태이다.',
+        '따라서 where를 a city를 선행사로 하는 주격 관계대명사 that 또는 which로 바꿔야 한다.',
+        '① 주어가 단수형인 Thailand’s capital이므로 단수동사 is가 알맞게 쓰였다.',
+        '③ 주어 자리에 동명사 Saving이 알맞게 쓰였다.',
+        '④ want는 to부정사를 목적어로 취하는 동사이므로 to avoid가 알맞게 쓰였다.',
+        '⑤ leave와 함께 and로 연결된 병렬 구조이므로 build가 알맞게 쓰였다.'] }] }] },
 
     { type: 'page', sec: ['', '유형 PRACTICE'],
       blocks: [
@@ -97,19 +102,24 @@ const UNIT = {
         { opts: SPOTS, answer: 2 }],
       side: [{ h: 'Q2', title: '밑줄 친 부분 중 어법상 틀린 부분을 찾아 바르게 고치시오.', t: A('making → make') }, { words: WORDS.p2 }],
       trans: [
-        { en: '[ger:Sharing] household chores [v:is] essential for a strong, caring relationship.', ko: '집안일을 나누는 것은 튼튼하고 서로 배려하는 관계에 꼭 필요하다.' },
-        { en: 'Many couples [v:find] balance / by [ger:ensuring] / that whoever [v:cooks] dinner [v:doesn’t need] [ti:to clean] up, / [pt:leaving] it for the other person.', ko: '많은 부부는 저녁을 요리한 사람은 누구든 치울 필요가 없게 하고 치우는 일은 다른 사람에게 맡기는 식으로 균형을 찾는다.' },
-        { en: 'Some [v:choose] a specific day for cleaning and other tasks, / [pt:creating] a shared routine.', ko: '어떤 사람들은 청소와 다른 일을 하는 날을 정해서 함께하는 일과를 만든다.' },
-        { en: '[ger:Including] children in chores [v:encourages] responsibility and teamwork.', ko: '아이들을 집안일에 참여시키면 책임감과 협동심이 길러진다.' },
-        { en: '((What [v:matters])) [v:is] [ger:keeping] things fair for everyone.', ko: '중요한 것은 모두에게 공평하게 하는 것이다.' },
-        { en: 'When you [v:divide] chores, / [v:make] sure / no one [v:feels] like they[v:’re doing] too much or too little.', ko: '집안일을 나눌 때는 누구도 너무 많이 또는 너무 적게 한다고 느끼지 않도록 하라.' },
-        { en: '[ti:To keep] from [ger:arguing] about which chores [v:need] [ti:to be done], / [v:create] a family chore chart.', ko: '어떤 일을 해야 하는지를 두고 다투지 않으려면, 가족 집안일 표를 만들어라.' },
-        { en: 'This list [v:helps] each family member feel supported / and [v:organizes] household duties.', ko: '이 목록은 가족 한 사람 한 사람이 도움받는다고 느끼게 하고 집안일을 정리해 준다.' }] },
+        { en: '[ger:Sharing] household chores [v:is] essential for a strong, caring relationship.', ko: '집안일을 함께 하는 것은 돈독하고 배려하는 관계에 필수이다.' },
+        { en: 'Many couples [v:find] balance / by [ger:ensuring] / that whoever [v:cooks] dinner [v:doesn’t need] [ti:to clean] up, / [pt:leaving] it for the other person.', ko: '많은 부부들은 저녁 식사를 요리하는 사람이 누구든지 청소는 상대방에게 맡기며 그 일을 할 필요가 없음을 확실히 해서 균형을 찾는다.' },
+        { en: 'Some [v:choose] a specific day for cleaning and other tasks, / [pt:creating] a shared routine.', ko: '어떤 부부들은 청소와 다른 일을 위해 특정한 하루를 선택하여 공유되는 루틴을 만든다.' },
+        { en: '[ger:Including] children in chores [v:encourages] responsibility and teamwork.', ko: '집안일에 어린이를 포함하는 것은 책임감과 팀워크를 장려한다.' },
+        { en: '((What [v:matters])) [v:is] [ger:keeping] things fair for everyone.', ko: '중요한 것은 일이 모두에게 공평한 상태를 유지하는 것이다.' },
+        { en: 'When you [v:divide] chores, / [v:make] sure / no one [v:feels] like they[v:’re doing] too much or too little.', ko: '당신이 집안일을 분담할 때, 어느 누구도 자기가 너무 많은 혹은 너무 적은 일을 하고 있는 것처럼 느끼지 않도록 확실히 하라.' },
+        { en: '[ti:To keep] from [ger:arguing] about which chores [v:need] [ti:to be done], / [v:create] a family chore chart.', ko: '어떤 일을 할 필요가 있는지에 대한 논쟁을 하지 않기 위해, 가족 일 차트를 만들어라.' },
+        { en: 'This list [v:helps] each family member feel supported / and [v:organizes] household duties.', ko: '이 목록은 가족 구성원 각각이 지지를 받는다고 느끼는 데 도움을 주며 가정의 업무를 조직한다.' }] },
 
     { type: 'page', sec: ['', '2번 해설'],
       blocks: [{ expl: [{ no: 2, ans: '③', t: [
-        'When you divide chores는 부사절이고, 그 뒤에 주절이 와야 한다. 주절에 주어가 없으므로 명령문이 되어야 하고, 동사원형 make를 써야 한다(Q2). making을 쓰면 문장에 동사가 없게 된다.',
-        '① 동명사 주어 Sharing household chores는 단수 취급하므로 is가 맞다. ② 앞 문장과 능동 관계인 분사구문 creating이 맞다. ④ ‘~하지 않으려면’이라는 목적을 나타내는 to부정사이다. ⑤ help는 목적격보어로 동사원형을 쓸 수 있다.'] }] }] },
+        '③ When you divide chores는 부사절로, 뒤에는 주어와 동사를 갖춘 문장이 이어져야 한다.',
+        'making sure로 쓰면 동사가 없는 문장이 되므로 making을 동사원형 make로 바꿔 명령문의 형태로 써야 한다.',
+        '① 동명사 주어(Sharing household chores)는 단수 취급하므로 단수동사(is)가 알맞게 쓰였다.',
+        '② 앞에 이미 동사(choose)가 있으므로 준동사 자리이다.',
+        'Some이 의미상 주어이며 create와 능동 관계이므로 현재분사로 시작하는 분사구문(creating ~)이 알맞게 쓰였다.',
+        '④ ‘~하기 위하여’라는 목적의 의미로 부사 역할을 하는 to부정사구(To keep ~ be done)가 알맞게 쓰였다.',
+        '⑤ 〈help+O+C〉의 구조로, help는 목적격보어(C)로 원형부정사 또는 to부정사를 취하므로 feel이 알맞게 쓰였다.'] }] }] },
 
     /* p.135 */
     { type: 'page', sec: ['', '유형 PRACTICE'],
@@ -119,22 +129,28 @@ const UNIT = {
         { opts: SPOTS, answer: 4 }],
       side: [{ h: 'Q3', title: '밑줄 친 부분 중 어법상 틀린 부분을 찾아 바르게 고치시오.', t: A('drinking → to drink') }, { words: WORDS.p3 }],
       trans: [
-        { en: '[v:Do] you [v:feel] like you [v:need] a moment of calm after a long day?', ko: '긴 하루를 보낸 뒤 잠깐의 평온이 필요하다고 느끼는가?' },
-        { en: 'If you [v:do], / a long, hot bath [v:might be] just ((what you [v:need])).', ko: '그렇다면 오래 하는 뜨거운 목욕이 바로 당신에게 필요한 것일지도 모른다.' },
-        { en: 'It [v:can be] one of the fastest ways ((to isolate yourself from the rest of the world)).', ko: '그것은 세상의 나머지로부터 자신을 떼어 놓는 가장 빠른 방법 중 하나일 수 있다.' },
-        { en: '[ger:Preparing] for a bath [v:doesn’t take] long, / and you [v:can make] it your own.', ko: '목욕을 준비하는 데는 시간이 오래 걸리지 않고, 자기만의 방식으로 할 수 있다.' },
-        { en: 'Some people [v:enjoy] [ger:reading] a favorite book, / while others [v:prefer] dim lighting and a few candles.', ko: '어떤 사람들은 좋아하는 책 읽기를 즐기고, 다른 사람들은 어둑한 조명과 초 몇 개를 더 좋아한다.' },
-        { en: '[ger:Adding] soothing music [v:could make] the experience more relaxing.', ko: '마음을 달래 주는 음악을 더하면 더 편안해질 수 있다.' },
-        { en: 'There [v:are] no set rules — / simply [v:do] ((what [v:makes] you feel most comfortable)).', ko: '정해진 규칙은 없다. 그저 가장 편안하게 느끼게 해 주는 것을 하면 된다.' },
-        { en: 'Those ((who [v:make] time for a bath)) often [v:discover] its benefits.', ko: '목욕할 시간을 내는 사람들은 흔히 그 이점을 알게 된다.' },
-        { en: 'This practice [v:helps] boost circulation, [v:loosens] tense muscles, / and [v:allows] you [ti:to] truly [ti:relax].', ko: '이 습관은 혈액 순환을 높이고, 긴장한 근육을 풀어 주며, 정말로 쉴 수 있게 해 준다.' },
-        { en: '[v:Try] one tonight and [v:feel] the difference. / With a clear mind and relaxed body, / life [v:seems] a little easier [ti:to handle].', ko: '오늘 밤 한번 해 보고 차이를 느껴 보라. 맑은 정신과 편안한 몸이면 삶이 조금 더 다루기 쉬워 보인다.' },
-        { en: 'And after your bath, / [v:don’t forget] [ti:to drink] lots of water / [ti:to stay] refreshed.', ko: '그리고 목욕 후에는 상쾌함을 유지하기 위해 물을 많이 마시는 것을 잊지 마라.' }] },
+        { en: '[v:Do] you [v:feel] like you [v:need] a moment of calm after a long day?', ko: '긴 하루를 보내고 한 순간의 평온이 필요한 것처럼 느끼는가?' },
+        { en: 'If you [v:do], / a long, hot bath [v:might be] just ((what you [v:need])).', ko: '그렇다면 뜨거운 목욕을 오래 하는 것이 바로 당신에게 필요한 것일지도 모른다.' },
+        { en: 'It [v:can be] one of the fastest ways ((to isolate yourself from the rest of the world)).', ko: '그것은 당신 자신을 나머지 세상으로부터 분리하는 가장 빠른 방법 중 하나가 될 수 있다.' },
+        { en: '[ger:Preparing] for a bath [v:doesn’t take] long, / and you [v:can make] it your own.', ko: '목욕을 준비하는 것은 오래 걸리지 않으며, 그것을 당신 자신의 것으로 만들 수 있다.' },
+        { en: 'Some people [v:enjoy] [ger:reading] a favorite book, / while others [v:prefer] dim lighting and a few candles.', ko: '어떤 사람들은 가장 좋아하는 책 읽기를 즐기는 반면, 다른 사람들은 어둑한 조명과 몇 개의 촛불을 더 선호한다.' },
+        { en: '[ger:Adding] soothing music [v:could make] the experience more relaxing.', ko: '진정시켜 주는 음악을 더하면 그 경험을 더욱 편안하게 만들어 줄 수 있다.' },
+        { en: 'There [v:are] no set rules — / simply [v:do] ((what [v:makes] you feel most comfortable)).', ko: '정해진 규칙은 없으며 그저 당신이 가장 편안하게 느끼게 해 줄 것을 해라.' },
+        { en: 'Those ((who [v:make] time for a bath)) often [v:discover] its benefits.', ko: '목욕하려고 시간을 내는 사람들은 많은 경우 그것의 혜택을 발견한다.' },
+        { en: 'This practice [v:helps] boost circulation, [v:loosens] tense muscles, / and [v:allows] you [ti:to] truly [ti:relax].', ko: '이 습관은 혈액 순환을 증진시키는 데 도움을 주고, 긴장한 근육을 풀어주며, 당신이 진정으로 긴장을 풀게 해 준다.' },
+        { en: '[v:Try] one tonight and [v:feel] the difference. / With a clear mind and relaxed body, / life [v:seems] a little easier [ti:to handle].', ko: '하룻밤 시도해 보고 차이를 느껴 보라. 맑은 정신과 편안한 몸이 있으면 삶은 약간 더 다루기 쉬워 보인다.' },
+        { en: 'And after your bath, / [v:don’t forget] [ti:to drink] lots of water / [ti:to stay] refreshed.', ko: '그리고 목욕을 마친 후에는 상쾌한 상태를 유지하기 위해 많은 물을 마실 것을 잊지 말라.' }] },
 
     { type: 'page', sec: ['', '3번 해설'],
       blocks: [{ expl: [{ no: 3, ans: '⑤', t: [
-        '‘(앞으로) ~할 것을 잊다’는 forget to-v, ‘(과거에) ~했던 것을 잊다’는 forget v-ing이다. 목욕 후에 물을 마시는 것은 앞으로 할 일이므로 drinking을 to drink로 고쳐야 한다(Q3).',
-        '① 앞 문장의 feel like ~을 대신하는 대동사 do이다. ② enjoy는 동명사를 목적어로 쓴다. ③ 선행사가 없고 뒤에 주어가 빠진 절이 오므로 관계대명사 what이 맞다. ④ its는 a bath를 가리킨다.'] }] }] },
+        '⑤ 문맥상 ‘물을 마실 것을 잊지 말라’는 미래의 의미가 되어야 하므로 drinking을 to drink로 바꿔야 한다.',
+        '〈forget+v-ing〉는 ‘v했던 것을 잊다’라는 뜻으로 과거의 일에 대한 표현이다.',
+        '① do는 앞의 feel like ~ after a long day를 가리키는 대동사이다.',
+        '일반동사 feel에 대한 대동사 do가 알맞게 쓰였다.',
+        '② enjoy는 동명사를 목적어로 취하는 동사이므로 reading이 알맞게 쓰였다.',
+        '③ 명령문 simply do의 목적어 자리이다.',
+        '뒤에 주어가 없는 불완전한 절이 이어지고 앞에 수식할 명사가 없으므로 선행사를 포함하는 관계대명사 what이 알맞게 쓰였다.',
+        '④ 앞에 나온 a bath를 가리키는 소유격으로 사용되어야 하므로 its가 알맞게 쓰였다.'] }] }] },
 
     { type: 'page', sec: ['', '유형 PRACTICE'],
       blocks: [
@@ -143,16 +159,19 @@ const UNIT = {
         { opts: SPOTS, answer: 2 }],
       side: [{ h: 'Q4', title: '밑줄 친 부분 중 어법상 틀린 부분을 찾아 바르게 고치시오.', t: A('which → where') }, { words: WORDS.p4 }],
       trans: [
-        { en: '[ger:Spending] time with a companion animal [v:can be] one of the most calming and rewarding experiences in life.', ko: '반려동물과 시간을 보내는 것은 삶에서 가장 마음이 편해지고 보람 있는 경험 중 하나일 수 있다.' },
-        { en: 'Studies [v:show] / that [ger:living] with a companion animal [v:reduces] stress by [ger:promoting] relaxation / and [v:provides] excellent health benefits.', ko: '연구에 따르면 반려동물과 함께 사는 것은 긴장을 풀어 주어 스트레스를 줄이고 건강에 아주 좋은 이점을 준다.' },
-        { en: '[ger:Taking] a few minutes [ti:to play] with your dog or cat / [v:brightens] your mood, [v:lowers] your blood pressure, [v:helps] you breathe more slowly, / and [v:keeps] you active.', ko: '몇 분 동안 개나 고양이와 노는 것은 기분을 밝게 하고, 혈압을 낮추고, 숨을 더 천천히 쉬게 돕고, 활동적으로 지내게 한다.' },
-        { en: 'If you [v:have] a dog, / [ger:visiting] your local dog park, / where both you and your companion animal [v:can make] new friends, / [v:can be] a delightful outing.', ko: '개를 키운다면, 당신과 반려동물 모두 새 친구를 사귈 수 있는 동네 반려견 공원에 가는 것은 즐거운 나들이가 될 수 있다.' },
-        { en: 'If you [v:don’t have] a companion animal, / [v:consider] [ger:adopting] one from a local shelter.', ko: '반려동물이 없다면, 지역 보호소에서 한 마리를 입양하는 것을 생각해 보라.' },
-        { en: 'They [v:bring] so much joy and comfort / that you [v:may want] [ti:to spend] more time with them each day.', ko: '반려동물은 아주 큰 기쁨과 위안을 주어서 매일 그들과 더 많은 시간을 보내고 싶어질 것이다.' }] },
+        { en: '[ger:Spending] time with a companion animal [v:can be] one of the most calming and rewarding experiences in life.', ko: '반려동물과 함께 시간을 보내는 것은 인생에서 가장 안정되고 보람찬 경험 중 하나가 될 수 있다.' },
+        { en: 'Studies [v:show] / that [ger:living] with a companion animal [v:reduces] stress by [ger:promoting] relaxation / and [v:provides] excellent health benefits.', ko: '연구에 따르면 반려동물과 함께 사는 것은 긴장 완화를 촉진하여 스트레스를 줄이고 우수한 건강상 이점을 제공한다.' },
+        { en: '[ger:Taking] a few minutes [ti:to play] with your dog or cat / [v:brightens] your mood, [v:lowers] your blood pressure, [v:helps] you breathe more slowly, / and [v:keeps] you active.', ko: '당신의 개나 고양이와 노는 데 몇 분을 보내는 것은 당신의 기분을 밝게 하고, 혈압을 낮춰주고, 더 천천히 호흡하는 데 도움을 주며, 활동적인 상태를 유지하게 해 준다.' },
+        { en: 'If you [v:have] a dog, / [ger:visiting] your local dog park, / where both you and your companion animal [v:can make] new friends, / [v:can be] a delightful outing.', ko: '개를 기른다면, 당신 지역의 강아지 공원을 방문하는 것은 즐거운 소풍이 될 수 있는데, 그곳에서 당신과 당신의 반려동물 모두 새 친구를 사귈 수 있다.' },
+        { en: 'If you [v:don’t have] a companion animal, / [v:consider] [ger:adopting] one from a local shelter.', ko: '반려동물이 없다면, 지역 동물 보호소에서 한 마리를 입양하는 것을 고려해 보라.' },
+        { en: 'They [v:bring] so much joy and comfort / that you [v:may want] [ti:to spend] more time with them each day.', ko: '그들은 아주 많은 기쁨과 위안을 가져다주어서 당신은 매일 그들과 함께 더 많은 시간을 보내고 싶을 수도 있다.' }] },
 
     { type: 'page', sec: ['', '4번 해설'],
       blocks: [{ expl: [{ no: 4, ans: '③', t: [
-        '③ 뒤에 주어(both you and your companion animal), 동사(can make), 목적어(new friends)를 모두 갖춘 완전한 절이 온다. 선행사 your local dog park가 장소이므로 관계대명사 which가 아니라 관계부사 where를 써야 한다(Q4).',
-        '① 동명사 living이 that절의 주어로 쓰였다. ② keep의 목적격보어로 형용사 active가 맞다. ④ consider는 동명사를 목적어로 쓴다. ⑤ so ~ that 구문이다.'] }] }] }
+        '③ 뒤에 이어지는 절이 ‘주어(both you and your companion animal)+동사(can make)+목적어(new friends)’로 완전한 구조를 이루고 있고 선행사가 your local dog park라는 장소이므로, 관계대명사 which를 장소를 나타내는 관계부사 where로 바꿔야 한다.',
+        '① that절의 주어 역할을 하는 동명사구가 알맞게 쓰였다.',
+        '② 〈keep+O+C〉 구조이며 목적격보어로 형용사 active가 알맞게 쓰였다.',
+        '④ 동사 consider는 동명사를 목적어로 취하므로 adopting이 알맞게 쓰였다.',
+        '⑤ ‘아주 …해서 ~하다’라는 뜻의 〈so ... that ~〉 구문이 알맞게 쓰였다.'] }] }] }
   ]
 };

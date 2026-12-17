@@ -72,17 +72,16 @@ const UNIT = {
       side: [{ words: WORDS.taste }],
       transKo: true,
       trans: [
-        { ko: '다른 사람들이 주변 환경의 분위기를 바꿔서 우리의 기분에 영향을 주려고 하는 상황이 많다.' },
-        { ko: '(B) 예를 들어, 한 남자가 결혼기념일을 잊어버렸다고 상상해 보자. 그 남자는 낭만적인 배경 음악과 함께 아내를 위해 직접 요리한 촛불 저녁 식사를 준비해서 상황을 수습하려고 한다. (C) 그가 알든 모르든, 촛불 저녁 식사는 사람의 기분에 영향을 주는 멋진 방법이다. 남자의 아내가 방에 들어오면, 그녀는 그가 준비한 훌륭한 저녁 식사의 맛있는 냄새에 놀란다.' },
-        { ko: '(A) 촛불의 은은한 빛은 그녀를 편안한 기분이 들게 한다. 그리고 마지막으로, 낭만적인 음악이 나머지 역할을 해서 아내가 남편의 실수에 대한 사과를 기꺼이 받아들이게 만든다.' }] },
+        { ko: '주변 환경의 분위기를 바꿈으로써 우리의 기분에 영향을 주려고 다른 사람들이 노력하는 많은 상황들이 있다.' },
+        { ko: '(B) 예를 들어, 한 남자가 자신의 결혼기념일을 잊어버렸다고 상상해 보자. 그 남자는 낭만적인 배경 음악과 함께 아내를 위해 직접 요리를 하고 촛불을 밝힌 저녁식사를 준비하여 그 상황을 구해내려고 노력한다. (C) 그가 그것을 알든 모르든, 촛불을 밝힌 저녁 식사는 사람의 기분에 영향을 끼치는 환상적인 방법이다. 그 남자의 아내가 그 방에 들어오면, 그녀는 그가 준비한 멋진 저녁 식사의 맛있는 냄새에 놀라게 된다.' },
+        { ko: '(A) 은은한 촛불 조명은 그녀가 편안한 기분이 들도록 한다. 그리고 끝으로, 낭만적인 음악은 그 실수에 대한 남편의 사과를 아내가 기꺼이 받아들이게 하는 나머지 역할을 하게 된다.' }] },
 
     { type: 'page', sec: ['', '기출 맛보기 풀이'],
       blocks: [
         { expl: [{ ans: '③ (B) - (C) - (A)', t: [
-          '<b>1</b>　주어진 글을 읽고 글의 소재를 파악한다. 분위기를 전환하여 사람들의 기분에 영향을 주는 것에 관한 글이며, 주어진 글 다음에는 구체적인 사례가 나올 것으로 예상된다.',
-          '<b>2</b>　(B)가 For example로 시작하는 것이 보인다. 주어진 글에 대한 사례인지 확인해보니 맞는 것 같다. 결혼기념일을 잊어버린 한 남자가 이를 만회하고자 아내를 위해 저녁을 준비하는 내용이다.',
-          '<b>3</b>　이제 (A)와 (C) 중 어느 글이 먼저인지 판단해야 할 차례이다. (C)에서는 아내가 방에 들어온다는 내용이 나오고, (A)에서는 아내가 남자의 사과를 받아들이는 내용이 나온다. 따라서 (C)가 먼저임을 알 수 있다.',
-          '<b>4</b>　글을 순서대로 나열해보면 (B) - (C) - (A)가 된다. 나열한 순서대로 글을 읽어보니 흐름이 자연스럽다.'] }] }],
+          '주어진 문장은 분위기를 전환하여 사람들의 기분에 영향을 주는 것에 관해 설명하고 있으므로, 결혼기념일을 잊어버린 한 남자가 저녁을 준비하는 구체적인 사례를 제시하는 (B)가 바로 뒤에 오는 것이 자연스럽다.',
+          '그다음으로 아내가 방에 들어오는 상황인 (C)가 나오고, 이후 아내가 사과를 받아들이는 내용인 (A)로 이어지는 것이 적절하다.',
+          '따라서 글의 알맞은 순서는 ③ (B) - (C) - (A)이다.'] }] }],
       side: [{ h: '글의 구조', t: '<b>주어진 글</b> 글의 소재를 파악하고 이어질 내용 예상<br><b>(A)</b> 정관사 the, 대명사 등을 단서로 글의 전후 관계 파악<br><b>(B)</b> 연결어 확인: For example' }] },
 
     /* p.88 유형 PRACTICE */
@@ -96,19 +95,18 @@ const UNIT = {
         { opts: ORDERS, answer: 1 }],
       side: [{ h: 'Q1', title: '이 글의 내용을 다음과 같이 요약할 때, 빈칸에 적절한 단어를 본문에서 찾아 쓰시오.', t: `By using the ( ${A('Internet')} ), a high-school student created a better way to find cancer.` }, { words: WORDS.p1 }],
       trans: [
-        { en: 'Jack Andraka [v:invented] a super-fast and super-cheap way [ti:to find] cancer.', ko: 'Jack Andraka는 암을 찾아내는 아주 빠르고 아주 저렴한 방법을 발명했다.' },
+        { en: 'Jack Andraka [v:invented] a super-fast and super-cheap way [ti:to find] cancer.', ko: '잭 안드라카는 암을 찾는 대단히 빠르고 저렴한 방법을 발명했다.' },
         { en: 'His amazing sensor [v:is] 168 times faster and 26,000 times less expensive / than other testing methods.', ko: '그의 놀라운 감지기는 다른 검사법보다 168배 더 빠르고 26,000배 더 저렴하다.' },
-        { lb: '(A)', en: 'So how [v:did] a high-school student [v:come up with] a device ((that [v:has changed] the way ((we [v:will test] for diseases in the future)))) ?', ko: '그렇다면 고등학생이 어떻게 앞으로 우리가 질병을 검사할 방식을 바꾼 장치를 고안했을까?' },
-        { lb: '', en: 'The answer [v:is] something ((that most of us [v:use] every day)): the Internet.', ko: '그 답은 우리 대부분이 매일 쓰는 것, 바로 인터넷이다.' },
-        { lb: '(B)', en: 'But perhaps even more amazing [v:is] the fact / that Andraka [v:is not] a doctor or a professor at a top university. / Jack Andraka [v:is] only 16 years old.', ko: '하지만 아마 더 놀라운 것은 Andraka가 의사나 일류 대학의 교수가 아니라는 사실이다. Jack Andraka는 겨우 16살이다.' },
-        { lb: '(C)', en: 'By [ger:studying] the Internet’s vast collection of medical websites and online science journals, / Andraka [v:was] able [ti:to devise] a method ((that [v:would cost] only three cents a test, [v:take] just five minutes [ti:to complete], and [v:be] over 90% accurate)).', ko: '인터넷의 방대한 의료 웹사이트와 온라인 과학 학술지를 공부해서, Andraka는 검사 한 번에 3센트밖에 들지 않고, 끝내는 데 5분이면 되며, 90% 이상 정확한 방법을 고안할 수 있었다.' }] },
+        { lb: '(A)', en: 'So how [v:did] a high-school student [v:come up with] a device ((that [v:has changed] the way ((we [v:will test] for diseases in the future)))) ?', ko: '그렇다면 어떻게 고등학생이 앞으로 우리가 질병을 검사할 방법을 바꾸어놓은 장치를 고안한 걸까?' },
+        { lb: '', en: 'The answer [v:is] something ((that most of us [v:use] every day)): the Internet.', ko: '그 답은 우리 대부분이 매일 사용하는 것, 즉 인터넷이다.' },
+        { lb: '(B)', en: 'But perhaps even more amazing [v:is] the fact / that Andraka [v:is not] a doctor or a professor at a top university. / Jack Andraka [v:is] only 16 years old.', ko: '그러나 아마 훨씬 더 놀라운 것은 안드라카가 의사나 일류 대학의 교수가 아니라는 사실이다. 잭 안드라카는 고작 16세이다.' },
+        { lb: '(C)', en: 'By [ger:studying] the Internet’s vast collection of medical websites and online science journals, / Andraka [v:was] able [ti:to devise] a method ((that [v:would cost] only three cents a test, [v:take] just five minutes [ti:to complete], and [v:be] over 90% accurate)).', ko: '인터넷에 있는 방대한 양의 의학 웹사이트와 온라인 과학 학술지를 연구하여 안드라카는 검사 1회당 겨우 3센트의 비용이 들며, 검사를 끝마치는 데 단 5분밖에 걸리지 않고, 90% 이상 정확한 검사법을 고안할 수 있었다.' }] },
 
     { type: 'page', sec: ['', '1번 해설'],
       blocks: [{ expl: [{ no: 1, ans: '② (B) - (A) - (C)', t: [
-        '주어진 글은 Jack Andraka가 암을 찾는 아주 빠르고 저렴한 방법을 발명했다는 내용이다.',
-        '(B)의 But perhaps even more amazing(하지만 아마 더 놀라운 것은)은 앞에 놀라운 내용이 있어야 쓸 수 있다. 주어진 글의 놀라운 감지기 이야기 뒤에 오고, Andraka가 겨우 16살이라고 알려준다.',
-        '(A)의 a high-school student는 (B)에서 말한 16살 Andraka를 가리킨다. 고등학생이 어떻게 장치를 고안했는지 묻고, 답은 인터넷이라고 한다.',
-        '(C)는 By studying the Internet’s ~로 인터넷을 어떻게 썼는지 구체적으로 설명하므로 (A) 뒤에 온다. 요약문의 빈칸에는 Internet이 들어간다(Q1).'] }] }] },
+          '주어진 문장은 암을 찾는 놀라운 감지기(amazing sensor)의 발명에 관해 설명하고 있는데, (B)에서 더 놀라운 사실(more amazing)은 이 감지기를 만든 잭 안드라카가 16세에 불과하다고 말하고 있으므로 주어진 문장 다음으로 (B)가 오는 것이 자연스럽다.',
+          '그다음으로 그가 장치를 고안한 방법에 대해 언급하는 (A)가 나오고, 그 방법을 더 자세히 설명하는 (C)로 이어지는 것이 적절하다.',
+          '따라서 글의 알맞은 순서는 ② (B) - (A) - (C)이다.'] }] }] },
 
     { type: 'page', sec: ['', '유형 PRACTICE'],
       blocks: [
@@ -120,19 +118,19 @@ const UNIT = {
         { opts: ORDERS, answer: 4 }],
       side: [{ h: 'Q2', title: '이 글에 쓰인 전개방식이 아닌 것을 고르시오.', t: `① 예시　② 대조　③ 요약<br>${A('정답 ③')}` }, { words: WORDS.p2 }],
       trans: [
-        { en: 'If you [v:have] difficulty [ger:falling] asleep at night, / one thing ((to remember)) [v:is] what [ti:to avoid] eating.', ko: '밤에 잠드는 데 어려움이 있다면, 기억해야 할 한 가지는 무엇을 먹지 말아야 하는지이다.' },
-        { lb: '(A)', en: 'What [v:is] good, however, / [v:is] [ti:to eat] a small amount of high-protein food several hours before bedtime, / such as a small plate of crackers and peanut butter.', ko: '하지만 좋은 것은 잠자리에 들기 몇 시간 전에 크래커와 땅콩버터 한 접시처럼 고단백 음식을 조금 먹는 것이다.' },
-        { lb: '', en: 'This [v:helps] [ti:to produce] melatonin, / a hormone ((that [v:controls] sleep)).', ko: '이것은 잠을 조절하는 호르몬인 멜라토닌을 만드는 데 도움이 된다.' },
-        { lb: '(B)', en: 'If you [v:have] caffeine in the afternoon, / it [v:may] also [v:cause] insomnia (difficulty falling asleep) / because it [v:takes] a long time [ti:to be digested] completely.', ko: '오후에 카페인을 먹으면, 완전히 소화되는 데 시간이 오래 걸리기 때문에 그것 또한 불면증(잠드는 데 어려움)을 일으킬 수 있다.' },
-        { lb: '(C)', en: 'Certain things [v:can] negatively [v:affect] your digestion / and [v:keep] you awake.', ko: '어떤 것들은 소화에 나쁜 영향을 주고 잠을 못 자게 할 수 있다.' },
-        { lb: '', en: 'Allergies to foods [v:can upset] your stomach, / and [ger:being] too full [v:can cause] pauses in breathing during sleep.', ko: '음식 알레르기는 배탈이 나게 할 수 있고, 너무 배부른 것은 자는 동안 호흡이 멈추게 할 수 있다.' }] },
+        { en: 'If you [v:have] difficulty [ger:falling] asleep at night, / one thing ((to remember)) [v:is] what [ti:to avoid] eating.', ko: '만약 당신이 밤에 잠드는 데 어려움을 겪는다면, 기억해야 할 한 가지는 피해야 할 음식이 무엇인가이다.' },
+        { lb: '(A)', en: 'What [v:is] good, however, / [v:is] [ti:to eat] a small amount of high-protein food several hours before bedtime, / such as a small plate of crackers and peanut butter.', ko: '그러나, 잠들기 몇 시간 전에 작은 접시에 담은 크래커와 땅콩버터처럼 적은 양의 고단백질 음식을 먹는 것은 좋다.' },
+        { lb: '', en: 'This [v:helps] [ti:to produce] melatonin, / a hormone ((that [v:controls] sleep)).', ko: '이것은 수면을 조절하는 호르몬인 멜라토닌을 생성하는 데 도움을 준다.' },
+        { lb: '(B)', en: 'If you [v:have] caffeine in the afternoon, / it [v:may] also [v:cause] insomnia (difficulty falling asleep) / because it [v:takes] a long time [ti:to be digested] completely.', ko: '만약 당신이 오후에 카페인을 섭취한다면, 완전히 소화되는 데 오랜 시간이 걸리기 때문에 불면증(잠드는 데 겪는 어려움)도 유발할 수 있다.' },
+        { lb: '(C)', en: 'Certain things [v:can] negatively [v:affect] your digestion / and [v:keep] you awake.', ko: '어떤 것들은 당신의 소화에 부정적인 영향을 미치고 당신이 잠을 못 자게 할 수도 있다.' },
+        { lb: '', en: 'Allergies to foods [v:can upset] your stomach, / and [ger:being] too full [v:can cause] pauses in breathing during sleep.', ko: '음식에 대한 알레르기는 배탈이 나게 할 수도 있고, 배가 너무 부르면 자는 동안 호흡 정지를 일으킬 수 있다.' }] },
 
     { type: 'page', sec: ['', '2번 해설'],
       blocks: [{ expl: [{ no: 2, ans: '⑤ (C) - (B) - (A)', t: [
-        '주어진 글은 밤에 잠들기 어렵다면 무엇을 먹지 말아야 하는지 기억하라는 내용이다. 뒤에는 피해야 할 음식 이야기가 이어질 것으로 예상된다.',
-        '(C)의 Certain things(어떤 것들)가 소화에 나쁜 영향을 주고 잠을 못 자게 한다며, 음식 알레르기와 너무 배부른 것을 예로 든다. 주어진 글 바로 뒤에 온다.',
-        '(B)는 카페인 ‘또한(also)’ 불면증을 일으킬 수 있다고 하므로, 잠을 방해하는 다른 것들을 말한 (C) 뒤에 온다.',
-        '(A)는 however로 시작해 반대로 잠에 좋은 음식을 말하므로 맨 마지막에 온다. 이 글에는 크래커와 땅콩버터 같은 예시와, 피할 음식과 좋은 음식의 대조는 쓰였지만 요약은 쓰이지 않았다(Q2).'] }] }] },
+          '주어진 문장은 잠드는 데 어려움을 겪는다면 먹지 말아야 할 음식을 기억해야 한다고 하고 있으므로 그런 음식을 왜 피해야 하는지 부정적인 영향에 관해 설명하고 있는 (C)가 이어지는 것이 자연스럽다.',
+          '그다음에는 불면증이라는 또 다른 부정적인 영향을 유발하는 성분인 카페인을 언급하는 (B)가 오는 것이 적절하고, 먹지 말아야 하는 것과는 반대로 잠드는 데 도움이 되는 음식과 그 효과에 대해 언급하는 (A)가 마지막에 오는 것이 적절하다.',
+          '따라서 글의 알맞은 순서는 ⑤ (C) - (B) - (A)이다.',
+          '③ (B)에서 it may also cause insomnia의 also로 보아, 앞에 이미 다른 부정적인 영향이 언급되었을 것으로 추정되므로 주어진 문장 다음에 (B)는 올 수 없다.'] }] }] },
 
     /* p.89 */
     { type: 'page', sec: ['', '유형 PRACTICE'],
@@ -145,20 +143,19 @@ const UNIT = {
         { opts: ORDERS, answer: 1 }],
       side: [{ h: 'Q3', title: '글의 소재로 가장 적절한 것을 고르시오.', t: `① symbols of wealth<br>② the value of emerald<br>③ the history of eyeglasses<br>${A('정답 ③')}` }, { words: WORDS.p3 }],
       trans: [
-        { en: 'It [v:is said] / that the emperor Nero [v:viewed] the gladiatorial games through an emerald.', ko: '네로 황제는 에메랄드를 통해 검투 경기를 보았다고 한다.' },
-        { en: 'If so, / then Nero [v:was] the first ((to use a lens [ti:to correct] vision)).', ko: '만일 그렇다면, 네로는 시력을 교정하기 위해 렌즈를 쓴 최초의 사람이었다.' },
-        { lb: '(A)', en: 'This trend [v:changed] / when Gutenberg [v:invented] the printing press in the middle of the 15th century. / Many more people [v:started] [ti:to use] eyeglasses.', ko: '이 경향은 15세기 중반 구텐베르크가 인쇄기를 발명하면서 바뀌었다. 훨씬 더 많은 사람들이 안경을 쓰기 시작했다.' },
-        { lb: '(B)', en: 'Later, / sometime between the years 1000 and 1250, / people [v:began] [ti:to use] glass / in order [ti:to see] better.', ko: '그 후, 1000년과 1250년 사이의 어느 때에, 사람들은 더 잘 보기 위해 유리를 쓰기 시작했다.' },
-        { lb: '', en: 'For some time afterward / glasses [v:were used] only by the rich / and [v:were] symbols of wealth.', ko: '그 후 한동안 안경은 부자들만 썼고 부의 상징이었다.' },
-        { lb: '(C)', en: 'The use of reading glasses [v:grew] / as reading material [v:became] more widespread.', ko: '읽을거리가 더 널리 퍼지면서 독서용 안경의 사용이 늘었다.' },
-        { lb: '', en: 'People everywhere [v:began] [ger:buying] them, / and they soon [v:became] a part of normal, everyday life.', ko: '모든 곳의 사람들이 안경을 사기 시작했고, 안경은 곧 평범한 일상의 일부가 되었다.' }] },
+        { en: 'It [v:is said] / that the emperor Nero [v:viewed] the gladiatorial games through an emerald.', ko: '네로 황제는 에메랄드를 통해서 검투 경기를 관람했다고 한다.' },
+        { en: 'If so, / then Nero [v:was] the first ((to use a lens [ti:to correct] vision)).', ko: '만일 그렇다면, 네로는 시력을 교정하기 위해 렌즈를 사용한 최초의 인물이었다.' },
+        { lb: '(A)', en: 'This trend [v:changed] / when Gutenberg [v:invented] the printing press in the middle of the 15th century. / Many more people [v:started] [ti:to use] eyeglasses.', ko: '이런 경향은 구텐베르크가 15세기 중반에 인쇄기를 발명했을 때 바뀌었다. 더 많은 사람들이 안경을 사용하기 시작했다.' },
+        { lb: '(B)', en: 'Later, / sometime between the years 1000 and 1250, / people [v:began] [ti:to use] glass / in order [ti:to see] better.', ko: '이후, 1000년과 1250년 사이 언젠가 사람들은 더 잘 보기 위해서 안경을 사용하기 시작했다.' },
+        { lb: '', en: 'For some time afterward / glasses [v:were used] only by the rich / and [v:were] symbols of wealth.', ko: '그 후 한동안 안경은 오직 부자들만이 사용했으며, 부의 상징이었다.' },
+        { lb: '(C)', en: 'The use of reading glasses [v:grew] / as reading material [v:became] more widespread.', ko: '읽을거리가 점점 더 널리 퍼지면서 독서용 안경의 사용이 증가했다.' },
+        { lb: '', en: 'People everywhere [v:began] [ger:buying] them, / and they soon [v:became] a part of normal, everyday life.', ko: '곳곳에서 사람들이 안경을 사기 시작했으며, 안경은 곧 평범한 일상생활의 일부가 되었다.' }] },
 
     { type: 'page', sec: ['', '3번 해설'],
       blocks: [{ expl: [{ no: 3, ans: '② (B) - (A) - (C)', t: [
-        '주어진 글은 네로 황제가 에메랄드를 렌즈처럼 써서 시력을 교정한 최초의 사람일 것이라는 내용이다. 이 글의 소재는 안경의 역사(the history of eyeglasses)이다(Q3).',
-        '(B)는 Later(그 후)로 시작해 1000년~1250년 사이에 사람들이 유리를 쓰기 시작했고, 한동안 부자들만 안경을 썼다고 한다. 네로 이야기 다음 시기이다.',
-        '(A)의 This trend(이 경향)는 (B)의 ‘부자들만 안경을 썼다’는 것을 가리킨다. 구텐베르크의 인쇄기 이후 그 경향이 바뀌어 더 많은 사람이 안경을 썼다.',
-        '(C)는 읽을거리가 널리 퍼지면서 독서용 안경의 사용이 늘었다는 내용으로, 인쇄기 발명(A)의 결과이므로 마지막에 온다.'] }] }] },
+          '주어진 글은 시력 교정을 위해 렌즈를 사용한 최초의 인물인 네로에 관해서 이야기하고 있는데, 그다음에는 시간이 지나 다른 사람들, 특히 부자들이 안경을 사용하기 시작했다는 내용의 (B)가 오는 것이 자연스럽다.',
+          '그리고 15세기 중반 인쇄기가 발명되어 더 많은 사람들이 안경을 사용하기 시작했다고 한 (A)에 이어 읽을거리가 널리 퍼지면서 안경이 일상생활의 일부가 되었다는 (C)가 오는 것이 적절하다.',
+          '따라서 글의 적절한 순서는 ② (B) - (A) - (C)이다.'] }] }] },
 
     { type: 'page', sec: ['', '유형 PRACTICE'],
       blocks: [
@@ -170,20 +167,20 @@ const UNIT = {
         { opts: ORDERS, answer: 3 }],
       side: [{ h: 'Q4', title: '글의 주제문을 찾아 밑줄 그으시오. (2문장)', t: A('However, Edison was not the inventor of many original things. Instead, he improved things so that they could be sold to the public.') }, { words: WORDS.p4 }],
       trans: [
-        { en: 'The light bulb [v:is] one of the most important inventions of the last 200 years.', ko: '백열전구는 지난 200년 동안의 가장 중요한 발명품 중 하나이다.' },
-        { en: 'Many people [v:believe] / that it [v:was invented] by Thomas Edison.', ko: '많은 사람들은 그것을 토머스 에디슨이 발명했다고 믿는다.' },
-        { lb: '(A)', en: 'For example, / he [v:did not invent] the electric light bulb, / which [v:had been invented] seven decades earlier.', ko: '예를 들어, 그는 전구를 발명하지 않았는데, 전구는 그보다 70년 전에 이미 발명되었다.' },
-        { lb: '', en: 'He just [v:developed] a long-lasting electric light bulb / and [v:started] the first company ((that [v:made] and [v:sold] them)).', ko: '그는 오래가는 전구를 개발했고, 그것을 만들어 파는 최초의 회사를 세웠을 뿐이다.' },
-        { lb: '(B)', en: 'The only major invention ((that Edison [v:did invent])) [v:was] the record player.', ko: '에디슨이 실제로 발명한 유일한 주요 발명품은 전축이었다.' },
+        { en: 'The light bulb [v:is] one of the most important inventions of the last 200 years.', ko: '백열전구는 지난 200년 동안 가장 중요한 발명품 중의 하나이다.' },
+        { en: 'Many people [v:believe] / that it [v:was invented] by Thomas Edison.', ko: '많은 사람이 백열전구가 토머스 에디슨에 의해 발명되었다고 믿는다.' },
+        { lb: '(A)', en: 'For example, / he [v:did not invent] the electric light bulb, / which [v:had been invented] seven decades earlier.', ko: '예를 들어, 그는 백열전구를 발명하지 않았는데, 그것은 70년 더 일찍 발명되었다.' },
+        { lb: '', en: 'He just [v:developed] a long-lasting electric light bulb / and [v:started] the first company ((that [v:made] and [v:sold] them)).', ko: '그는 단지 오래 지속되는 전구를 개발했으며 그것을 만들고 파는 최초의 회사를 시작했다.' },
+        { lb: '(B)', en: 'The only major invention ((that Edison [v:did invent])) [v:was] the record player.', ko: '에디슨이 정말로 발명한 유일한 주요 발명품은 전축이었다.' },
         { lb: '', en: 'It [v:was] the first device ever ((that [v:could reproduce] recorded sounds)).', ko: '그것은 녹음된 소리를 재생할 수 있는 최초의 장치였다.' },
-        { lb: '(C)', en: 'However, / Edison [v:was not] the inventor of many original things.', ko: '하지만 에디슨은 본래의 것을 많이 발명한 사람이 아니었다.' },
-        { lb: '', en: 'Instead, / he [v:improved] things / so that they [v:could be sold] to the public.', ko: '대신, 그는 물건을 대중에게 팔 수 있도록 개선했다.' }] },
+        { lb: '(C)', en: 'However, / Edison [v:was not] the inventor of many original things.', ko: '하지만 에디슨은 많은 원본(원품)의 발명가가 아니었다.' },
+        { lb: '', en: 'Instead, / he [v:improved] things / so that they [v:could be sold] to the public.', ko: '대신, 그는 대중에게 판매될 수 있도록 그것들을 개선했다.' }] },
 
     { type: 'page', sec: ['', '4번 해설'],
       blocks: [{ expl: [{ no: 4, ans: '④ (C) - (A) - (B)', t: [
-        '주어진 글은 많은 사람들이 백열전구를 에디슨이 발명했다고 믿는다는 내용이다.',
-        `(C)는 However로 그 믿음을 뒤집는다. ${E('However, Edison was not the inventor of many original things. Instead, he improved things so that they could be sold to the public.')}가 이 글의 주제문이다(Q4).`,
-        '(A)는 For example로 시작해 에디슨이 전구를 발명하지 않고 개선만 했다는 예를 든다. (C)의 주장에 대한 예시이므로 (C) 뒤에 온다.',
-        '(B)는 에디슨이 실제로 발명한 유일한 주요 발명품이 전축이었다고 덧붙이며 마무리한다.'] }] }] }
+          '주어진 글은 많은 사람이 에디슨이 백열전구를 발명했을 것이라 믿는다는 내용이다.',
+          '역접을 나타내는 However로 시작하는 (C)가 뒤에 이어져 에디슨은 많은 것을 발명했기 보다는 발명품을 개선했다는 내용이 나오는 것이 자연스럽다.',
+          '(C) 뒤에는 이에 대한 구체적인 예시로 에디슨이 오래 지속되는 전구를 개발해 그것을 생산, 판매하는 회사를 시작했다는 내용의 (A)가 와야 적절하다.',
+          '그리고 그의 유일한 주요 발명품은 전축이었다는 (B)가 오는 것이 자연스러우므로, 글의 알맞은 순서는 ④ (C) - (A) - (B)이다.'] }] }] }
   ]
 };

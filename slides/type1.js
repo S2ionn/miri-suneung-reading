@@ -9,8 +9,7 @@ const WORDS = {
   p2: [['advice', '조언, 충고'], ['frustrating', '좌절감을 주는'], ['saying', '속담'], ['illustrate', '분명히 보여주다'], ['remind', '상기시키다, 생각나게 하다'], ['guidance', '지도, 안내'], ['along the way', '그 과정에서']],
   p3: [['energetic', '활기찬, 활동적인'], ['relieve', '해소시키다, 풀다'], ['positive', '긍정적인'], ['outlook', '관점; 전망'], ['membership', '회원'], ['immediate', '즉각적인; 당면한'],
        ['give up', '포기하다, 단념하다'], ['proper', '적절한'], ['diet', '식사, 음식'], ['benefit', '이점, 혜택']],
-  p4: [['renowned', '명성 있는, 유명한'], ['circulate', '유포하다, 순환시키다'], ['overwhelmed', '압도된'], ['attractive', '매력적인 (= appealing)'], ['given', '~을 고려하면'], ['tempting', '유혹적인, 솔깃한'],
-       ['dietary', '식단의'], ['bear in mind', '~을 명심하다'], ['browse', '둘러보다, 훑어보다'], ['influence', '영향을 주다']]
+  p4: [['renowned', '명성 있는, 유명한'], ['circulate', '유포하다, 순환시키다'], ['overwhelmed', '압도된'], ['attractive', '매력적인 (= appealing)'], ['given', '~을 고려하면'], ['tempting', '유혹적인, 솔깃한'], ['dietary', '식단의'], ['bear in mind', '~을 명심하다'], ['browse', '둘러보다, 훑어보다'], ['crucial', '중대한'], ['influence', '영향을 주다']]
 };
 const E = s => `<span class="en">${s}</span>`;
 const A = s => `<span class="ans">${s}</span>`;
@@ -58,20 +57,22 @@ const UNIT = {
         { opts: ['상대방의 의견을 존중하는 자세가 필요하다.', '대부분의 걱정거리는 시간이 지나면 해결된다.', '사람들과 함께 있어도 외로움을 느낄 수 있다.', '해결할 수 없는 문제는 빨리 단념하는 것이 좋다.', '다른 사람들과 문제를 공유하면 해결에 도움이 된다.'], answer: 4, col: true }],
       side: [{ words: WORDS.taste }],
       trans: [
-        { en: 'Problems [v:can appear] [ti:to be] impossible.', ko: '문제는 불가능해 보일 수 있다.' },
-        { en: 'We [v:are] social animals ((who [v:need] [ti:to discuss] our problems with others)).', ko: '우리는 다른 사람들과 문제를 의논할 필요가 있는 사회적 동물이다.' },
-        { en: 'When we [v:are] alone, / problems [v:become] more serious. / By [ger:sharing], / we [v:can get] opinions and [v:find] solutions.', ko: '우리가 혼자 있을 때 문제는 더 심각해진다. 공유함으로써 우리는 의견을 얻고 해결책을 찾을 수 있다.' },
-        { en: 'An experiment [v:was conducted] / with a group of women ((who [v:had] low satisfaction in life)).', ko: '삶의 만족도가 낮은 한 무리의 여성들을 대상으로 실험이 진행되었다.' },
-        { en: 'Some ((of the women)) [v:were introduced] to others ((who [v:were] in similar situations)), / and some ((of the women)) [v:were left] on their own.', ko: '여성들 중 일부는 비슷한 상황에 있는 다른 사람들에게 소개되었고, 일부는 혼자 남겨졌다.' },
-        { en: 'Those ((who [v:were] with others)) [v:reduced] their worries by 55 percent over time, / but those ((who [v:were left] on their own)) [v:felt] no better.', ko: '다른 사람들과 함께한 사람들은 시간이 지나면서 걱정이 55퍼센트 줄었지만, 혼자 남겨진 사람들은 전혀 나아지지 않았다.' }] },
+        { en: 'Problems [v:can appear] [ti:to be] impossible.', ko: '문제들은 (해결이) 불가능한 것처럼 보일 수 있다.' },
+        { en: 'We [v:are] social animals ((who [v:need] [ti:to discuss] our problems with others)).', ko: '우리는 우리의 문제들을 다른 사람들과 의논해야 하는 사회적 동물들이다.' },
+        { en: 'When we [v:are] alone, / problems [v:become] more serious. / By [ger:sharing], / we [v:can get] opinions and [v:find] solutions.', ko: '우리가 혼자일 때, 문제들은 더 심각해진다. 함께 나눔으로써, 우리는 의견을 얻을 수 있고 해결책들을 찾을 수 있다.' },
+        { en: 'An experiment [v:was conducted] / with a group of women ((who [v:had] low satisfaction in life)).', ko: '삶에 대한 만족도가 낮은 한 그룹의 여성들과 함께 한 실험이 행해졌다.' },
+        { en: 'Some ((of the women)) [v:were introduced] to others ((who [v:were] in similar situations)), / and some ((of the women)) [v:were left] on their own.', ko: '그 여자들 중의 몇 명은 비슷한 상황에 있는 다른 사람들에게 소개되었고, 그 여자들 중 몇 명은 혼자 남겨졌다.' },
+        { en: 'Those ((who [v:were] with others)) [v:reduced] their worries by 55 percent over time, / but those ((who [v:were left] on their own)) [v:felt] no better.', ko: '다른 사람들과 함께 있었던 사람들은 시간이 지나면서 걱정들을 55%만큼 줄였지만, 혼자 남겨진 사람들은 더 나아진 것을 느끼지 못했다.' }] },
 
     { type: 'page', sec: ['', '기출 맛보기 풀이'],
       blocks: [
         { expl: [{ ans: '⑤', t: [
-          '<b>1</b>　지문의 처음 두 문장을 통해, 이 지문이 ‘문제 해결(problem solving)’에 관한 내용임을 알 수 있다. 또한, 사람이 사회적 동물(social animal)이라는 말도 나왔으니 ‘사람들과 문제를 공유하는 것’에 관한 내용이 나오지 않을까?',
-          '<b>2</b>　우리의 예상이 맞았다! <u>우리가 혼자 있을 때는 문제가 더 심각해 보이지만, 다른 사람들과 문제를 공유하면 해결책을 찾을 수 있다</u>는 주제문이 나오고 있다. 이젠 이 주제를 뒷받침하는 구체적인 예가 나올 차례이다!',
-          '<b>3</b>　한 가지 실험이 그 예로 제시되고 있다. 다른 사람들과 함께한 집단에서는 걱정이 55퍼센트 낮아진 반면 혼자 남겨진 집단은 아무런 변화가 없었다.',
-          '<b>4</b>　주제문과 뒤이어 나온 예를 통해 우리는 이 문제의 요지가 ‘다른 사람들과 문제를 공유하면 해결에 도움이 된다.’임을 알 수 있다.'] }] }],
+          '주제문(When we are alone, ~ find solutions.)에 글쓴이의 요지가 잘 드러난다.',
+          '뒤이어 나오는 예시에서도 다른 사람과 문제를 공유하면 문제 해결에 도움이 된다는 것을 알 수 있다.',
+          '따라서 글의 요지로 가장 적절한 것은 ⑤이다.',
+          '① 상식적으로 바람직해 보이는 내용이지만 이것에 관한 언급은 없었으므로 오답이다.',
+          '지문의 핵심 내용을 잘 담고 있는지 확인해야 한다.',
+          '② 지문에 나온 Those who were with others reduced their worries by 55 percent over time ~을 잘못 이해했을 경우 선택할 수 있는 오답 선지이다.'] }] }],
       side: [{ h: '글의 구조', t: '<b>글의 소재</b> problem solving<br><b>주제문</b> 문제를 공유함으로써 해결책을 찾을 수 있다.<br><b>나머지</b> 주제를 뒷받침하는 구체적인 예' }] },
 
     /* p.66 유형 PRACTICE */
@@ -82,20 +83,19 @@ const UNIT = {
         { opts: ['줄 서는 시간을 잘 활용해야 한다.', '중요도에 따라 일을 처리해야 한다.', '줄을 서면 기다리는 시간이 단축된다.', '공공질서 확립을 위해 줄을 서야 한다.', '한가한 시간에는 책을 많이 읽어야 한다.'], answer: 0, col: true }],
       side: [{ h: 'Q1', title: '글의 주제문을 찾아 밑줄 그으시오. (2문장)', t: A('But if we make good use of the time, ~<br>So it’s a good idea to ~') }, { words: WORDS.p1 }],
       trans: [
-        { en: 'Do you [v:think] / you [v:could stand] in line for two to four years? / Sooner or later, / you probably [v:will]!', ko: '2년에서 4년 동안 줄을 설 수 있다고 생각하는가? 조만간 아마 그렇게 될 것이다!' },
-        { en: 'We [v:line up] / when we [v:ride] the subway, [v:buy] tickets to a movie, [v:wait] at the supermarket checkout, / and [v:get] money from the bank.', ko: '우리는 지하철을 탈 때, 영화표를 살 때, 슈퍼마켓 계산대에서 기다릴 때, 은행에서 돈을 찾을 때 줄을 선다.' },
-        { en: 'According to one survey, / the average person ((in Europe)) [v:stands] in line for 68 minutes every day.', ko: '한 조사에 따르면, 유럽의 보통 사람은 매일 68분 동안 줄을 선다.' },
-        { en: 'Over a lifetime, / that[v:’s] about four years, / and a lot of time [pt:wasted].', ko: '평생으로 치면 약 4년이고, 많은 시간이 낭비되는 것이다.' },
-        { en: 'But if we [v:make] good use of the time, / we [v:can learn] a lot of things.', ko: '하지만 그 시간을 잘 활용한다면, 우리는 많은 것을 배울 수 있다.' },
-        { en: 'So it[v:’s] a good idea / [ti:to] always [ti:carry] a book or something [ti:to study].', ko: '그러니 항상 책이나 공부할 것을 가지고 다니는 것은 좋은 생각이다.' }] },
+        { en: 'Do you [v:think] / you [v:could stand] in line for two to four years? / Sooner or later, / you probably [v:will]!', ko: '2년에서 4년간 줄을 서는 게 가능하다고 생각하는가? 조만간 당신은 아마 그렇게 될 것이다!' },
+        { en: 'We [v:line up] / when we [v:ride] the subway, [v:buy] tickets to a movie, [v:wait] at the supermarket checkout, / and [v:get] money from the bank.', ko: '우리는 지하철을 타고, 영화표를 사고, 가게 계산대에서 기다리고, 은행에서 돈을 뽑을 때 줄을 선다.' },
+        { en: 'According to one survey, / the average person ((in Europe)) [v:stands] in line for 68 minutes every day.', ko: '한 조사에 따르면 유럽에서는 보통 한 사람이 매일 68분 동안 줄을 선다고 한다.' },
+        { en: 'Over a lifetime, / that[v:’s] about four years, / and a lot of time [pt:wasted].', ko: '평생으로 치면, 그것은 약 4년이고 정말 많은 시간이 낭비되는 것이다.' },
+        { en: 'But if we [v:make] good use of the time, / we [v:can learn] a lot of things.', ko: '그러나 우리가 만약 그 시간을 잘 활용한다면, 많은 것을 배울 수 있을 것이다.' },
+        { en: 'So it[v:’s] a good idea / [ti:to] always [ti:carry] a book or something [ti:to study].', ko: '그러니 책이나 뭔가 공부할 것을 항상 가지고 다니는 것이 좋다.' }] },
 
     { type: 'page', sec: ['', '1번 해설'],
       blocks: [{ expl: [{ no: 1, ans: '① 줄 서는 시간을 잘 활용해야 한다.', t: [
-        '앞부분은 우리가 지하철, 영화표, 계산대, 은행에서 줄을 서며, 유럽 사람은 평균 하루 68분, 평생 약 4년을 줄 서는 데 쓴다는 내용이다. 많은 시간이 낭비된다는 문제 제기이다.',
-        `${E('But if we make good use of the time, we can learn a lot of things.')}는 But으로 앞 내용을 반박하며 그 시간을 잘 활용하면 많은 것을 배울 수 있다고 말한다.`,
-        `${E('So it’s a good idea to always carry a book or something to study.')}는 So로 결론을 내리며 책이나 공부할 것을 가지고 다니라고 권한다. 이 두 문장이 주제문이다(Q1).`,
-        '따라서 요지는 ‘줄 서는 시간을 잘 활용해야 한다’이다.',
-        '⑤ 책은 줄 서는 시간을 활용하는 방법의 예일 뿐이고, 글의 중심은 한가한 시간이 아니라 줄 서는 시간이다. ② 일의 중요도, ③ 기다리는 시간 단축, ④ 공공질서는 글에 나오지 않는다.'] }] }] },
+        '글의 대부분은 줄을 서는 시간이 많다는 내용이지만, 마지막 두 문장에서 글쓴이의 주장이 드러난다.',
+        '책이나 공부할 것을 가지고 다니며 줄 서는 시간을 활용하라는 내용이므로 이 글의 요지로 가장 적절한 것은 ①이다.',
+        '④ 글의 소재 ‘standing in line’에서 상식적으로 연상할 수 있는 내용이다.',
+        '⑤ 책을 가지고 다니라는 마지막 문장에서 연상할 수 있는 오답이다.'] }] }] },
 
     { type: 'page', sec: ['', '유형 PRACTICE'],
       blocks: [
@@ -104,19 +104,18 @@ const UNIT = {
         { opts: ['상대방에게 공감하는 태도를 보여주고 조언을 해야 한다.', '조언할 때 상대방이 무력감을 느끼지 않도록 배려해야 한다.', '같은 내용이라도 상대방에 맞게 다른 방법으로 조언해야 한다.', '조언을 할 때는 상대방이 도움을 요청할 때까지 기다려야 한다.', '상대방이 받아들이지 않을 가능성을 생각하며 조언을 해야 한다.'], answer: 3, col: true }],
       side: [{ h: 'Q2', title: '글의 소재로 가장 적절한 것을 고르시오.', t: `① giving advice<br>② unique journey<br>③ direction in life<br>${A('정답 ①')}` }, { words: WORDS.p2 }],
       trans: [
-        { en: 'When [pt:giving] advice, / it[v:’s] frustrating / when people [v:don’t listen].', ko: '조언을 할 때 사람들이 듣지 않으면 좌절감이 든다.' },
-        { en: 'But it[v:’s] important [ti:to remember] / that everyone [v:has] their own unique journey / and what [v:works] for one person [v:may not work] for another.', ko: '하지만 모든 사람은 각자 고유한 여정이 있고, 한 사람에게 효과가 있는 것이 다른 사람에게는 효과가 없을 수도 있다는 것을 기억하는 것이 중요하다.' },
-        { en: 'Even if you [v:know] what [ti:to say], / if someone [v:isn’t] ready [ti:to hear] it, / they [v:won’t listen].', ko: '무슨 말을 해야 할지 안다고 해도, 상대가 그것을 들을 준비가 되어 있지 않으면 듣지 않을 것이다.' },
-        { en: 'There[v:’s] an old saying ((that [v:illustrates] this)): / “You [v:can lead] a horse to water, / but you [v:can’t make] it drink.”', ko: '이것을 분명히 보여주는 옛 속담이 있다. “말을 물가로 데려갈 수는 있어도 억지로 물을 마시게 할 수는 없다.”' },
-        { en: 'It [v:reminds] us / that we [v:can’t force] someone [ti:to do] something ((they[v:’re] not ready for)).', ko: '그것은 우리가 누군가에게 준비되지 않은 일을 억지로 하게 할 수 없다는 것을 상기시킨다.' },
-        { en: 'Instead of [ger:pushing] our ideas on others, / we [v:need] [ti:to wait] / until they[v:’re] ready [ti:to ask] for help. / Then, / we [v:can listen], [v:offer] guidance, / and [v:encourage] them along the way.', ko: '우리의 생각을 다른 사람에게 강요하는 대신, 그들이 도움을 청할 준비가 될 때까지 기다려야 한다. 그러면 우리는 그들의 말을 듣고, 지도를 해 주고, 그 과정에서 그들을 격려할 수 있다.' }] },
+        { en: 'When [pt:giving] advice, / it[v:’s] frustrating / when people [v:don’t listen].', ko: '조언을 할 때, 사람들이 듣지 않으면 좌절스럽다.' },
+        { en: 'But it[v:’s] important [ti:to remember] / that everyone [v:has] their own unique journey / and what [v:works] for one person [v:may not work] for another.', ko: '그러나 모든 사람들이 자기만의 독특한 여정을 갖고 있고 한 사람에게 효과 있는 것이 다른 사람에게는 효과가 없을 수도 있다는 점을 명심하는 것이 중요하다.' },
+        { en: 'Even if you [v:know] what [ti:to say], / if someone [v:isn’t] ready [ti:to hear] it, / they [v:won’t listen].', ko: '무슨 말을 해야 할지 알고 있더라도, 누군가가 그것을 들을 준비가 되어 있지 않으면 그들은 듣지 않을 것이다.' },
+        { en: 'There[v:’s] an old saying ((that [v:illustrates] this)): / “You [v:can lead] a horse to water, / but you [v:can’t make] it drink.”', ko: '이를 분명하게 보여주는 오래된 속담이 있다. “말을 물로 이끌 수는 있지만, 물을 마시게 할 수는 없다.”' },
+        { en: 'It [v:reminds] us / that we [v:can’t force] someone [ti:to do] something ((they[v:’re] not ready for)).', ko: '이 속담은 누군가가 준비되지 않은 일을 하도록 강요할 수는 없음을 우리에게 상기시킨다.' },
+        { en: 'Instead of [ger:pushing] our ideas on others, / we [v:need] [ti:to wait] / until they[v:’re] ready [ti:to ask] for help. / Then, / we [v:can listen], [v:offer] guidance, / and [v:encourage] them along the way.', ko: '우리의 생각을 다른 사람들에게 밀어붙이기보다는 그들이 도움을 청할 준비가 될 때까지 기다릴 필요가 있다. 그때, 우리는 귀를 기울이고 지도해주며 그 과정에서 그들을 격려할 수 있다.' }] },
 
     { type: 'page', sec: ['', '2번 해설'],
       blocks: [{ expl: [{ no: 2, ans: '④ 조언을 할 때는 상대방이 도움을 요청할 때까지 기다려야 한다.', t: [
-        '첫 문장에서 조언을 해도 사람들이 듣지 않으면 좌절감이 든다고 하며, 글의 소재가 조언(giving advice)임을 알려준다(Q2).',
-        `${E('But it’s important to remember ...')}는 반박의 But과 ‘중요하다’는 표현으로, 사람마다 상황이 다르고 들을 준비가 되지 않으면 듣지 않는다고 말한다. 말과 물의 속담도 같은 내용이다.`,
-        `${E('Instead of pushing our ideas on others, we need to wait until they’re ready to ask for help.')}의 need to가 필자의 주장을 드러낸다. 상대가 도움을 청할 준비가 될 때까지 기다려야 한다는 것이 주제문이다.`,
-        '① 공감, ② 무력감에 대한 배려는 글에 나오지 않는다. ③ what works for one person may not work for another에서 빌려 온 표현이지만 필자가 하라고 하는 것은 다른 방법을 쓰는 것이 아니라 기다리는 것이다. ⑤ 받아들이지 않을 가능성을 생각하며 조언하라는 말은 없다.'] }] }] },
+        '조언을 하고 싶을 때는 그 조언이 듣는 사람에게 효과가 없을 수도 있고 듣는 사람이 준비되어 있지 않으면 받아들이지 못하므로, 조언을 받을 준비가 될 때까지 기다릴 필요가 있다는 내용의 글이다.',
+        '따라서 필자가 주장하는 바로 가장 적절한 것은 ④이다.',
+        '⑤ 조언이 받아들여지지 않을 수 있다는 점에서 연상할 수 있는 오답 선지이나, 본문의 요지는 조언의 적절한 시기이다.'] }] }] },
 
     /* p.67 */
     { type: 'page', sec: ['', '유형 PRACTICE'],
@@ -126,19 +125,19 @@ const UNIT = {
         { opts: ['운동은 좋은 스트레스 해소법이다.', '운동은 자신감 향상에 도움이 된다.', '무리한 운동은 오히려 몸에 해롭다.', '운동은 꾸준히 해야 효과를 볼 수 있다.', '소식과 운동을 병행하는 것이 중요하다.'], answer: 3, col: true }],
       side: [{ h: 'Q3', title: '글의 소재로 가장 적절한 것을 고르시오.', t: `① exercising<br>② muscle pain<br>③ a health club<br>${A('정답 ①')}` }, { words: WORDS.p3 }],
       trans: [
-        { en: 'A good way [ti:to change] your body [v:is] through exercise; / [ger:exercising] not only [v:changes] the shape of your body / but also [v:makes] you feel more energetic / by [ger:relieving] stress.', ko: '몸을 바꾸는 좋은 방법은 운동이다. 운동은 몸의 모양을 바꿀 뿐만 아니라 스트레스를 풀어 주어 더 활기차게 느끼게 해 준다.' },
-        { en: '[ger:Changing] your body image [v:can give] you a more positive outlook on your life.', ko: '몸의 이미지를 바꾸면 삶에 대해 더 긍정적인 관점을 가질 수 있다.' },
-        { en: 'But too many people [v:get] a health club membership / and then [v:stop] [ger:going] after a few days.', ko: '하지만 너무 많은 사람들이 헬스클럽 회원권을 끊고는 며칠 뒤에 가지 않는다.' },
-        { en: 'They [v:feel] pain in their muscles / and they [v:do not see] immediate results, / which [v:makes] them give up their plan.', ko: '그들은 근육에 통증을 느끼고 즉각적인 결과를 보지 못하는데, 이것이 그들이 계획을 포기하게 만든다.' },
-        { en: '[ger:Exercising], like [ger:eating] a proper diet, / [v:takes] a long time [ti:to have] an effect.', ko: '운동은 적절한 식사를 하는 것처럼 효과가 나타나기까지 오랜 시간이 걸린다.' },
-        { en: 'So, / only people ((who [v:continue] their efforts)) [v:can experience] the benefits of exercising.', ko: '그러므로 노력을 계속하는 사람들만이 운동의 이점을 경험할 수 있다.' }] },
+        { en: 'A good way [ti:to change] your body [v:is] through exercise; / [ger:exercising] not only [v:changes] the shape of your body / but also [v:makes] you feel more energetic / by [ger:relieving] stress.', ko: '당신의 몸을 변화시키기 위한 한 가지 좋은 방법은 운동을 통해서이다. 운동은 체형을 바꾸어 줄 뿐만 아니라, 스트레스를 해소해 더 활기차게 느끼게 해준다.' },
+        { en: '[ger:Changing] your body image [v:can give] you a more positive outlook on your life.', ko: '몸의 이미지가 변화하면 더 긍정적인 인생관을 가질 수 있다.' },
+        { en: 'But too many people [v:get] a health club membership / and then [v:stop] [ger:going] after a few days.', ko: '그러나 너무나 많은 사람이 헬스클럽 회원으로 등록하고는 겨우 며칠 뒤에 그만둬 버린다.' },
+        { en: 'They [v:feel] pain in their muscles / and they [v:do not see] immediate results, / which [v:makes] them give up their plan.', ko: '그들은 근육이 뻐근함을 느끼고 즉각적인 결과가 보이지 않기 때문에 자신이 세운 계획을 포기하고 만다.' },
+        { en: '[ger:Exercising], like [ger:eating] a proper diet, / [v:takes] a long time [ti:to have] an effect.', ko: '운동은, 적절한 식사를 하는 것과 마찬가지로 효과를 얻는 데 오랜 시간이 걸린다.' },
+        { en: 'So, / only people ((who [v:continue] their efforts)) [v:can experience] the benefits of exercising.', ko: '그래서 꾸준한 노력을 계속하는 사람들만이 운동의 이점을 경험할 수 있다.' }] },
 
     { type: 'page', sec: ['', '3번 해설'],
       blocks: [{ expl: [{ no: 3, ans: '④ 운동은 꾸준히 해야 효과를 볼 수 있다.', t: [
-        '앞부분은 운동이 몸의 모양을 바꾸고 스트레스를 풀어 주며 삶을 긍정적으로 보게 한다는 운동의 이점이다. 글의 소재는 운동(exercising)이다(Q3).',
-        'But 다음에는 많은 사람들이 근육통과 즉각적인 결과가 없다는 이유로 며칠 만에 운동을 그만둔다는 문제가 나온다. 이어서 운동은 효과가 나타나기까지 오래 걸린다고 설명한다.',
-        `${E('So, only people who continue their efforts can experience the benefits of exercising.')}는 So로 결론을 내리는 주제문이다. 노력을 계속하는 사람만 운동의 이점을 경험할 수 있다.`,
-        '① 스트레스 해소, ② 자신감은 앞부분에 나온 운동의 이점 중 일부일 뿐이다. ③ 무리한 운동은 글에 나오지 않는다. ⑤ proper diet는 운동의 효과가 늦게 나타난다는 것을 설명하려는 비유이고, 소식과 운동을 함께 하라는 말은 없다.'] }] }] },
+        '운동을 할 때 즉각적인 변화가 없다고 해서 포기하지 말고, 오랜 시간을 들여야 효과를 볼 수 있다는 게 글의 요지로, 마지막 문장(So, only people ~ the benefits of exercising.)이 주제문이다.',
+        '따라서 글의 요지로 가장 적절한 것은 ④이다.',
+        '① 세부 내용에 불과하므로 글의 요지로는 부적절하다.',
+        '②, ③, ⑤ 글에 언급된 바가 없다.'] }] }] },
 
     { type: 'page', sec: ['', '유형 PRACTICE'],
       blocks: [
@@ -147,17 +146,17 @@ const UNIT = {
         { opts: ['색깔이나 모양보다는 맛과 영양을 살펴서 요리하라.', '같은 값이면 시각적으로 보기 좋은 음식을 선택하라.', '미디어에 나오는 음식 정보를 통해 건강에 좋은 음식을 선택하라.', '미디어 속의 음식 모습에 현혹되지 말고 건강에 좋은 음식을 골라라.', '미디어에서 인기 있는 음식보다는 개인의 취향에 맞는 음식을 골라라.'], answer: 3, col: true }],
       side: [{ h: 'Q4', title: '글의 소재로 가장 적절한 것을 고르시오.', t: `① taking pictures<br>② healthy dietary choices<br>③ Internet surfing<br>${A('정답 ②')}` }, { words: WORDS.p4 }],
       trans: [
-        { en: 'In the first century, / the renowned Roman writer Apicius famously [v:said], / “The first taste [v:is] always with the eyes.”', ko: '1세기에 유명한 로마 작가 아피키우스는 “첫 번째 맛은 언제나 눈으로 본다.”라는 유명한 말을 했다.' },
-        { en: 'Today, / his words [v:are] widely [v:circulated] in the media, / and we[v:’re overwhelmed] with attractive and colorful images ((of food)) / wherever we [v:look].', ko: '오늘날 그의 말은 미디어에 널리 퍼져 있고, 우리는 어디를 보든 매력적이고 화려한 음식 이미지에 압도된다.' },
-        { en: 'Given the variety ((of tempting images of unhealthy food)), / it[v:’s] easy [ti:to make] poor dietary choices.', ko: '건강에 좋지 않은 음식의 유혹적인 이미지가 다양하다는 것을 고려하면, 잘못된 식단을 선택하기 쉽다.' },
-        { en: 'However, / it[v:’s] important [ti:to bear] in mind / that the most visually appealing foods [v:may not be] the healthiest.', ko: '하지만 시각적으로 가장 매력적인 음식이 가장 건강에 좋은 음식은 아닐 수도 있다는 것을 명심하는 것이 중요하다.' },
-        { en: 'While I [v:enjoy] [ger:browsing] food images online, / I [v:try] [ti:to make] my own healthy dietary choices / without [ger:being influenced] by the way ((food [v:looks] in pictures)).', ko: '나는 온라인에서 음식 이미지를 둘러보는 것을 즐기지만, 사진 속 음식의 모습에 영향받지 않고 나만의 건강한 식단을 선택하려고 노력한다.' }] },
+        { en: 'In the first century, / the renowned Roman writer Apicius famously [v:said], / “The first taste [v:is] always with the eyes.”', ko: '1세기에, 로마의 명성 있는 작가 아피키우스가 유명한 말을 남겼다. “첫맛은 항상 눈으로 느낀다.”' },
+        { en: 'Today, / his words [v:are] widely [v:circulated] in the media, / and we[v:’re overwhelmed] with attractive and colorful images ((of food)) / wherever we [v:look].', ko: '오늘날 그의 말은 매체에서 널리 유포되며, 우리는 우리가 보는 곳이면 어디든지 매력적이고 다채로운 음식 사진에 압도된다.' },
+        { en: 'Given the variety ((of tempting images of unhealthy food)), / it[v:’s] easy [ti:to make] poor dietary choices.', ko: '건강에 좋지 않은 음식의 다양한 유혹적 사진을 고려하면, 형편없는 식단 선택을 하기가 쉽다.' },
+        { en: 'However, / it[v:’s] important [ti:to bear] in mind / that the most visually appealing foods [v:may not be] the healthiest.', ko: '그러나, 시각적으로 가장 매력적인 음식이 건강에 가장 좋은 음식은 아닐지도 모른다는 점을 명심하는 것이 중요하다.' },
+        { en: 'While I [v:enjoy] [ger:browsing] food images online, / I [v:try] [ti:to make] my own healthy dietary choices / without [ger:being influenced] by the way ((food [v:looks] in pictures)).', ko: '나는 온라인에서 음식 사진 둘러보기를 즐기는 동안, 음식이 사진에서 보이는 방식에 영향을 받지 않고 나 자신만의 건강한 식단 선택을 하려고 한다.' }] },
 
     { type: 'page', sec: ['', '4번 해설'],
       blocks: [{ expl: [{ no: 4, ans: '④ 미디어 속의 음식 모습에 현혹되지 말고 건강에 좋은 음식을 골라라.', t: [
-        '앞부분은 “첫 번째 맛은 눈으로 본다”는 말처럼 미디어에 매력적인 음식 이미지가 넘쳐서, 건강에 좋지 않은 음식의 이미지 때문에 잘못된 식단을 고르기 쉽다는 내용이다.',
-        `${E('However, it’s important to bear in mind that the most visually appealing foods may not be the healthiest.')}는 반박의 However와 ‘중요하다’는 표현이 함께 있는 주제문이다. 보기에 가장 좋은 음식이 가장 건강한 음식은 아닐 수 있다.`,
-        '마지막 문장에서 필자는 사진 속 음식의 모습에 영향받지 않고 건강한 식단을 고르려 한다고 말한다. 글의 소재는 건강한 식단 선택(healthy dietary choices)이다(Q4).',
-        '① 요리하는 방법은 글에 나오지 않는다. ② 보기 좋은 음식을 고르라는 것은 필자의 주장과 반대이다. ③ 미디어 정보를 따르라는 것도 주장과 반대이다. ⑤ 개인의 취향은 글에 나오지 않는다.'] }] }] }
+        '음식의 시각적 면에 끌리는 것은 당연하지만, 온라인상에 나타나는 시각적으로 매력적인 음식이 건강에 가장 좋은 음식은 아닐 수도 있음을 명심하여 식단 선택에 주의해야 한다는 내용의 글이다.',
+        '따라서 필자가 주장하는 바로 가장 적절한 것은 ④이다.',
+        '① 사진에서 보이는 것에 영향 받지 말라는 마지막 문장에서 연상할 수 있는 오답 선지이나, 음식을 요리하라고 말하고 있지는 않다.',
+        '② 시각적으로 매력적인 음식이 건강에 가장 좋은 음식은 아닐 수 있다는 본문의 내용과 반대된다.'] }] }] }
   ]
 };

@@ -13,11 +13,8 @@ const WORDS = {
   p49: [['earn', '얻다, 받다; (돈을) 벌다'], ['bachelor', '학사'], ['degree', '학위; 정도'], ['serve', '복무[근무]하다; 제공하다'], ['composition', '작곡; 구성']],
   p50: [['inventor', '발명가'], ['<i>cf.</i> invent', '발명하다'], ['nearby', '인근의, 가까운 곳의'], ['textile', '직물, 옷감'], ['witness', '목격하다; 목격자'], ['fellow', '동료'],
         ['injure', '부상을 입다[입히다]'], ['faulty', '결함이 있는'], ['equipment', '장비'], ['fold', '접다'], ['award', '수여하다; 상'], ['patent', '특허'], ['lifetime', '일생, 평생'], ['enter', '입성하다; 들어가다']],
-  p51: [['explore', '탐구하다; 탐험하다'], ['professionally', '직업적으로'], ['physical', '신체의'], ['mental', '정신의, 마음의'], ['expressive writing', '표현적 글쓰기'],
-        ['immune system', '면역 체계'], ['enhance', '증진시키다'], ['aid', '지원하다, 돕다'], ['empathy', '공감, 감정이입'], ['boost', '신장시키다, 북돋우다'],
-        ['productivity', '생산성'], ['fall into', '~에 빠지다'], ['frustration', '좌절감, 불만'], ['complexity', '복잡성'], ['opportunity', '기회']],
-  p52: [['former', '이전의'], ['prime minister', '국무총리, 수상'], ['amateur', '아마추어의'], ['publisher', '출판업자'], ['landscape', '풍경'], ['return', '돌아오다; 돌려보내다'],
-        ['slightly', '약간, 조금'], ['graze', '(소·양이) 풀을 뜯다'], ['peacefully', '평화롭게'], ['secretary', '비서']]
+  p51: [['explore', '탐구하다; 탐험하다'], ['professionally', '직업적으로; 전문적으로'], ['physical', '신체의; 물질의'], ['mental', '정신의, 마음의'], ['expressive writing', '표현적 글쓰기'], ['improve', '개선하다, 향상시키다'], ['immune system', '면역 체계'], ['enhance', '증진시키다'], ['aid', '지원하다, 돕다; 원조, 지원'], ['empathy', '공감, 감정이입'], ['boost', '신장시키다, 북돋우다'], ['productivity', '생산성'], ['consider A (to be) B', 'A를 B로 여기다'], ['fall into', '~에 빠지다'], ['frustration', '좌절감, 불만'], ['complexity', '복잡성'], ['opportunity', '기회']],
+  p52: [['former', '이전의'], ['prime minister', '국무총리, 수상'], ['amateur', '아마추어의, 취미로 하는'], ['publisher', '출판업자'], ['landscape', '풍경'], ['return', '돌아오다; 돌려보내다'], ['slightly', '약간, 조금'], ['graze', '(소·양이) 풀을 뜯다'], ['peacefully', '평화롭게'], ['secretary', '비서']]
 };
 const BLANK = l => `<span class="blank">(${l})</span>`;
 
@@ -107,11 +104,11 @@ const UNIT = {
         { ans: '( <span class="ans">A</span> ) → ( <span class="ans">C</span> ) → ( <span class="ans">D</span> ) → ( <span class="ans">B</span> )' }],
       side: [{ words: WORDS.p50 }],
       trans: [
-        { en: 'Margaret Knight [v:was] an inventor in the late 19th century.', ko: 'Margaret Knight는 19세기 후반의 발명가였다.' },
-        { en: 'Knight [v:left] school in 1850, at age 12, / [ti:to earn] money for her family / at a nearby textile factory, / where she [v:witnessed] a fellow worker [pt:injured] by faulty equipment.', ko: 'Knight는 1850년, 12살에 가족을 위해 인근 직물 공장에서 돈을 벌려고 학교를 그만두었는데, 그곳에서 동료 직원이 결함이 있는 장비 때문에 다치는 것을 목격했다.' },
-        { en: 'That [v:led] her [ti:to create] her first invention, / a safety device for textile equipment.', ko: '그 일로 그녀는 첫 번째 발명품인 직물 장비용 안전장치를 만들게 되었다.' },
-        { en: 'After that, / she also [v:invented] a machine ((that [v:cut], [v:folded], and [v:glued] flat-bottomed paper bags)) / and [v:was awarded] her first patent in 1871 for it.', ko: '그 후, 그녀는 밑이 평평한 종이 가방을 자르고, 접고, 붙이는 기계도 발명해 1871년에 그것으로 첫 특허를 받았다.' },
-        { en: 'Knight [v:received] 27 patents in her lifetime / and [v:entered] the National Inventors Hall of Fame in 2006.', ko: 'Knight는 일생 동안 27개의 특허를 받았고 2006년에 국립 발명가 명예의 전당에 입성했다.' }] },
+        { en: 'Margaret Knight [v:was] an inventor in the late 19th century.', ko: '마거릿 나이트는 19세기 후반의 발명가였다.' },
+        { en: 'Knight [v:left] school in 1850, at age 12, / [ti:to earn] money for her family / at a nearby textile factory, / where she [v:witnessed] a fellow worker [pt:injured] by faulty equipment.', ko: '나이트는 1850년, 12세의 나이에 학교를 그만두고 가족을 위해 돈을 벌려고 인근 직물 공장에서 일하다가, 그곳에서 장비 결함으로 부상을 입은 동료 노동자를 목격했다.' },
+        { en: 'That [v:led] her [ti:to create] her first invention, / a safety device for textile equipment.', ko: '그것은 그녀가 자신의 첫 번째 발명품, 즉 직물 장비에 쓰이는 안전장치를 만들도록 이끌었다.' },
+        { en: 'After that, / she also [v:invented] a machine ((that [v:cut], [v:folded], and [v:glued] flat-bottomed paper bags)) / and [v:was awarded] her first patent in 1871 for it.', ko: '그 후에 그녀는 또한 밑이 평평한 종이 가방을 자르고, 접고, 붙이는 기계를 발명했고 1871년에 그것으로 자신의 첫 특허를 받았다.' },
+        { en: 'Knight [v:received] 27 patents in her lifetime / and [v:entered] the National Inventors Hall of Fame in 2006.', ko: '나이트는 일생에 특허 27개를 받았고, 2006년에 국립 발명가 명예의 전당에 입성했다.' }] },
 
     { type: 'page', sec: ['', "CHECK UP 해설"],
       blocks: [{ expl: [{"ans": "(A) → (C) → (D) → (B)", "t": ["(A) Knight는 1850년, 12살에 학교를 그만두고 인근 직물 공장에서 일했다.", "(C) 그곳에서 동료가 결함 있는 장비에 다치는 것을 보았고, <span class=\"en\">That led her to create her first invention</span>, 즉 그 일로 첫 발명품인 직물 장비용 안전장치를 만들었다.", "(D) <span class=\"en\">After that</span>, 종이 가방을 자르고 접고 붙이는 기계를 발명해 1871년에 첫 특허를 받았다.", "(B) 2006년에 국립 발명가 명예의 전당에 입성했다.", "연도(1850, 1871, 2006)와 That led her to, After that 같은 순서 표현이 단서이다. 시간순으로 전개되는 글은 연도와 순서 표현을 따라가며 읽는다."]}] }] },
@@ -125,12 +122,12 @@ const UNIT = {
           src: '모의 응용', fn: '*cognitive 인지적인', plain: true }],
       side: [{ words: WORDS.p51 }],
       trans: [
-        { en: '[ger:Exploring] poetry [v:brings] many benefits to you, / both personally and professionally.', ko: '시를 탐구하는 것은 개인적으로나 직업적으로나 당신에게 많은 이점을 가져다준다.' },
-        { lb: '①', en: '[ger:Writing] poetry [v:has been shown] [ti:to have] physical and mental benefits, / with expressive writing [pt:found] [ti:to improve] the immune system and enhance relationships.', ko: '시를 쓰는 것은 신체적, 정신적 이점이 있는 것으로 나타났는데, 표현적 글쓰기는 면역 체계를 개선하고 관계를 증진시키는 것으로 밝혀졌다.' },
-        { lb: '②', en: 'Poetry [v:has] long [v:been used] [ti:to aid] different mental health needs, / and develop empathy.', ko: '시는 오랫동안 여러 정신 건강상의 필요를 돕고 공감 능력을 기르는 데 쓰여 왔다.' },
-        { lb: '③', en: '________, / poetry [v:is] an effective way ((of [ger:boosting] the cognitive development period)), / [pt:improving] your productivity and creativity.', ko: '게다가, 시는 인지 발달 시기를 북돋우는 효과적인 방법이어서 생산성과 창의성을 높여 준다.' },
-        { lb: '④', en: 'Poetry [v:is considered] [ti:to be] an easy way [ti:to express] emotions, / but you [v:fall] into frustration / when you [v:realize] its complexity.', ko: '시는 감정을 표현하는 쉬운 방법으로 여겨지지만, 그 복잡성을 깨달으면 좌절감에 빠진다.' },
-        { lb: '⑤', en: 'In short, / poetry [v:has] a lot [ti:to offer], / if you [v:give] it the opportunity [ti:to do] so.', ko: '요컨대, 시에 그럴 기회를 준다면 시는 줄 것이 많다.' }] },
+        { en: '[ger:Exploring] poetry [v:brings] many benefits to you, / both personally and professionally.', ko: '시를 탐구하는 것은 개인적으로나 직업적으로 여러분에게 많은 이점을 가져다준다.' },
+        { lb: '①', en: '[ger:Writing] poetry [v:has been shown] [ti:to have] physical and mental benefits, / with expressive writing [pt:found] [ti:to improve] the immune system and enhance relationships.', ko: '표현적 글쓰기가 면역 체계를 개선하고 관계를 증진시키는 것으로 밝혀지면서, 시를 쓰는 것은 신체적, 정신적 이점을 지닌 것으로 드러났다.' },
+        { lb: '②', en: 'Poetry [v:has] long [v:been used] [ti:to aid] different mental health needs, / and develop empathy.', ko: '시는 정신 건강에 필요한 여러 가지를 지원하고, 공감 능력을 개발하는 데 오랫동안 사용되어 왔다.' },
+        { lb: '③', en: '________, / poetry [v:is] an effective way ((of [ger:boosting] the cognitive development period)), / [pt:improving] your productivity and creativity.', ko: '게다가, 시는 인지 발달 단계를 신장시키는 효과적인 방법이며, 여러분의 생산성과 창의력을 향상시킨다.' },
+        { lb: '④', en: 'Poetry [v:is considered] [ti:to be] an easy way [ti:to express] emotions, / but you [v:fall] into frustration / when you [v:realize] its complexity.', ko: '시는 감정을 표현하는 쉬운 방법으로 여겨지지만, 그것의 복잡성을 깨달았을 때 여러분은 좌절감에 빠진다.' },
+        { lb: '⑤', en: 'In short, / poetry [v:has] a lot [ti:to offer], / if you [v:give] it the opportunity [ti:to do] so.', ko: '간단히 말해서, 만약 여러분이 시에게 그렇게[제공] 할 기회를 준다면, 시는 제공할 것이 많다.' }] },
 
     { type: 'page', sec: ['', '기출 지문으로 [1-3]'],
       blocks: [
@@ -142,10 +139,10 @@ const UNIT = {
         { opts: ['열거', '환언', '대조'], answer: 2 }] },
 
     { type: 'page', sec: ['', "기출 [1-3] 해설"],
-      blocks: [{ expl: [{"no": 1, "ans": "③ In addition", "t": ["첫 문장은 시를 탐구하면 개인적으로나 직업적으로나 많은 이점이 있다는 주제문이다.", "① 신체적, 정신적 이점이 있다. ② 정신 건강을 돕고 공감 능력을 기른다. ③ 빈칸 뒤는 생산성과 창의성을 높여 준다는 또 다른 이점이다.", "이점을 하나씩 늘어놓는 열거 구조이므로 하나를 더 덧붙이는 In addition(게다가)이 알맞다.", "However, In contrast는 반대 내용, As a result는 결과, For example은 앞 내용의 예를 이을 때 쓴다. 빈칸 뒤는 앞 문장의 결과나 예가 아니라 새로운 이점이다."]}] }] },
+      blocks: [{ expl: [{"no": 1, "ans": "③ In addition", "t": ["빈칸 앞에서는 시를 쓰는 것의 장점을 설명하고 있고, 빈칸 뒤에서는 시가 인지 발달, 생산성과 창의력을 향상시킨다는 또 다른 장점을 말하고 있다.", "따라서 빈칸에는 첨가를 나타내는 In addition이 적절하다."]}] }] },
 
     { type: 'page', sec: ['', "기출 [1-3] 해설"],
-      blocks: [{ expl: [{"no": 2, "ans": "④", "t": ["글 전체는 시가 주는 이점을 말한다. ④는 시가 감정을 표현하는 쉬운 방법처럼 보이지만 복잡해서 좌절하게 된다는, 시의 어려움을 말하므로 흐름과 관계없다.", "⑤ In short는 앞의 이점들을 바꾸어 다시 정리하는 문장으로 주제와 이어진다."]}, {"no": 3, "ans": "③ 대조", "t": ["열거는 ①, ②, ③에서 이점을 하나씩 나열하고 In addition을 쓴 데서, 환언은 ⑤에서 In short로 앞 내용을 다시 말한 데서 확인할 수 있다.", "두 대상의 차이를 견주는 부분은 없다. ④의 but은 흐름과 관계없는 문장 안에 있어 글의 전개 방식으로 보지 않는다."]}] }] },
+      blocks: [{ expl: [{"no": 2, "ans": "④", "t": ["첫 문장과 마지막 문장에서 이 글의 주제인 ‘시를 탐구하는 것은 많은 이점이 있다’는 내용이 나온다.", "이어지는 다른 문장들은 시가 가져다주는 장점들을 설명하고 있지만, ④는 시의 복잡성을 깨닫게 되면 좌절감에 빠진다는 내용이므로 글의 흐름과 무관하다.", "따라서 정답은 ④이다."]}, {"no": 3, "ans": "③ 대조", "t": ["연결어 In addition, In short를 통해 열거, 환언 전개 방식을 보여주지만 차이점을 서술하는 대조는 사용되지 않았다."]}] }] },
 
     /* p.52 [4-5] */
     { type: 'page', sec: ['', '기출 지문으로'],
@@ -159,10 +156,10 @@ const UNIT = {
           plain: true }],
       side: [{ words: WORDS.p52 }],
       trans: [
-        { lb: '(A)', en: 'Winston Churchill, a former British prime minister, [v:was] an amateur artist. / Henry Luce, an American publisher, [v:kept] one ((of Churchill’s landscape paintings)) / in his office in New York.', ko: '전 영국 총리 윈스턴 처칠은 아마추어 화가였다. 미국의 출판업자 헨리 루스는 뉴욕에 있는 자신의 사무실에 처칠의 풍경화 한 점을 두고 있었다.' },
-        { lb: '(B)', en: 'A few days later, however, / the painting [v:was returned], / but slightly [pt:changed]: / a single sheep now [v:grazed] peacefully in the picture.', ko: '그러나 며칠 뒤, 그림은 약간 바뀐 채로 돌아왔다. 이제 그림 속에서 양 한 마리가 평화롭게 풀을 뜯고 있었다.' },
-        { lb: '(C)', en: 'The next day, / Churchill’s secretary [v:called] / and [v:asked] him [ti:to send] the painting to England. / Luce [v:did] so, / [pt:worried] that he [v:had] perhaps [v:upset] the prime minister.', ko: '다음 날, 처칠의 비서가 전화해서 그림을 영국으로 보내 달라고 부탁했다. 루스는 어쩌면 총리의 기분을 상하게 했을까 봐 걱정하며 그렇게 했다.' },
-        { lb: '(D)', en: 'On a tour through the United States, / Churchill [v:visited] Luce in his office / and the two men [v:looked] at the painting together. / Luce [v:said], “It[v:’s] a good picture, / but I [v:think] / it [v:needs] something more in the grass ― a sheep, perhaps.”', ko: '미국을 순방하던 중에 처칠은 루스의 사무실을 방문했고, 두 사람은 함께 그 그림을 보았다. 루스가 말했다. “좋은 그림이지만, 풀밭에 뭔가가 더 필요한 것 같아요. 아마 양 한 마리쯤이요.”' }] },
+        { lb: '(A)', en: 'Winston Churchill, a former British prime minister, [v:was] an amateur artist. / Henry Luce, an American publisher, [v:kept] one ((of Churchill’s landscape paintings)) / in his office in New York.', ko: '윈스턴 처칠은 전 영국 총리로, 아마추어 화가였다. 헨리 루스는 미국 출판업자로, 처칠의 풍경화 중 하나를 자신의 뉴욕 사무실에 가지고 있었다.' },
+        { lb: '(B)', en: 'A few days later, however, / the painting [v:was returned], / but slightly [pt:changed]: / a single sheep now [v:grazed] peacefully in the picture.', ko: '하지만, 며칠 후 그 그림은 돌아왔는데, 약간 변화되어 있었다. 이제는 양 한 마리가 그림 속에서 평화롭게 풀을 뜯고 있었다.' },
+        { lb: '(C)', en: 'The next day, / Churchill’s secretary [v:called] / and [v:asked] him [ti:to send] the painting to England. / Luce [v:did] so, / [pt:worried] that he [v:had] perhaps [v:upset] the prime minister.', ko: '다음 날, 처칠의 비서가 전화해서 그 그림을 영국으로 보내달라고 요청했다. 루스는 자신이 혹시 총리를 화나게 한 건 아닐까 걱정하면서 그렇게 했다(그림을 보냈다).' },
+        { lb: '(D)', en: 'On a tour through the United States, / Churchill [v:visited] Luce in his office / and the two men [v:looked] at the painting together. / Luce [v:said], “It[v:’s] a good picture, / but I [v:think] / it [v:needs] something more in the grass ― a sheep, perhaps.”', ko: '미국 여행을 하던 중 처칠은 루스의 사무실을 방문했고, 두 사람은 그 그림을 함께 보았다. 루스가 말했다. “좋은 그림이에요. 하지만 풀밭에 뭔가가 좀 더 필요하다고 생각합니다. 양 같은 거요.”' }] },
 
     { type: 'page', sec: ['', '기출 지문으로 [4-5]'],
       blocks: [
@@ -172,6 +169,6 @@ const UNIT = {
         { opts: ['Luce의 사무실에는 Churchill의 그림이 있었다.', 'Luce가 그림을 되돌려 받았을 때, 그림에 달라진 점이 있었다.', 'Churchill은 Luce에게 직접 전화를 걸었다.', 'Churchill은 Luce의 사무실을 방문했다.', 'Luce는 Churchill의 그림에 무언가 추가하면 좋겠다고 말했다.'], answer: 2, col: true }] },
 
     { type: 'page', sec: ['', "기출 [4-5] 해설"],
-      blocks: [{ expl: [{"no": 4, "ans": "⑤ (D) - (C) - (B)", "t": ["(A) Luce의 사무실에 Churchill의 풍경화가 걸려 있었다.", "(D) Churchill이 미국을 방문해 Luce의 사무실에서 그림을 함께 보았고, Luce는 풀밭에 양 한 마리가 있으면 좋겠다고 말했다.", "(C) <span class=\"en\">The next day</span>, Churchill의 비서가 전화해 그림을 영국으로 보내 달라고 했다.", "(B) <span class=\"en\">A few days later, however</span>, 그림이 양 한 마리가 그려진 채로 돌아왔다.", "(C)의 The next day는 (D)의 방문 다음 날이고, (B)의 A few days later는 그림을 보낸 뒤 며칠이 지난 때이다. (B)의 sheep은 (D)에서 Luce가 말한 a sheep을 받는다."]}, {"no": 5, "ans": "③", "t": ["(C)에서 전화를 건 사람은 <span class=\"en\">Churchill’s secretary</span>(처칠의 비서)이다. Churchill이 직접 전화를 건 것이 아니다.", "① (A) <span class=\"en\">kept one of Churchill’s landscape paintings in his office</span> ② (B) <span class=\"en\">slightly changed: a single sheep ...</span> ④ (D) <span class=\"en\">Churchill visited Luce in his office</span> ⑤ (D) <span class=\"en\">it needs something more in the grass</span>에서 확인할 수 있다."]}] }] }
+      blocks: [{ expl: [{"no": 4, "ans": "⑤ (D) - (C) - (B)", "t": ["(D)에서 the painting은 (A)의 one of Churchill’s landscape paintings를 가리킨다.", "따라서 (A) 다음에는 (D)가 오는 것이 자연스럽고, 그림을 영국으로 보냈다가 며칠 후 다시 돌려받는 게 흐름상 자연스러우므로 그 뒤에는 (C)와 (B) 순으로 오는 것이 적절하다.", "따라서 글의 순서로 가장 적절한 것은 ⑤ (D) - (C) - (B)이다."]}, {"no": 5, "ans": "③", "t": ["Churchill의 비서가 전화를 했다(Churchill’s secretary called)고 했으므로 ③이 글의 내용과 일치하지 않는다."]}] }] }
   ]
 };

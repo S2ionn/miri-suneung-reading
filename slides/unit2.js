@@ -10,8 +10,8 @@ const UNIT = {
       book: '미리 수능 영어 기초 독해 · p.20~24' },
 
     { type: 'words', run: ['시작', '오늘 지문 단어 미리 보기'], title: '아는 단어는 뜻 말하기, 모르는 단어는 {r:✓} 표시', hide: true,
-      words: [['opportunity', '기회'], ['reject', '거부하다'], ['attitude', '태도'], ['identical twins', '일란성 쌍둥이'], ['individual', '개인'], ['laboratory', '실험실'],
-              ['conduct', '(어떤 활동을) 하다'], ['advertise', '광고하다'], ['repeatedly', '반복해서'], ['accessibility', '접근성'], ['anxiety', '불안(감)'], ['confidence', '자신감']] },
+      words: [['opportunity', '기회'], ['reject', '거부하다, 거절하다'], ['attitude', '태도'], ['identical twins', '일란성 쌍둥이'], ['individual', '개인, 사람'], ['laboratory', '실험실'],
+              ['conduct', '(어떤 활동을) 하다'], ['advertise', '광고하다'], ['repeatedly', '반복해서, 몇 번이고'], ['accessibility', '접근성'], ['anxiety', '불안(감); 염려'], ['confidence', '자신감']] },
 
     { type: 'page', sec: ['1', '주제문의 위치'],
       blocks: [
@@ -48,11 +48,11 @@ const UNIT = {
         { talk: [['t', '사실 윗글에는 주제문이 없어. 위의 글은 ‘사람이나 물건을 반복해서 보다 보면 좋아하게 된다’는 내용인데, 어느 문장도 일반적이고 포괄적이지 않아.<br>하지만 주제문이 없다고 해서 ‘주제’가 없는 것은 아니야. 모든 글에는 말하고자 하는 핵심, 즉 주제가 있지만, 위의 글처럼 그 주제가 명확한 문장으로 드러나지 않을 수 있지. 이런 경우에는 글의 내용을 종합해서 주제를 찾아내면 돼. 그 방법은 뒤에서 더 알아보도록 하자.']] }] },
     { type: 'question', run: ['CHECK UP', 'p.22'], q: '다음 글을 읽고, 주제로 가장 적절한 것을 고르시오.', src: '모의 응용',
       passage: [
-        { en: 'By [ger:improving] accessibility / for workers ((that [v:are] typically at a disadvantage)), / AI [v:can improve] inclusiveness / in the workplace.', ko: '일반적으로 불리한 상황에 처한 근로자들의 접근성을 높임으로써, AI는 직장 내 포용성을 높일 수 있다.' },
-        { en: 'AI-powered assistive devices / ((to aid workers / with visual, speech, or hearing difficulties)) / [v:are becoming] more widespread, / [pt:improving] the access to, and the quality of work / for people with disabilities.', ko: '시각, 언어, 청각에 어려움이 있는 근로자를 돕는 AI 보조 장치가 더 널리 보급되면서, 장애가 있는 사람들의 일에 대한 접근성과 일의 질을 높이고 있다.' },
-        { en: 'For example, / speech recognition solutions ((for people with dysarthric voices)) / [v:can facilitate] communication / with colleagues.', ko: '예를 들어, 구음 장애가 있는 사람들을 위한 음성 인식 기술은 동료와의 의사소통을 쉽게 해 줄 수 있다.' }],
+        { en: 'By [ger:improving] accessibility / for workers ((that [v:are] typically at a disadvantage)), / AI [v:can improve] inclusiveness / in the workplace.', ko: '일반적으로 불리한 상황에 처한 근로자의 접근성을 개선함으로써 AI는 직장에서의 포용성을 향상시킬 수 있다.' },
+        { en: 'AI-powered assistive devices / ((to aid workers / with visual, speech, or hearing difficulties)) / [v:are becoming] more widespread, / [pt:improving] the access to, and the quality of work / for people with disabilities.', ko: '시각, 언어 또는 청각 장애가 있는 근로자들을 돕기 위한 AI 기반 보조 장치가 점점 더 널리 보급되면서 장애인의 업무 접근성과 업무의 질이 향상되고 있다.' },
+        { en: 'For example, / speech recognition solutions ((for people with dysarthric voices)) / [v:can facilitate] communication / with colleagues.', ko: '예를 들어, 구음 장애가 있는 사람들을 위한 음성 인식 솔루션은 동료와의 의사소통을 용이하게 해준다.' }],
       opts: ['직장 내 불평등의 증가', 'AI로 인한 직장 내 포용성 향상', '장애인을 위한 언어 치료 기법의 발전'], answer: 1,
-      vocab: [['accessibility', '접근성'], ['inclusiveness', '포용성'], ['assistive', '보조의'], ['facilitate', '용이하게 하다']] },
+      vocab: [['accessibility', '접근성'], ['typically', '일반적으로'], ['at a disadvantage', '불리한 상황에 처한'], ['inclusiveness', '포용성; 포괄성'], ['assistive', '보조의, 돕는'], ['device', '장치, 기구'], ['visual', '시각의'], ['widespread', '널리 보급된, 광범위한'], ['disability', '장애'], ['recognition', '인식; 인정'], ['facilitate', '용이하게[가능하게] 하다']] },
 
     { type: 'analysis', run: ['CHECK UP', '같이 읽어 보기'], title: '넓은 문장 하나, 자세한 설명 둘',
       rows: [
@@ -64,15 +64,15 @@ const UNIT = {
 
     { type: 'question', run: ['기출 지문으로 [1-3]', 'p.23'], src: '모의 응용', circled: true, small: true, split: true, qsize: 27,
       passage: [
-        { en: 'One ((of the ways / [ti:to get] support for your dream)) / [v:is] / [ti:to support] somebody else’s first.', ko: '당신의 꿈을 지지받는 방법 중 하나는 다른 사람의 꿈을 먼저 지지하는 것이다.' },
-        { en: 'When your friends and family members [v:don’t like] your dream, / [v:stop] [ger:asking], / “How [v:can] I [v:get] them / [ti:to be] a fan of my dream?”', ko: '친구나 가족이 당신의 꿈을 좋아하지 않을 때, “어떻게 하면 그들이 내 꿈의 팬이 되게 할 수 있을까?”라고 묻는 것을 멈춰라.' },
-        { en: 'Instead, / [v:ask], / “How [v:can] I [v:be] a fan of their dream?”', ko: '대신, “어떻게 하면 내가 그들의 꿈의 팬이 될 수 있을까?”라고 물어라.' },
-        { en: '[v:Tell] your friends, / “I[v:’ve explained] my dream / a few times, / but never [v:asked] you, / what[v:’s] yours?”', ko: '친구들에게 말하라. “내 꿈은 몇 번 설명했는데, 너에게는 한 번도 묻지 않았네. 네 꿈은 뭐야?”' },
-        { en: 'If you [v:want] support for your hope, / [v:start] by [ger:giving] support / to someone else’s hope.', ko: '당신의 희망을 지지받고 싶다면, 다른 사람의 희망을 지지해 주는 것으로 시작하라.' }],
+        { en: 'One ((of the ways / [ti:to get] support for your dream)) / [v:is] / [ti:to support] somebody else’s first.', ko: '당신의 꿈에 대한 지지를 얻는 방법 중 하나는 다른 누군가의 꿈을 먼저 지지하는 것이다.' },
+        { en: 'When your friends and family members [v:don’t like] your dream, / [v:stop] [ger:asking], / “How [v:can] I [v:get] them / [ti:to be] a fan of my dream?”', ko: '친구들이나 가족들이 당신의 꿈을 좋아하지 않을 때, “어떻게 그들이 내 꿈의 팬이 되도록 만들지?”라고 묻는 걸 멈추라.' },
+        { en: 'Instead, / [v:ask], / “How [v:can] I [v:be] a fan of their dream?”', ko: '그 대신, “어떻게 내가 그들의 꿈의 팬이 될 수 있을까?”라고 물어라.' },
+        { en: '[v:Tell] your friends, / “I[v:’ve explained] my dream / a few times, / but never [v:asked] you, / what[v:’s] yours?”', ko: '친구들에게 “내 꿈은 여러 번 설명했는데 너에게는 한 번도 묻지 않았네. 네 꿈은 뭐니?”라고 말하라.' },
+        { en: 'If you [v:want] support for your hope, / [v:start] by [ger:giving] support / to someone else’s hope.', ko: '만약 당신의 희망에 대한 지지를 얻고 싶다면, 다른 누군가의 희망을 지지함으로써 시작하라.' }],
       qlist: [
         ['1', '소재: ① how to explain your dreams　② how to get support for your dream　③ differences between hopes and dreams', '②'],
         ['2', '①~⑤ 중 주제문 두 개는?', '①, ⑤'],
-        ['3', '요지: ① 타인의 기대에 따라 꿈을 결정하는 것은 옳지 않다　② 끊임없는 노력과 구체적인 계획으로 꿈을 실현할 수 있다　③ 적성을 찾아 진로를 설계하는 것이 중요하다　④ 다른 사람을 돕는 것으로 진정한 행복을 찾을 수 있다　⑤ 자신의 꿈을 지지 받으려면 남의 꿈을 먼저 지지해 주는 것이 좋다', '⑤']],
+        ['3', '요지: ① 타인의 기대에 따라 자신의 꿈을 결정하는 것은 옳지 않다　② 끊임없는 노력과 구체적인 계획을 통해 꿈을 실현할 수 있다　③ 자신의 적성을 찾아 그에 맞게 진로를 설계하는 것이 중요하다　④ 다른 사람을 돕는 것을 통해 인생의 진정한 행복을 찾을 수 있다　⑤ 자신의 꿈을 지지 받으려면 남의 꿈을 먼저 지지해 주는 것이 좋다', '⑤']],
       vocab: [['support', '지지; 지지하다'], ['start by v-ing', 'v함으로써 시작하다']] },
 
     { type: 'pair', run: ['짝 활동', '기출 [1-3]'], title: '둘이 나눠서 읽어 보기', a: '① · ③ · ⑤ 문장', b: '② · ④ 문장',
@@ -91,17 +91,17 @@ const UNIT = {
 
     { type: 'question', run: ['기출 지문으로 [4-6]', 'p.24'], src: '모의 응용', circled: true, small: true, split: true, qsize: 27,
       passage: [
-        { en: 'Strong negative feelings [v:are] part of [ger:being] human.', ko: '강한 부정적인 감정은 인간이라면 겪는 일부이다.' },
-        { en: 'Problems [v:occur] / when we [v:try] too hard / [ti:to control] or [ti:avoid] these feelings.', ko: '문제는 우리가 이러한 감정을 통제하거나 피하려고 너무 애쓸 때 생긴다.' },
-        { en: 'A helpful way ((of [ger:managing] strong negative feelings)) [v:is] / [ti:to take] them / for what they [v:are].', ko: '강한 부정적인 감정을 다루는 유용한 방법은 그것을 있는 그대로 받아들이는 것이다.' },
-        { en: 'For instance, / if you [v:are] afraid of a work presentation, / [ger:trying] [ti:to avoid] your anxiety / [v:will reduce] your confidence / and [v:increase] your fear.', ko: '예를 들어, 직장에서 하는 발표가 두렵다면, 불안을 피하려고 하는 것은 자신감을 떨어뜨리고 두려움을 키울 것이다.' },
-        { en: 'Instead, / [v:try] [ti:to accept] your anxiety / as a signal / that you [v:are] probably nervous / about public speaking.', ko: '대신, 불안을 사람들 앞에서 말하는 것이 아마 두렵다는 신호로 받아들이려고 해 보라.' },
-        { en: 'This [v:helps] you / lower the level of your anxiety and stress, / [pt:increasing] your confidence / and [pt:making] the presentation much easier.', ko: '이것은 불안과 스트레스의 정도를 낮추도록 도와서, 자신감을 높이고 발표를 훨씬 쉽게 만든다.' }],
+        { en: 'Strong negative feelings [v:are] part of [ger:being] human.', ko: '강한 부정적 감정은 인간의 일부이다.' },
+        { en: 'Problems [v:occur] / when we [v:try] too hard / [ti:to control] or [ti:avoid] these feelings.', ko: '이러한 감정을 제어하거나 피하려고 너무 열심히 노력할 때 문제가 발생한다.' },
+        { en: 'A helpful way ((of [ger:managing] strong negative feelings)) [v:is] / [ti:to take] them / for what they [v:are].', ko: '강한 부정적 감정을 다스리는 데 도움이 되는 방법은 그것들을 있는 그대로 받아들이는 것이다.' },
+        { en: 'For instance, / if you [v:are] afraid of a work presentation, / [ger:trying] [ti:to avoid] your anxiety / [v:will reduce] your confidence / and [v:increase] your fear.', ko: '예를 들어, 업무 발표가 두려운 경우 불안을 피하려고 애쓰면 자신감이 떨어지고 두려움이 커진다.' },
+        { en: 'Instead, / [v:try] [ti:to accept] your anxiety / as a signal / that you [v:are] probably nervous / about public speaking.', ko: '대신, 사람들 앞에서 말하는 것을 아마도 두려워하고 있다는 신호로서 그 불안을 받아들이려고 노력하라.' },
+        { en: 'This [v:helps] you / lower the level of your anxiety and stress, / [pt:increasing] your confidence / and [pt:making] the presentation much easier.', ko: '이는 불안과 스트레스의 수준을 낮추는 데 도움이 되어, 자신감을 높여주고 발표하는 것을 훨씬 더 쉽게 해줄 것이다.' }],
       qlist: [
         ['4', '소재: ① negative feelings　② making public presentations　③ ways to increase confidence', '①'],
         ['5', '①~⑥ 중 주제문은?', '③'],
         ['6', '주장: ① 자신의 생각을 정확하게 전달하라　② 타인에 대한 공감능력을 향상시켜라　③ 익숙한 상황을 비판적 관점으로 보라　④ 정서적 안정을 위해서 자신감을 키워라　⑤ 부정적인 감정을 있는 그대로 받아들여라', '⑤']],
-      vocab: [['occur', '발생하다'], ['anxiety', '불안(감)'], ['confidence', '자신감'], ['nervous', '두려워하는'], ['lower', '낮추다']] },
+      vocab: [['occur', '발생하다, 일어나다'], ['anxiety', '불안(감); 염려'], ['confidence', '자신감'], ['nervous', '두려워하는'], ['lower', '낮추다, 내리다']] },
 
     { type: 'pair', run: ['짝 활동', '기출 [4-6]'], title: '둘이 나눠서 읽어 보기', a: '① · ③ · ⑤ 문장', b: '② · ④ · ⑥ 문장',
       steps: ['내 문장의 <b class="v">동사</b>에 동그라미, 끊어 읽는 곳에 {r:/} 표시', '내 문장을 해석해서 짝에게 설명하기',
@@ -119,7 +119,7 @@ const UNIT = {
       say: ['{g:take them for what they are(있는 그대로 받아들이다)를 6번 ⑤가 그대로 옮겼어요.}'] },
 
     { type: 'words', run: ['다음 시간 단어 체크', 'UNIT 02'], title: '지문에 나온 중요 단어',
-      words: [['adventurous', '모험심이 강한'], ['alike', '꼭 닮은; 똑같이'], ['passenger', '탑승객'], ['fasten', '매다'], ['gear', '장비'], ['product', '제품'],
-              ['inclusiveness', '포용성'], ['disability', '장애'], ['facilitate', '용이하게 하다'], ['occur', '발생하다'], ['nervous', '두려워하는'], ['lower', '낮추다']] }
+      words: [['adventurous', '모험심이 강한'], ['alike', '꼭 닮은, 비슷한; 똑같이'], ['passenger', '탑승객; 승객'], ['fasten', '매다, 채우다'], ['gear', '장비; 기어'], ['product', '제품, 생산물'],
+              ['inclusiveness', '포용성; 포괄성'], ['disability', '장애'], ['facilitate', '용이하게[가능하게] 하다'], ['occur', '발생하다, 일어나다'], ['nervous', '두려워하는'], ['lower', '낮추다, 내리다']] }
   ]
 };

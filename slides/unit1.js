@@ -9,8 +9,8 @@ const UNIT = {
       book: '미리 수능 영어 기초 독해 · p.14~19', note: { text: '오늘은 글의<br><b>중심 문장</b> 찾는 법!' } },
 
     { type: 'words', run: ['시작', '오늘 지문 단어 미리 보기'], title: '아는 단어는 뜻 말하기, 모르는 단어는 {r:✓} 표시', hide: true,
-      words: [['anchor', '닻'], ['entire', '전체의'], ['wisdom', '지혜'], ['improve', '나아지다'], ['transport', '교통수단'], ['species', '(생물의) 종'],
-              ['survive', '살아남다'], ['surface', '수면'], ['function', '기능'], ['development', '발달, 성장'], ['tribe', '부족'], ['container', '그릇, 용기']] },
+      words: [['anchor', '닻'], ['entire', '전체의'], ['wisdom', '지혜'], ['improve', '개선되다, 나아지다'], ['transport', '교통수단'], ['species', '(생물의) 종(種)'],
+              ['survive', '살아남다'], ['surface', '수면, 지면'], ['function', '기능'], ['development', '발달, 성장; 개발'], ['tribe', '부족, 종족'], ['container', '용기, 그릇']] },
 
     { type: 'page', sec: ['1', '글의 소재'],
       blocks: [
@@ -20,10 +20,10 @@ const UNIT = {
       side: [{ h: '개념 정리', title: '글의 소재', t: '글에서 가장 핵심적으로 다루는 대상' }] },
     { type: 'question', run: ['CHECK UP ①', 'p.14'], q: '다음 글을 읽고, 중심 소재로 가장 적절한 것을 고르시오.', src: '모의 응용',
       passage: [
-        { en: 'The dish / ((you [v:start] with)) / [v:serves] as an anchor / for your entire meal.', ko: '처음 먹는 음식은 식사 전체의 닻(기준) 역할을 한다.' },
-        { en: '[v:Eat] the healthiest {mark:food} / ((on your plate)) / first.', ko: '접시에 있는 음식 중 가장 건강한 음식을 먼저 먹어라.' },
-        { en: 'As age-old wisdom [v:suggests], / this usually [v:means] / [ger:starting] with your vegetables or salad.', ko: '예로부터 전해 내려오는 지혜가 말해 주듯, 이것은 보통 채소나 샐러드부터 먹는다는 뜻이다.' },
-        { en: 'If you [v:are going to eat] something unhealthy, / at least [v:save] it / for last.', ko: '만약 건강하지 않은 것을 먹을 거라면, 적어도 그것은 마지막으로 남겨 두어라.' }],
+        { en: 'The dish / ((you [v:start] with)) / [v:serves] as an anchor / for your entire meal.', ko: '가장 먼저 (먹기) 시작하는 요리가 전체 식사의 닻 역할을 한다.' },
+        { en: '[v:Eat] the healthiest {mark:food} / ((on your plate)) / first.', ko: '접시에서 가장 건강에 좋은 음식을 먼저 먹어라.' },
+        { en: 'As age-old wisdom [v:suggests], / this usually [v:means] / [ger:starting] with your vegetables or salad.', ko: '예로부터 전해 내려오는 지혜에서 알 수 있듯이, 이는 일반적으로 채소나 샐러드부터 시작하는 것을 의미한다.' },
+        { en: 'If you [v:are going to eat] something unhealthy, / at least [v:save] it / for last.', ko: '건강에 좋지 않은 음식을 먹으려면 최소한 마지막에 먹도록 하라.' }],
       opts: ['anchor', 'food', 'wisdom'], answer: 1,
       vocab: [['serve as', '~의 역할을 하다'], ['anchor', '닻'], ['entire', '전체의'], ['age-old', '예로부터 전해 내려오는']] },
 
@@ -42,12 +42,12 @@ const UNIT = {
       side: [{ h: '개념 정리', title: '주제', t: '글을 구성하는 모든 문장들이 공통적으로 이야기하는 내용을 간단하게 표현한 것' }] },
     { type: 'question', run: ['CHECK UP ②', 'p.15'], q: '다음 글을 읽고, 주제로 가장 적절한 것을 고르시오.', src: '모의 응용',
       passage: [
-        { en: 'As the social and economic situation ((of countries)) [v:got] better, / wage levels and [ger:working] conditions [v:improved].', ko: '나라들의 사회적·경제적 상황이 좋아지면서, 임금 수준과 근무 환경이 나아졌다.' },
-        { en: 'At the same time, / forms ((of transport)) [v:improved] / and it [v:became] faster and cheaper / [ti:to get] to places.', ko: '동시에 교통수단도 발달해서, 여러 곳에 가는 것이 더 빠르고 저렴해졌다.' },
-        { en: 'Railways, / [[in the nineteenth century]], / [v:opened up] now famous seaside resorts / ((such as Blackpool and Brighton)).', ko: '19세기에 철도는 블랙풀과 브라이턴처럼 지금은 유명한 해변 휴양지들을 열어 주었다.' },
-        { en: 'With the railways / [v:came] many large hotels.', ko: '철도와 함께 많은 대형 호텔들이 생겨났다.' }],
+        { en: 'As the social and economic situation ((of countries)) [v:got] better, / wage levels and [ger:working] conditions [v:improved].', ko: '국가의 사회적, 경제적 상황이 나아지면서 임금 수준과 근무 환경이 개선되었다.' },
+        { en: 'At the same time, / forms ((of transport)) [v:improved] / and it [v:became] faster and cheaper / [ti:to get] to places.', ko: '동시에 교통수단도 개선되어 더 빠르고 저렴하게 목적지에 도착할 수 있게 되었다.' },
+        { en: 'Railways, / [[in the nineteenth century]], / [v:opened up] now famous seaside resorts / ((such as Blackpool and Brighton)).', ko: '19세기에 철도가 개통되면서 블랙풀과 브라이튼과 같은 유명한 해변 휴양지가 생겨났다.' },
+        { en: 'With the railways / [v:came] many large hotels.', ko: '철도와 함께 많은 대형 호텔이 생겨났다.' }],
       opts: ['교통수단의 개선', '근무 환경의 발전', '사회·경제 발전으로 인한 변화'], answer: 2,
-      vocab: [['wage', '임금'], ['condition', '환경'], ['improve', '나아지다'], ['transport', '교통수단'], ['railway', '철도'], ['resort', '휴양지']] },
+      vocab: [['social', '사회적인, 사회의'], ['economic', '경제적인, 경제의'], ['wage', '임금, 급료'], ['condition', '환경; 상태'], ['improve', '개선되다, 나아지다'], ['at the same time', '동시에'], ['transport', '교통수단'], ['railway', '철도, 철길'], ['seaside', '해변'], ['resort', '휴양지, 리조트']] },
 
     { type: 'analysis', run: ['CHECK UP ②', '같이 읽어 보기'], title: '무엇 때문에, 무엇이 바뀌었나?',
       rows: [
@@ -82,12 +82,12 @@ const UNIT = {
         { talk: [['g', '그럼 보충설명문은 주로 주제문에 대한 이유를 설명해주는 거예요?'], ['t', '항상 그렇지는 않아. 윗글처럼 이유를 설명해주기도 하지만, 그 외에도 근거, 부연설명, 예시, 강조 등 다양한 역할을 하지.<br>자세한 건 뒤에서 더 살펴보자.']] }] },
     { type: 'question', run: ['CHECK UP ③', 'p.17'], q: '다음 글을 읽고, 주제문과 보충설명문을 찾아 번호를 쓰시오.', src: '모의 응용', circled: true,
       passage: [
-        { en: 'Several animal species / [v:help] other [pt:hurt] animals / [ti:survive].', ko: '몇몇 동물 종은 다친 다른 동물들이 살아남도록 돕는다.' },
-        { en: 'If a dolphin [v:is wounded] badly / and [v:cannot swim], / other dolphins [v:gather] / under it.', ko: '돌고래 한 마리가 심하게 다쳐서 헤엄칠 수 없으면, 다른 돌고래들이 그 아래로 모인다.' },
-        { en: 'They then [v:lift] it / to the surface / so it [v:can breathe] fresh air.', ko: '그런 다음 그 돌고래가 신선한 공기를 마실 수 있도록 수면 위로 들어 올린다.' },
-        { en: 'Many elephant experts [v:have reported] / that [[when an elephant [v:falls down]]], / other members ((of the group)) [v:try] / [ti:to raise] it to its feet.', ko: '많은 코끼리 전문가들은 코끼리 한 마리가 쓰러지면 무리의 다른 구성원들이 그 코끼리를 일으켜 세우려 한다고 보고했다.' }],
+        { en: 'Several animal species / [v:help] other [pt:hurt] animals / [ti:survive].', ko: '여러 동물 종들은 상처 입은 다른 동물들이 살아남도록 도와준다.' },
+        { en: 'If a dolphin [v:is wounded] badly / and [v:cannot swim], / other dolphins [v:gather] / under it.', ko: '만약 돌고래 한 마리가 심하게 상처를 입어서 헤엄칠 수 없으면, 다른 돌고래들이 그 돌고래 밑으로 모인다.' },
+        { en: 'They then [v:lift] it / to the surface / so it [v:can breathe] fresh air.', ko: '그런 다음 돌고래들은 그 (다친) 돌고래가 신선한 공기를 마실 수 있도록 수면으로 밀어 올린다.' },
+        { en: 'Many elephant experts [v:have reported] / that [[when an elephant [v:falls down]]], / other members ((of the group)) [v:try] / [ti:to raise] it to its feet.', ko: '많은 코끼리 전문가들이 기록하기를, 코끼리 한 마리가 넘어지면 무리의 다른 코끼리들이 그 코끼리가 설 수 있도록 일으켜 세워준다고 한다.' }],
       blanks: [['주제문', '①', 'r'], ['보충설명문', '② ③ ④', 'b']],
-      vocab: [['species', '(생물의) 종'], ['hurt / wounded', '다친'], ['surface', '수면'], ['breathe', '숨 쉬다'], ['expert', '전문가'], ['raise', '일으켜 세우다']] },
+      vocab: [['species', '(생물의) 종(種)'], ['hurt', '상처를 입은, 다친'], ['wounded', '상처[부상]을 입은'], ['badly', '심하게, 몹시'], ['surface', '수면, 지면'], ['breathe', '숨 쉬다, 호흡하다'], ['expert', '전문가; 전문가의'], ['fall down', '넘어지다'], ['raise', '일으켜 세우다; 들어 올리다']] },
 
     { type: 'tree', run: ['CHECK UP ③', '구조 그려 보기'], title: '넓은 말 하나, 구체적인 예 셋', height: 300,
       top: '{r:①} {t:몇몇 동물 종은 다친 다른 동물이 살아남도록 돕는다.}',
@@ -96,14 +96,14 @@ const UNIT = {
 
     { type: 'question', run: ['기출 지문으로 [1-3]', 'p.18'], src: '모의 응용', circled: true, small: true,
       passage: [
-        { en: 'In children, / play [v:has] important functions / during development.', ko: '아이들에게 놀이는 성장하는 동안 중요한 기능을 한다.' },
-        { en: 'From its earliest beginnings ((in infancy)), / play [v:is] a way / ((in which children [v:learn] about the world / and their place in it)).', ko: '유아기의 가장 이른 시작부터, 놀이는 아이들이 세상과 그 속에서 자신의 자리에 대해 배우는 방법이다.' },
-        { en: 'Children’s play [v:serves] as a training ground / for [ger:developing] physical abilities / ― [[skills ((like [ger:walking], [ger:running], and [ger:jumping])) / ((that [v:are] necessary / for everyday [ger:living]))]].', ko: '아이들의 놀이는 걷기, 달리기, 뛰기처럼 일상생활에 필요한 신체 능력을 기르는 훈련장 역할을 한다.' },
-        { en: 'Play also [v:allows] children / [ti:to try out] and [ti:learn] social behaviors / and [ti:to acquire] values and personality traits / ((that [v:will be] important / in adulthood)).', ko: '놀이는 또한 아이들이 사회적 행동을 시험해 보고 배우며, 어른이 되었을 때 중요할 가치관과 성격 특성을 얻게 해 준다.' }],
+        { en: 'In children, / play [v:has] important functions / during development.', ko: '어린이에게, 놀이는 발달 과정에서 중요한 기능을 한다.' },
+        { en: 'From its earliest beginnings ((in infancy)), / play [v:is] a way / ((in which children [v:learn] about the world / and their place in it)).', ko: '유아기의 가장 초기부터 시작되는 놀이는 아이들이 세상과 그 안에서 자신의 위치에 대해 배우는 방식이다.' },
+        { en: 'Children’s play [v:serves] as a training ground / for [ger:developing] physical abilities / ― [[skills ((like [ger:walking], [ger:running], and [ger:jumping])) / ((that [v:are] necessary / for everyday [ger:living]))]].', ko: '어린이의 놀이는 일상생활에 필요한 걷기, 달리기, 뛰기와 같은 신체 능력을 발달하는 훈련의 장이 된다.' },
+        { en: 'Play also [v:allows] children / [ti:to try out] and [ti:learn] social behaviors / and [ti:to acquire] values and personality traits / ((that [v:will be] important / in adulthood)).', ko: '또한 놀이를 통해 아이들은 사회적 행동을 시도하고 배우며 성인이 되었을 때 중요한 가치관과 성격 특성을 습득할 수 있다.' }],
       qlist: [
         ['1', '소재: ① developing physical abilities　② importance of play in children　③ learning social behaviors', '②'],
         ['2', '①~④ 중 주제문은?', '①'],
-        ['3', '주제: ① 창의적 생각 시도의 필요성　② 아이들 발달에서 놀이의 역할　③ 사람과 동물 놀이의 차이　④ 신체 능력이 놀이에 주는 영향　⑤ 발달 단계별 아이들의 필요', '②']] },
+        ['3', '주제: ① necessity of trying out creative ideas　② roles of play in children’s development　③ contrasts between human and animal play<br>④ effects of children’s physical abilities on play　⑤ children’s needs at various developmental stages', '②']] },
 
     { type: 'pair', run: ['짝 활동', '기출 [1-3]'], title: '둘이 나눠서 읽어 보기', a: '① · ③ 문장', b: '② · ④ 문장',
       steps: ['내 문장의 <b class="v">동사</b>에 동그라미, 끊어 읽는 곳에 {r:/} 표시', '내 문장을 해석해서 짝에게 설명하기',
@@ -120,17 +120,17 @@ const UNIT = {
 
     { type: 'question', run: ['기출 지문으로 [4-6]', 'p.19'], src: '모의 응용', circled: true, small: true,
       passage: [
-        { en: 'Early Native Americans / [v:had to make] everything / ((they [v:needed])).', ko: '초기 아메리카 원주민들은 필요한 모든 것을 직접 만들어야 했다.' },
-        { en: 'What each tribe [v:used] / [ti:to make] tools and other things / [v:depended upon] / what they [v:found] around them.', ko: '각 부족이 도구와 다른 물건을 만드는 데 사용한 것은 주변에서 찾은 것에 따라 달랐다.' },
-        { en: 'Also, / the things ((they [v:made])) / [v:fit] their lifestyle.', ko: '또한, 그들이 만든 물건들은 그들의 생활 방식에 맞았다.' },
-        { en: 'Most tribes [v:spoke] their own language, / but [v:could communicate] / with other tribes.', ko: '대부분의 부족은 자신들만의 언어를 썼지만, 다른 부족과 의사소통할 수 있었다.' },
-        { en: 'For example, / the people ((of the plains)), / [[who [v:traveled] a lot]], / [v:didn’t make] clay pots.', ko: '예를 들어, 이동을 많이 했던 평원 지역 사람들은 점토 항아리를 만들지 않았다.' },
-        { en: 'Pots [v:were] too heavy / and [v:broke] too easily, / so they [v:made] containers / from animal skins.', ko: '항아리는 너무 무겁고 너무 쉽게 깨졌기 때문에, 그들은 동물 가죽으로 그릇을 만들었다.' }],
+        { en: 'Early Native Americans / [v:had to make] everything / ((they [v:needed])).', ko: '초기 아메리카 원주민들은 자신들이 필요로 하는 모든 것을 만들어야 했다.' },
+        { en: 'What each tribe [v:used] / [ti:to make] tools and other things / [v:depended upon] / what they [v:found] around them.', ko: '각 부족이 도구와 다른 물건을 만들기 위해 사용했던 것은 그들이 주변에서 찾은 것에 달려 있었다.' },
+        { en: 'Also, / the things ((they [v:made])) / [v:fit] their lifestyle.', ko: '또한, 그들이 만든 것은 그들의 생활 방식에 잘 맞았다.' },
+        { en: 'Most tribes [v:spoke] their own language, / but [v:could communicate] / with other tribes.', ko: '(대부분의 부족은 그들 자신의 언어로 말했지만, 다른 부족과 의사소통할 수 있었다.)' },
+        { en: 'For example, / the people ((of the plains)), / [[who [v:traveled] a lot]], / [v:didn’t make] clay pots.', ko: '예를 들어, 평지에서 사는 사람들은 이동을 많이 했는데, 점토 그릇을 만들지 않았다.' },
+        { en: 'Pots [v:were] too heavy / and [v:broke] too easily, / so they [v:made] containers / from animal skins.', ko: '(점토) 그릇은 너무 무겁고 너무 쉽게 깨져서, 그들은 동물의 가죽으로 용기를 만들었다.' }],
       qlist: [
         ['4', '소재: ① clay pots　② communication　③ Native American items', '③'],
         ['5', '①~⑥ 중 주제문은?', '①'],
         ['6', '①~⑥ 중 글의 전체 흐름과 관계없는 문장은?', '④']],
-      vocab: [['tribe', '부족'], ['depend upon', '~에 달려 있다'], ['fit', '~에 맞다'], ['plain', '평원'], ['clay', '점토'], ['container', '그릇']] },
+      vocab: [['Native American', '아메리카 원주민'], ['tribe', '부족, 종족'], ['fit', '들어맞다, 적절하다; (모양·크기가) 맞다'], ['lifestyle', '생활 방식'], ['plain', '평지, 평원; 분명한; 있는 그대로의; 소박한'], ['clay', '점토, 찰흙'], ['container', '용기, 그릇']] },
 
     { type: 'pair', run: ['짝 활동', '기출 [4-6]'], title: '둘이 나눠서 읽어 보기', a: '① · ③ · ⑤ 문장', b: '② · ④ · ⑥ 문장',
       steps: ['내 문장의 <b class="v">동사</b>에 동그라미, 끊어 읽는 곳에 {r:/} 표시', '내 문장을 해석해서 짝에게 설명하기',
@@ -159,7 +159,7 @@ const UNIT = {
         ['3', '①~⑤ 중 전체 흐름과 관계없는 문장은?', '④ 책 값 이야기']] },
 
     { type: 'words', run: ['다음 시간 단어 체크', 'UNIT 01'], title: '지문에 나온 중요 단어',
-      words: [['entire', '전체의'], ['improve', '나아지다'], ['species', '(생물의) 종'], ['survive', '살아남다'], ['function', '기능'], ['development', '발달, 성장'],
-              ['physical', '신체의'], ['acquire', '얻다, 습득하다'], ['tribe', '부족'], ['depend upon', '~에 달려 있다'], ['lifestyle', '생활 방식'], ['container', '그릇, 용기']] }
+      words: [['entire', '전체의'], ['improve', '개선되다, 나아지다'], ['species', '(생물의) 종(種)'], ['survive', '살아남다'], ['function', '기능'], ['development', '발달, 성장; 개발'],
+              ['physical', '신체[육체]의'], ['acquire', '습득하다, 얻다; 획득하다'], ['tribe', '부족, 종족'], ['depend upon', '~에 달려 있다'], ['lifestyle', '생활 방식'], ['container', '용기, 그릇']] }
   ]
 };
