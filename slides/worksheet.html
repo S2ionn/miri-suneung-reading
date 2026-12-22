@@ -1,86 +1,28 @@
-<!doctype html>
-<html lang="ko">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="page-lock" content="1">
 <title>/*TITLE*/ 학습지</title>
 <style>
-@font-face { font-family: "Hyemin"; font-weight: 400; src: local("IM혜민 Regular"), local("IM_Hyemin-Regular"), url(data:font/woff2;base64,/*FONT_REG*/) format("woff2"); }
-@font-face { font-family: "Hyemin"; font-weight: 700; src: local("IM혜민 Bold"), local("IM_Hyemin-Bold"), url(data:font/woff2;base64,/*FONT_BOLD*/) format("woff2"); }
-@page { size: A4; margin: 14mm 16mm; }
-:root { --ink: #2b2720; --pencil: #6b604e; --rule: #c9cfd8; --red: #d2432c; }
-* { box-sizing: border-box; }
-body { margin: 0; background: #ece7d6; color: var(--ink); font-family: "Hyemin", "Malgun Gothic", sans-serif; font-size: 12.5pt; line-height: 1.5; }
-.page { max-width: 190mm; margin: 16px auto; background: #fff; padding: 14mm 16mm; }
-header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid var(--ink); padding-bottom: 6px; margin-bottom: 14px; gap: 16px; flex-wrap: wrap; }
-header h1 { font-size: 19pt; margin: 0; }
-header .who { font-size: 11pt; color: var(--pencil); }
-header .who span { display: inline-block; min-width: 34mm; border-bottom: 1px solid var(--pencil); margin-left: 4px; }
-.legend { font-size: 10pt; color: var(--pencil); margin-bottom: 12px; }
-section { break-inside: avoid; margin-bottom: 18px; }
-h2 { font-size: 13pt; margin: 0 0 6px; }
-h2 small { font-weight: 400; color: var(--pencil); margin-left: 6px; }
-.q { font-weight: 700; margin-bottom: 4px; }
-.passage { border: 1px solid var(--rule); padding: 8px 12px; font-size: 13pt; line-height: 2.25; margin-bottom: 8px; }
-.passage .src { font-size: 9.5pt; color: var(--pencil); }
-.opts { display: flex; flex-wrap: wrap; gap: 4px 28px; }
-.qs p { margin: 3px 0; }
-.blank { display: inline-block; min-width: 30mm; border-bottom: 1px solid var(--ink); }
-.words { columns: 2; column-gap: 12mm; }
-.words div { break-inside: avoid; display: flex; gap: 8px; align-items: baseline; padding: 5px 0; }
-.words b { min-width: 30mm; }
-.words span { flex: 1; border-bottom: 1px solid var(--rule); }
-.print { position: fixed; right: 16px; bottom: 16px; font: inherit; font-size: 14px; padding: 8px 16px; border: 0; border-radius: 4px; background: var(--ink); color: #fff; cursor: pointer; }
-@media print { body { background: #fff; } .page { margin: 0; padding: 0; max-width: none; } .print { display: none; } }
-</style>
-</head>
-<body>
-<div class="page" id="page"></div>
-<button class="print" type="button" onclick="window.print()">인쇄하기</button>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#fffdf5;color:#222;font-family:"IM혜민 Regular","IM_Hyemin-Regular","Malgun Gothic","Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:break-word}
+form{width:min(320px,86vw)}h1{font-size:24px;line-height:1.35;margin:0 0 14px}
+div{display:flex;gap:6px}input{flex:1;min-width:0;font:inherit;font-size:18px;padding:9px 10px;border:1px solid #aaa58f;border-radius:4px;background:#fff}
+button{font:inherit;font-size:18px;padding:9px 14px;border:1px solid #aaa58f;border-radius:4px;background:#fff0b0;color:#222;cursor:pointer;white-space:nowrap}
+p{margin:10px 0 0;min-height:24px;color:#c4373b}
+</style></head><body>
+<form hidden><h1>/*TITLE*/ 학습지</h1><div><input type="password" aria-label="비밀번호" placeholder="비밀번호" autocomplete="current-password" required><button>열기</button></div><p role="alert"></p></form>
 <script>
-/*UNIT_DATA*/
-const NUMS = '①②③④⑤⑥⑦⑧⑨⑩';
-const strip = s => String(s).replace(/\{(?:mark|sb|m|o|t|s|x|c|r|b|g|u):([^{}]*)\}/g, '$1').replace(/<[^>]+>/g, '');
-/* 정답(.ans)은 학습지에서 빈칸으로: 지문 속 빈칸은 비우고, ans 줄의 정답 자리는 밑줄 칸으로 바꾼다 */
-const noAns = s => String(s).replace(/<span class="ans">[^<]*<\/span>/g, '');
-const ansLine = s => /^정답/.test(s) ? '' : `<p>${String(s).replace(/<span class="ans">[^<]*<\/span>/g, '<span class="blank"></span>')}</p>`;
-const plain = s => noAns(s).replace(/\(\(|\)\)|\[\[|\]\]/g, '').replace(/\[(?:v|ti|ger|pt):([^\]]+)\]/g, '$1').replace(/\{mark:([^{}]*)\}/g, '$1').split(' / ').join(' ');
-let html = `<header><h1>${UNIT.title}</h1><div class="who">이름<span></span>　날짜<span></span></div></header>
-<p class="legend">표시 약속 · 주제문 = 빨간 물결 · 보충설명문 = 파란 밑줄 · 소재 = 형광펜 · 관계없는 문장 = 줄 긋기 · 동사 = 동그라미 · 끊어 읽기 = /</p>`;
-for (const sl of UNIT.slides) {
-  const runTxt = sl.run ? `${sl.run[0]}<small>${sl.run[1] || ''}</small>` : '';
-  if (sl.type === 'words' && sl.hide) {
-    html += `<section><h2>${runTxt}</h2><p class="q">단어 뜻을 쓰세요.</p><div class="words">${sl.words.map(([w]) => `<div><b>${w}</b><span></span></div>`).join('')}</div></section>`;
-  }
-  if (sl.type === 'question') {
-    const pas = sl.passage.map((p, i) => (sl.circled ? NUMS[i] + ' ' : sl.numbered ? `${i + 1}. ` : '') + plain(p.en)).join(sl.numbered || sl.para ? '<br>' : ' ');
-    let qs = '';
-    if (sl.opts) qs = `<div class="opts">${sl.opts.map((o, i) => `<span>${NUMS[i]} ${o}</span>`).join('')}</div>`;
-    if (sl.blanks) qs = `<div class="opts">${sl.blanks.map(([l]) => `<span>${l} : <span class="blank"></span></span>`).join('')}</div>`;
-    if (sl.qlist) qs = `<div class="qs">${sl.qlist.map(([n, t]) => `<p><b>${n}.</b> ${strip(t)}　<span class="blank"></span></p>`).join('')}</div>`;
-    html += `<section><h2>${runTxt}</h2>${sl.q ? `<p class="q">${strip(sl.q)}</p>` : ''}<div class="passage">${pas}${sl.src ? ` <span class="src">${sl.src}</span>` : ''}</div>${qs}</section>`;
-  }
-  if (sl.type === 'book') {
-    const paras = [];
-    sl.passage.forEach((p, i) => { if (!i || p.p) paras.push([]); paras[paras.length - 1].push(plain(p.en)); });
-    html += `<section>${sl.group ? `<p class="q">${strip(sl.group)}</p>` : ''}<p class="q"><b>${sl.no}.</b> ${strip(sl.q || '')}</p>${
-      sl.box ? `<div class="passage" style="border:1px solid #888;padding:6px 10px;margin-bottom:6px">${plain(sl.box.en)}</div>` : ''}<div class="passage">${paras.map(ps => ps.join(' ')).join('<br>')}</div>${
-      sl.opts ? `<div class="opts">${sl.opts.map((o, i) => `<span>${NUMS[i]} ${o}</span>`).join('')}</div>` : ''}</section>`;
-  }
-  if (sl.type === 'page' && sl.blocks.some(b => b.pas || b.qno || b.check)) {
-    html += `<section>${sl.sec && sl.sec[1] ? `<h2>${sl.sec[0] ? sl.sec[0] + ' ' : ''}${sl.sec[1]}</h2>` : ''}${sl.blocks.map(b =>
-      b.pas ? `<div class="passage">${b.pas.map((p, i) => (i && p.p ? '<br>' : ' ') + plain(p.en)).join('')}</div>`
-      : b.given ? `<div class="passage" style="border:1px solid #888;padding:6px 10px">${plain(b.given)}</div>`
-      : b.boxlist ? `<div class="passage">${b.boxlist.join('<br>')}</div>`
-      : b.inst ? `<p class="q">${strip(b.inst)}</p>`
-      : b.check ? `<p class="q">CHECK UP　${strip(b.check)}</p>`
-      : b.qno ? `<p class="q"><b>${b.qno}.</b> ${strip(b.q)}</p>`
-      : b.opts ? `<div class="opts">${b.opts.map((o, i) => `<span>${NUMS[i]} ${o}</span>`).join('')}</div>`
-      : b.list ? `<div class="passage">${b.list.join('<br>')}</div>`
-      : b.ans ? ansLine(b.ans) : '').join('')}</section>`;
-  }
-}
-document.getElementById('page').innerHTML = html;
-</script>
-</body>
-</html>
+(()=>{
+const K="총론:열쇠", F="worksheet.html.bin", SALT=Uint8Array.from("a093bff7fa86075606f6f21797c4dffa".match(/../g),x=>parseInt(x,16)), f=document.querySelector("form"), i=f.querySelector("input"), b=f.querySelector("button"), p=f.querySelector("p"), S=crypto.subtle;
+const load=()=>fetch(F,{cache:"no-cache"}).then(r=>{ if(!r.ok) throw Error("net"); return r.arrayBuffer(); });
+let data=load(); data.catch(()=>{});
+const open=async raw=>{ const d=await data, k=await S.importKey("raw",raw,"AES-GCM",false,["decrypt"]); return new TextDecoder().decode(await S.decrypt({name:"AES-GCM",iv:d.slice(0,12)},k,d.slice(12))); };
+const show=h=>{ document.open(); document.write(h); document.close(); };
+const form=()=>{ f.hidden=false; if(top===self) i.focus(); };
+f.onsubmit=async e=>{ e.preventDefault(); if(b.disabled) return; b.disabled=true; b.textContent="여는 중"; p.textContent=""; let h, raw;
+  try{ raw=await S.deriveBits({name:"PBKDF2",hash:"SHA-256",salt:SALT,iterations:2000000},await S.importKey("raw",new TextEncoder().encode(i.value.trim()),"PBKDF2",false,["deriveBits"]),256); h=await open(raw); }
+  catch(x){ const bad=x.name==="OperationError"; p.textContent=bad?"비밀번호가 다릅니다.":"파일을 불러오지 못했습니다."; if(!bad){ data=load(); data.catch(()=>{}); } b.disabled=false; b.textContent="열기"; i.select(); return; }
+  try{ localStorage.setItem(K,btoa(String.fromCharCode(...new Uint8Array(raw)))); }catch(x){}
+  show(h); };
+let s=null; try{ s=localStorage.getItem(K); }catch(x){}
+if(!s) form(); else open(Uint8Array.from(atob(s),c=>c.charCodeAt(0))).then(show,form);
+})();
+</script></body></html>
